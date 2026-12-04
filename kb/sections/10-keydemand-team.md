@@ -10,6 +10,7 @@
 | 5 | Keydemand team- Specific Page | Google Doc | `1ltuysizKtddbyFNpYRs836Oh57TvwdSEz0QLM5sx2Ck` | pradeepa.pv@futuristglobal.com | 2026-07-29 | HISTORY (superseded by Version 2.0 Keydemand Team Specific Page - Registered) |
 | 6 | Version 1.0 - Keydemand Team- Dashboard 30062026 - Final.docx | Word (.docx) | `1Iql1n5LaO46KTs3ticv3Hfk33E2d32Y2` | pradeepa.pv@futuristglobal.com | 2026-08-10 | AUTHORITATIVE (dashboard family) |
 | 7 | Keydemand Team- Dashboard 30062026 - Final.docx | Word (.docx) | `1Dck2ggJdwOHxreN5hV0DFrBndchuHbcr` | pradeepa.pv@futuristglobal.com | 2026-08-12 | HISTORY (superseded by Version 1.0 - Keydemand Team- Dashboard 30062026 - Final.docx) |
+| 8 | Keydemand_Leads_Filters_Spec (1).pdf | PDF (10 pages) | `1hPJPsePj_uRBrMyd3j8hAgsxm71WZsfj` | pradeepa.pv@futuristglobal.com | 2026-11-20 | AUTHORITATIVE (design spec: the eight lead types and the search, filters and sort on each Leads tab of the team dashboard; added 2026-12-04) |
 
 ---
 ## Version 2.0 Keydemand Team Specific Page - Registered  [AUTHORITATIVE]
@@ -1167,6 +1168,266 @@ Footer: Page 1 of 7
 - "Document 2 · 30th June 2026" marker: the doc combines two documents (V1 + V2) without separate version notes.
 
 ---
+## Keydemand_Leads_Filters_Spec (1).pdf  [AUTHORITATIVE]
+**Source:** PDF (10 pages, landscape slides) · ID `1hPJPsePj_uRBrMyd3j8hAgsxm71WZsfj` · owner pradeepa.pv@futuristglobal.com · created and modified 2026-11-20 · Drive folder "All Assets for V2" (`1VdUOwdm-4URDoehjRo6XRbODrcnv22cX`) · pages read: 1–10 (text of every page extracted from the downloaded file; page 1 also checked as an image for the table layout) · read coverage: 100% of page text · added 2026-12-04
+
+**Status note:** This is a design spec for the Leads area of the Keydemand team dashboard. Page 1 lists the eight lead types (where each is created, who owns it by default, when it counts as won and which list shows it) and adds one column, "Search & filters". Pages 2–9 define the search bar, filters and sort for each Leads tab, and page 10 is a summary grid. It is the only document that lists the eight lead types in one table. It is AUTHORITATIVE for the Leads search and filter behaviour; the older team-dashboard docs in this group do not cover it.
+
+Notes on transcription: each page is a slide with a mock-up on the left and notes on the right. The mock-up state (result count, applied filters, chips) is given in one line. Sample lead cards are listed with the phone number replaced by `[phone]`; one card that appears to show a real person and company is written as `[person name]` / `[company]`. Slide page numbers (01–10) are in the headings.
+
+### Content
+
+#### Screen 1 · Lead types (page 01)
+
+**Eight lead types, with search and filters per tab**
+
+Your lead types page with one added column.
+
+| Lead type | Created from | Default owner | Won when | Today's list | Search & filters |
+|---|---|---|---|---|---|
+| Signup recovery | System: OTP verified or role chosen, signup not finished | Agent success | Signup completed | Pending signup | — |
+| Callback request | “Request a call back” on site, app, WhatsApp creatives | Inside sales | Subscription or first listing | Callbacks (54) | Search · City · Status · Received |
+| Enterprise enquiry | Enterprise form, GCC emailer, enterprise account | None · shown once assigned | Requirement posted / mandate | Enterprise (60) | Search · City · Status · Received |
+| Managed office enquiry | Managed office landing and forms | None · shown to the KD team | Shortlist shared, then deal | Managed office (40) | Search · City · Status · Received |
+| Project interest | Enquiry on a developer project or Top Project | KD team members assigned to the project | Site visit done | Project interest (38) | Search · City · Status · Received |
+| Developer enquiry | Developer onboarding and “List project” forms | None · shown once assigned | Developer onboarded | Developers (41) | Search · City · Status · Received |
+| Operator enquiry | Operator onboarding forms | None · shown once assigned | Operator onboarded | Operators (27) | Search · City · Status · Received |
+| High value lead | Any lead meeting HVL rules (size, brand tier, budget) | Users assigned to that city | Mandate signed | HVL (19) | — |
+
+The orange column is the only addition: search and filters on each tab of the team dashboard. “Assigned to me” also gets a Type filter because it mixes lead types. Sort (newest / oldest) is on every tab.
+
+#### Common pattern (page 02)
+
+**Search and filters on every Leads tab**
+
+Same bar on every tab; nothing else on the screen changes.
+
+Mock-up state: "9 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search box "Search by name, phone or company…"; filters City, Status, Received; "Sort: Newest first"; chip row "9 of 54 results · Received: Last 7 days ✕ · Clear all".
+
+Sample card shown:
+- E2E Smoke · [phone] · Mumbai · Landing Enquire · New · 2 days ago
+
+**WHAT’S ADDED**
+- Search bar below the tabs
+- Filters beside it: City, Status, Received
+- Sort: Newest / Oldest
+- Applied filters as chips with “x of y results” and Clear all
+
+**WHAT STAYS THE SAME**
+Tabs, counts, cards and everything on them are unchanged.
+
+**BEHAVIOUR**
+- Search matches name, phone or company as you type
+- Filters combine (City AND Status AND Received)
+- Filters stay when switching tabs
+- Clear all resets the tab
+
+#### Tab · Assigned to me (page 03)
+
+Search, Type, City, Status, Received.
+
+Mock-up state: "1 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… Type: Enterprise Solution City Status Received" and "Sort: Newest first"; chip row "1 of 1 results · Type: Enterprise Solution ✕ · Clear all".
+
+Sample card shown:
+- Chef A · [phone] · Spice Route · Mumbai · Enterprise Solution · New · 2 weeks ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- Type: the type tags on the cards (Enterprise Solution, Landing Enquire, Project Interest, Managed Office Interest, Developer Onboarding, Managed Space Operator Onboarding, Pending signup)
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Probe filters Type = Enterprise Solution to see only the enterprise leads assigned to them.
+
+#### Tab · Callbacks (page 04)
+
+Search, City, Status, Received.
+
+Mock-up state: "21 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City: Bengaluru, Mumbai Status Received Sort: Newest first"; chip row "21 of 54 results · City: Bengaluru, Mumbai ✕ · Clear all".
+
+Sample cards shown:
+- E2E Smoke · [phone] · Mumbai · Landing Enquire · New · 2 days ago
+- Visitor One · [phone] · Bengaluru · Landing Enquire · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Filter City = Bengaluru and Received = Last 7 days to call this week’s Bengaluru callbacks.
+
+#### Tab · Enterprise (page 05)
+
+Search, City, Status, Received.
+
+Mock-up state: "44 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City: Mumbai Status: New Received Sort: Newest first"; chip row "44 of 60 results · City: Mumbai ✕ · Status: New ✕ · Clear all".
+
+Sample cards shown:
+- AQA_ENT_028_06 · [phone] · AQA_ENT_028_06 Pvt Ltd · Mumbai · Enterprise Solution · New · 1 week ago
+- AQA_ENT_028_04 · [phone] · AQA_ENT_028_04 Pvt Ltd · Mumbai · Enterprise Solution · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Search a company name to find every enquiry from that company.
+
+#### Tab · Project interest (page 06)
+
+Search, City, Status, Received.
+
+Mock-up state: "22 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City Status: Converted Received Sort: Newest first"; chip row "22 of 38 results · Status: Converted ✕ · Clear all".
+
+Sample cards shown:
+- Prove Guest 44535551 · [phone] · Project Interest · Converted · 3 days ago
+- Harness Guest 85885538 · [phone] · Project Interest · Converted · 3 days ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Filter Status = Converted to see which project enquiries have converted.
+
+#### Tab · Managed office (page 07)
+
+Search, City, Status, Received.
+
+Mock-up state: "12 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City Status Received: Last 7 days Sort: Newest first"; chip row "12 of 40 results · Received: Last 7 days ✕ · Clear all".
+
+Sample cards shown:
+- [person name] · [phone] · [company] · Bengaluru · Managed Office Interest · New · 23 hours ago
+- AQA Tenant · [phone] · AQA_DEMAND_016_04 Co · Mumbai · Managed Office Interest · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Filter Received = Last 7 days to see this week’s managed office enquiries.
+
+#### Tab · Developers (page 08)
+
+Search, City, Status, Received.
+
+Mock-up state: "26 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City: Mumbai Status Received Sort: Newest first"; chip row "26 of 41 results · City: Mumbai ✕ · Clear all".
+
+Sample cards shown:
+- Signals Dev · [phone] · Signals Harness Pvt Ltd · Mumbai · Developer Onboarding · New · 1 week ago
+- Signals Dev · [phone] · Signals Harness Pvt Ltd · Mumbai · Developer Onboarding · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Search “Signals” to see every enquiry from Signals Harness Pvt Ltd.
+
+#### Tab · Operators (page 09)
+
+Search, City, Status, Received.
+
+Mock-up state: "19 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City: Mumbai Status Received Sort: Newest first"; chip row "19 of 27 results · City: Mumbai ✕ · Clear all".
+
+Sample cards shown:
+- Supply 973196 · [phone] · Acme Buildcorp 973196 · Mumbai · Managed Space Operator Onboarding · New · 1 week ago
+- Supply 17568 · [phone] · Acme Buildcorp 17568 · Mumbai · Managed Space Operator Onboarding · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Filter City = Mumbai to see operators who enquired from Mumbai.
+
+#### Summary · Filters by tab (page 10)
+
+● means the filter is on that tab.
+
+| Filter | Assigned to me | Callbacks | Enterprise | Project interest | Managed office | Developers | Operators |
+|---|---|---|---|---|---|---|---|
+| Search | ● | ● | ● | ● | ● | ● | ● |
+| City | ● | ● | ● | ● | ● | ● | ● |
+| Status | ● | ● | ● | ● | ● | ● | ● |
+| Received | ● | ● | ● | ● | ● | ● | ● |
+| Type | ● | – | – | – | – | – | – |
+| Sort | ● | ● | ● | ● | ● | ● | ● |
+
+### Business rules extracted
+- **BR-KDT-164** — Lead type "Signup recovery": created by the system when OTP is verified or a role is chosen but signup is not finished; default owner Agent success; won when signup is completed; listed under "Pending signup". No search or filters are added to this list. _(§ Screen 1, row 1)_
+- **BR-KDT-165** — Lead type "Callback request": created from “Request a call back” on site, app and WhatsApp creatives; default owner Inside sales; won on subscription or first listing; listed under the Callbacks tab. _(§ Screen 1, row 2)_
+- **BR-KDT-166** — Lead type "Enterprise enquiry": created from the Enterprise form, GCC emailer or an enterprise account; no default owner, shown once assigned; won when a requirement is posted / mandate; listed under the Enterprise tab. _(§ Screen 1, row 3)_
+- **BR-KDT-167** — Lead type "Managed office enquiry": created from the Managed office landing and forms; no default owner, shown to the KD team; won when a shortlist is shared, then a deal; listed under the Managed office tab. _(§ Screen 1, row 4)_
+- **BR-KDT-168** — Lead type "Project interest": created by an enquiry on a developer project or Top Project; default owner is the KD team members assigned to the project; won when the site visit is done; listed under the Project interest tab. _(§ Screen 1, row 5)_
+- **BR-KDT-169** — Lead type "Developer enquiry": created from the Developer onboarding and “List project” forms; no default owner, shown once assigned; won when the developer is onboarded; listed under the Developers tab. _(§ Screen 1, row 6)_
+- **BR-KDT-170** — Lead type "Operator enquiry": created from the Operator onboarding forms; no default owner, shown once assigned; won when the operator is onboarded; listed under the Operators tab. _(§ Screen 1, row 7)_
+- **BR-KDT-171** — Lead type "High value lead": any lead meeting the HVL rules (size, brand tier, budget); default owner is the users assigned to that city; won when a mandate is signed; listed under HVL. No search or filters are added to this list. _(§ Screen 1, row 8)_
+- **BR-KDT-172** — Every Leads tab of the team dashboard (Assigned to me, Callbacks, Enterprise, Project interest, Managed office, Developers, Operators) gets the same bar: a search bar below the tabs, the filters City, Status and Received beside it, a Sort control, and the applied filters shown as chips with “x of y results” and "Clear all". Tabs, counts, cards and everything on them are unchanged. _(§ Common pattern; Summary)_
+- **BR-KDT-173** — Leads search matches name, phone (any part, with or without +91) or company, and results update as you type. _(§ Common pattern, Behaviour; each tab, Search)_
+- **BR-KDT-174** — Leads filters combine with AND (City AND Status AND Received); filters stay when switching tabs; "Clear all" resets the tab. _(§ Common pattern, Behaviour)_
+- **BR-KDT-175** — Leads filter options: City is multi-select; Status lists the statuses already shown on cards (New, Converted…); Received offers Today, Last 7 days, Last 30 days and Custom range. _(§ each tab, Filters on this tab)_
+- **BR-KDT-176** — Leads sort: Newest first (default) or Oldest first, on every tab. _(§ each tab, Sort; Summary)_
+- **BR-KDT-177** — Only the "Assigned to me" tab has a Type filter, because it mixes lead types. Its options are the type tags on the cards: Enterprise Solution, Landing Enquire, Project Interest, Managed Office Interest, Developer Onboarding, Managed Space Operator Onboarding, Pending signup. _(§ Tab · Assigned to me; Summary, Type row)_
+
+### Open questions / ambiguities in this doc
+- The file is a design spec ("What's added"); it does not say whether the search and filter bar is approved or built. The file name ends in "(1)", so an earlier copy may exist; none was found in Drive.
+- "Filters stay when switching tabs" and "Clear all resets the tab": it is not stated whether Clear all on one tab also clears the filters carried to the other tabs.
+- The Status filter lists "New, Converted…"; the full status list is not given.
+- "Pending signup" is both a list of its own (Signup recovery) and a Type option on "Assigned to me"; the tab bar in the mock-ups has no Pending signup or HVL tab.
+- The eight lead types' "Default owner" and "Won when" columns are presented as the existing lead types page. Callback requests are owned by "Inside sales" and signup recovery by "Agent success"; these team names are not defined elsewhere in this group. Sheet BR-015 of the post-production CR register (group 02, BR-CR lead routing) routes Agent leads and incomplete Retail, F&B, Office and Managed leads to named people instead.
+- The counts in brackets (54, 60, 40, 38, 41, 27, 19) are mock-up data from a test environment.
+
+---
 ## Version 1.0 Keydemand Team Specific Page - Registered  [HISTORY — superseded by Version 2.0 Keydemand Team Specific Page - Registered]
 **Source:** Google Doc · ID `1nVz-XohH3SKJdUITQN4jcrj80fLOpKN3QDwK4ZFLOos` · owner pradeepa.pv@futuristglobal.com · created 2026-08-10 · modified 2026-09-27 · read coverage: 100% (incl. 1 open comment)
 
@@ -1286,6 +1547,7 @@ Content is the same as "Version 2 - Keydemand team- Specific Page" (all differen
 - **Specific Page family.** Lineage: "Keydemand Team Specific Page - Registered" (created 2026-05-13, agent-template draft) → "Keydemand team- Specific Page" (created 2026-05-28, comment-driven rules June 12–29) → "Version 2 - Keydemand team- Specific Page" (2026-07-02, a clean copy of the former) → "Version 1.0 Keydemand Team Specific Page - Registered" (created 2026-08-10, restructured using the Dashboard docx business rules) → **"Version 2.0 Keydemand Team Specific Page - Registered"** (created 2026-09-28, modified 2026-10-06).
 - "Version 2" and "Version 2.0" tie on version number, so the authority rule falls back to modified date: Version 2.0 (2026-10-06) beats Version 2 (2026-07-02). Content confirms it: "Version 2" belongs to the older lineage, and its title number is misleading.
 - **Dashboard family.** "Version 1.0 - Keydemand Team- Dashboard 30062026 - Final.docx" is authoritative by its version number in the title. The unversioned "Keydemand Team- Dashboard 30062026 - Final.docx" is HISTORY, even though its modified date (2026-08-12) is later. Its text is the same apart from comments and one tracked change. The older doc 5 called the unversioned Dashboard docx "final".
+- **Leads filters spec (added 2026-12-04).** *Keydemand_Leads_Filters_Spec (1).pdf* (2026-11-20) is newer than both families and covers one area only: the eight lead types and the search, filters and sort on the Leads tabs. It adds to the dashboard documents and does not replace any of their rules.
 - The two families overlap heavily. The Dashboard V1.0 business rules (sections 1–8) are an earlier copy of Specific Page V2.0 sections 1–7 and 9. Specific Page V2.0 is the later document (2026-10-06 vs 2026-08-10) and should prevail on overlapping rules.
 
 ### Conflicts across docs in this group

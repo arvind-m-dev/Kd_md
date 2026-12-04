@@ -1,6 +1,6 @@
 # Keydemand V2 Phase 1 — Business Rules & Requirements Knowledge Base
 
-**As of:** 2026-11-06 · **Entry point:** *Keydemand V2 Phase 1 - Delivery Plan.xlsx* (Drive `1LvPiNQFNLQu-IYuu-1VNS47Y952OaR6L`)
+**As of:** 2026-12-04 · **Entry point:** *Keydemand V2 Phase 1 - Delivery Plan.xlsx* (Drive `1LvPiNQFNLQu-IYuu-1VNS47Y952OaR6L`)
 
 ## What this file is
 
@@ -72,18 +72,18 @@ Rule numbers can have gaps. Rules from superseded documents were removed, but th
 
 - [Cross-document conflicts, decisions needed & glossary](#cross-document-conflicts-decisions-needed--glossary)
 - [Source register](#source-register)
-- [02 — Change Requests & Business Rule Changes](#02--change-requests--business-rule-changes) — 6 current docs, 409 rules
+- [02 — Change Requests & Business Rule Changes](#02--change-requests--business-rule-changes) — 6 current docs, 410 rules
 - [03 — Clarifications, Doubts & Client Discussions](#03--clarifications-doubts--client-discussions) — 6 current docs, 110 rules
-- [04 — Product Requirements, Stories & Epics](#04--product-requirements-stories--epics) — 5 current docs, 214 rules
+- [04 — Product Requirements, Stories & Epics](#04--product-requirements-stories--epics) — 6 current docs, 214 rules
 - [05 — Master Sheet Fields (Story-wise)](#05--master-sheet-fields-story-wise) — 2 current docs, 264 rules
 - [06 — Input Fields, Cards, Bulk Upload & Listing Management](#06--input-fields-cards-bulk-upload--listing-management) — 6 current docs, 175 rules
-- [07 — Relevancy / Matching Logic](#07--relevancy--matching-logic) — 5 current docs, 91 rules
+- [07 — Relevancy / Matching Logic](#07--relevancy--matching-logic) — 8 current docs, 132 rules
 - [08 — Landing, Enterprise & Agent Pages + User Journeys](#08--landing-enterprise--agent-pages--user-journeys) — 5 current docs, 284 rules
 - [09 — Occupier Home/Specific Pages (Brand Retail, Brand F&B, Office Tenant, Managed Space Tenant)](#09--occupier-homespecific-pages-brand-retail-brand-fb-office-tenant-managed-space-tenant) — 4 current docs, 233 rules
-- [10 — Keydemand Team (internal RM/Team) Pages & Dashboard](#10--keydemand-team-internal-rmteam-pages--dashboard) — 2 current docs, 163 rules
+- [10 — Keydemand Team (internal RM/Team) Pages & Dashboard](#10--keydemand-team-internal-rmteam-pages--dashboard) — 3 current docs, 177 rules
 - [11 — Control Panel & Admin](#11--control-panel--admin) — 4 current docs, 113 rules
-- [12 — User Roles, Notifications & HTL Workflow](#12--user-roles-notifications--htl-workflow) — 4 current docs, 105 rules
-- [16 — Product Documentation & As-Built User Journeys](#16--product-documentation--as-built-user-journeys) — 13 current docs, 2467 rules
+- [12 — User Roles, Notifications & HTL Workflow](#12--user-roles-notifications--htl-workflow) — 5 current docs, 191 rules
+- [16 — Product Documentation & As-Built User Journeys](#16--product-documentation--as-built-user-journeys) — 15 current docs, 2516 rules
 - [Change log](#change-log)
 
 ---
@@ -355,7 +355,7 @@ Scope: core business-rule groups G02–G12, authoritative documents only. From 2
 | C-69 | RM vs POC naming | "RM" publicly displayed (G02 29 Jul) | "POC" brand-side, "Account Handler" backend; "RM" internal only (G05 BR-MS-069; G08 BR-PG1-092; G10 BR-KDT-062) | POC (Oct docs) | Resolved-by-rule |
 | C-70 | BRM existence | "BRMs do not exist" (G02 29 Jul) | BRM persona (G02 BR-CR-198); BD broker monitoring (G10 BR-KDT-056; G12 BR-ROL-022) | BRM exists (G02 BR-CR-198; G10; G12) | Resolved-by-rule |
 | C-71 | Registration email/OTP for Office Occupier | Enquiry form for Office Occupiers (G08 Landing BR) | 1 free demand after OTP registration (G08 All User Journeys; G08 Enterprise V1.0; G05 BR-MS-055/056) | OTP registration | Resolved-by-rule |
-| C-72 | Keydemand team posting Managed Office Space as a property | Team can post Office, Retail, F&B and Managed space properties and demands (G10 BR-KDT-012) | Option removed; managed offices are added as Projects only (G02 November 2026 sprint, BR-CR-391, 3 Nov 2026) | November CR is the later decision | Resolved-by-rule |
+| C-72 | Keydemand team posting Managed Office Space as a property | Team can post Office, Retail, F&B and Managed space properties and demands (G10 BR-KDT-012) | Option removed; managed offices are added as Projects only (G02 November 2026 sprint, BR-CR-391, 3 Nov 2026) | November CR is the later decision. Built in PR #375 (3 Dec, on UAT, not yet in PROD): nobody posts a managed-space property (G16 BR-PD-2487) | Resolved-by-rule |
 | C-73 | Subscription invoices | GST invoice provided automatically after subscribing (G02 BR-CR-077; G08 BR-PG1-176) | One separate invoice per subscription transaction, in the client's reference format, with optional GSTIN and Business Name asked on the payment page (G02 BR-CR-379, BR-CR-382 to BR-CR-385, BR-CR-390) | November CR adds to the earlier rule; reference format, GSTIN length ("16 characters") and invoice numbering are open | Needs decision |
 | C-74 | Image-request expiry | Approval/rejection status never expires; the 72-hour nullification does not apply (G05 BR-MS-033) | As built: an image request expires after 72 hours with no answer (G16 BR-PD-0397, BR-PD-0711, BR-PD-0961) | As built differs from the requirement | Needs decision |
 | C-75 | Phone-number reveal on tenant demands | Confirm/approve flow with a 24 h reminder and 72 h nullification (G03 BR-DQ-105/106; G04 BR-REQ-112) | As built: "View number" is instant for properties and non-brand demands; only brand demands need approval (G16 BR-PD-0070). The tenant notification text still says "Approve the request" (BR-PD-1051, BR-PD-1232) | As built agrees with C-03 (only Retail/F&B brands accept or reject); the leftover notification text needs a fix or a decision | Needs decision |
@@ -368,6 +368,17 @@ Scope: core business-rule groups G02–G12, authoritative documents only. From 2
 | C-82 | Managed Space seat minimum | Form accepts only more than 20 seats (G04 BR-REQ-066; G06 BR-FLD-029) | As built: 20 or more seats (G16 BR-PD-1077, BR-PD-1103, BR-PD-1110) | Off by one; see C-64 and D-21 | Needs decision |
 | C-83 | Media size limits | Images <2 MB, video <5 MB (G04 BR-REQ-013; G06 BR-FLD-036) or images 5 MB, video 15 MB (G05 BR-MS-125) | As built: photo 5 MB, video 20 MB, PDF 10 MB, profile photo 2 MB (G16 BR-PD-0358, BR-PD-0360, BR-PD-0359, BR-PD-0333), the same as G08 Journey (BR-PG1-226) | Unresolved (D-16) | Needs decision |
 | C-84 | Journey documents versus the app on SIT | Documented behaviour in the persona journeys (G16 BR-PD-0145 to BR-PD-1573) | Observed behaviour, 270 checked rows (G16 "main Docs findings", BR-PD-2198 to BR-PD-2467) | Each row needs triage: correct the document or log a defect | Needs decision |
+| C-85 | Store type when adding an Enterprise brand Format | Store type is Mandatory for F&B relevance (G07 BR-REL-156, confirmed 5 Nov); on 19 Nov Store Type was also called a compulsory input for both Demand and Property (G07 BR-REL-189) | Control Panel V2.1 (HISTORY): Store type, Brand picture, End use and OC required are not mandatory in Add Format; Himanshu's comment of 2026-11-13 confirms (G11 BR-ADM-115) | Different screens (format pre-fill vs demand scoring); a format saved without Store type gives an F&B demand with no Store type | Needs decision |
+| C-86 | Bug priority scale and SLAs | Bug Triage Process deck (12 Nov): P0 site down, ack 1h / hotfix 24h; P1 ack 4h / next weekly release; P2/P3 2–3 sprints or backlog (G01 BR-DEL-333 to BR-DEL-355) | Production On-call Sheet "Severity & SLA" tab: P1–P4, P1 Critical ack 15 min / resolve 4–8 h (G01) | Two scales in force | Needs decision |
+| C-87 | Notification matrix: which one is current | "Notification Final" tab (G04 BR-REQ-105, BR-REQ-107, BR-REQ-111; sheet modified 2026-10-10): 27 events in one list; channels Toast, Push, WhatsApp, Email; "in daily digest" and "counts to daily cap" columns | "Notification Updated-3 Nov" (G12 BR-NTF-019 to BR-NTF-104; created 2026-12-03): 86 notifications by recipient (Agent, Individual Brands, Individual Office/Managed Space Occupier, Keydemand Team, Admin, Enterprise Users); channels WhatsApp, Email, Notification, Toast; no Push, no daily cap, no digest column | The 3 Nov matrix is later and wins on triggers, channels and texts. It does not say that Push, the daily cap or the 6 pm digest for users are withdrawn. As built: push is a live channel and the 18:00 digest is unchanged (G16 BR-PD-2485, 13 Nov) | Needs decision |
+| C-88 | Daily cap and digest, matrix versus the product as built | New matrix has no daily cap; the only digest is a Keydemand Team "Daily Digest" email around 6 pm, and Agents get weekly city digests (G12 BR-NTF-041, BR-NTF-042, BR-NTF-080) | As built: a daily digest runs at 18:00 India time, and a daily cap holds some events for it (G16 BR-PD-0061, BR-PD-0087); code merged 13 Nov still sends push and keeps the 18:00 digest (G16 BR-PD-2485) | G16 never overrides a requirement; confirm whether the cap and the 18:00 digest stay | Needs decision |
+| C-89 | Who owns a new lead | Auto-assignment by name: Agent leads to one named person; incomplete Retail, F&B, Office and Managed leads to another (G02 BR-CR-398, BR-CR-399, November 2026 sprint) | Leads Filters Spec (20 Nov): default owner by lead type — Agent success, Inside sales, "None · shown once assigned", the KD team members assigned to the project, the users assigned to that city (G10 BR-KDT-164 to BR-KDT-171) | The spec is later but presents owners as the existing lead-types page; the two use different lead groupings | Needs decision |
+| C-90 | Where a project enquiry lands | Project enquiries from registered and unregistered users must come to listing leads and to Projects as well (G02 BR-CR-410, approved 17 Nov) | "Project interest" leads go to the KD team members assigned to the project and are won at "Site visit done" (G10 BR-KDT-168); Admin gets "New Project Lead" and the assigned team member "Assigned Project Lead" (G12 BR-NTF-065, BR-NTF-094) | Consistent if "listing leads" means the Leads page of the project's owner; BR-CR-410 is one terse line. As built since 20 Nov: a logged-out "Enquire Now" on a project is a project-interest enquiry in the same list as a member's Show Interest, no longer a marketing lead only (G16 BR-PD-2481, in PROD) | Needs decision |
+| C-91 | Managed Space in a mixed-use project | Proposal under discussion: an Office Lease Demand can match a Project containing Managed Space, and a Managed Space Demand can match a mixed-use Project containing Managed Space; Business leans to treating a Managed Space Centre separately (G07 BR-REL-196, BR-REL-204, BR-REL-208; 3 Dec) | As built on 4–5 Nov: a managed centre project is relevant only to Managed Space demands, and a mixed-use project is never relevant to them (G16 BR-PD-0992, BR-PD-1173). As built since PR #375 (3 Dec, UAT only): managed space is projects only, and a mixed-use project whose classes include managed space still matches a Managed Space demand (G16 BR-PD-2487 to BR-PD-2489) | Pending Business confirmation in G07. The code now allows the mixed-use match, which is the opposite of the earlier journey text and of the "treated separately" comment of 3 Dec | Needs decision |
+| C-92 | Enterprise contact Email at onboarding | Add Brand form lists Email id with no mandatory mark (G11 Version 2.0 Control Panel, BR-ADM-061, BR-ADM-063) | Control Panel V2.1 (HISTORY block, revision of 2026-11-18): Email is mandatory for the Enterprise Retail & F&B contact (G11 BR-ADM-114); it was optional on 13 Nov. As built since 24 Nov: an Enterprise brand cannot be created without About and the account holder's email (G16 BR-PD-2490, in PROD), which matches the 18 Nov edit | The later edit is in a document marked HISTORY; confirm that it is the working copy | Needs decision |
+| C-93 | Moderation of new listings | New listings start as pending and only approved listings appear in discovery (G04 BR-REQ-186, BR-REQ-188, BR-REQ-211; G05 BR-MS-261, Phase 2) | As built: a customer's new property or requirement goes live as soon as it is posted, in every environment; there is no moderation queue (G16 BR-PD-2476, PR #329, in the PROD build of 27 Nov) | The pull request cites a business decision of 2026-11-18, but no document in G02–G12 records it | Needs decision |
+| C-94 | Agent leads: what counts | Agent lead and enquiry types as documented in the journeys and requirements (for example G04 BR-REQ-202: new enquiry, enquiry status update, demand match) | As built since 20 Nov: an agent's leads are image requests received plus numbers viewed, each unlock counted once; property_enquiry, demand_match and project_enquiry are retired types and are not leads (G16 BR-PD-2480) | G16 never overrides a requirement; the notification matrix (G12 BR-NTF-036 to BR-NTF-039) uses the same events | Needs decision |
+| C-95 | Explore Projects size filter | Project card and fields carry Total Project Size (G04 BR-REQ-092; G06 BR-FLD-078) | As built since 23 Nov: Explore → Projects filters by Unit Size (Min / Max, overlap), and the Total Project Size filter is removed (G16 BR-PD-2502, PPDBL-118, "CR row 70") | The field stays on the project; only the filter changed | Resolved-by-rule |
 
 ---
 
@@ -470,7 +481,7 @@ Scope: core business-rule groups G02–G12, authoritative documents only. From 2
 
 ## Source register
 
-Every document in scope, including superseded ones (listed by name only). 4628 business rules from current documents.
+Every document in scope, including superseded ones (listed by name only). 4819 business rules from current documents.
 
 | Group | # | Title | Type | Drive ID | Owner | Modified | Status |
 |---|---|---|---|---|---|---|---|
@@ -481,7 +492,7 @@ Every document in scope, including superseded ones (listed by name only). 4628 b
 | G02 | 5 | Recent enhancements | Google Doc | `1ayBF6ywdSTdCRePAJD7dchfFGOMFSbj9l3FcWAHREso` | pradeepa.pv@futuristglobal.com | 2026-06-30 08:48 UTC | AUTHORITATIVE (for 30 Jun 2026; several items later changed — see Conflicts) |
 | G02 | 6 | Phase 1 - CR's and New Business Rule additions - July 9th | Google Sheet (1 tab) | `1oim_dW0m5wSOUKhM9W2wgHCCLX810uKdA6VbGgKNAIk` | pradeepa.pv@futuristglobal.com | 2026-07-12 18:14 UTC | HISTORY (superseded by Phase 1 - CRs and New Business - Final) |
 | G02 | 7 | Rough 2- My Drafts | Google Doc | `1f1LOJkqKIrq3kgC42h9E6tPlKREqseVBiPj_eicY1ps` | pradeepa.pv@futuristglobal.com | 2026-10-22 09:24 UTC | NON-AUTHORITATIVE (personal draft; document body is empty) |
-| G02 | 8 | Business Rules Template for Keydemand CR's and Enhancements - Post Production | Google Sheet (2 tabs) | `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` | pradeepa.pv@futuristglobal.com | 2026-11-04 | AUTHORITATIVE (post-production CR register, November 2026 sprint; latest dated decisions in this group) |
+| G02 | 8 | Business Rules Template for Keydemand CR's and Enhancements - Post Production | Google Sheet (2 tabs) | `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` | pradeepa.pv@futuristglobal.com | 2026-11-18 | AUTHORITATIVE (post-production CR register, November 2026 sprint; latest dated decisions in this group; re-checked 2026-12-04) |
 | G03 | 1 | Doubts and Clarifications -Keydemand June 1, June 2 | Google Doc | `1NMBg9D8TE6-qfgRpSAoUgVB5haWSyTlXZ-HL4Q37x-k` | pradeepa.pv@futuristglobal.com | 2026-06-02 | AUTHORITATIVE |
 | G03 | 2 | Notifications and Keydemand Team Flows Doubts | Google Doc | `1ihxwI1Jw1zquhADpY_jTOw-FPf9Box4JRo52OVeKdcw` | pradeepa.pv@futuristglobal.com | 2026-06-05 | AUTHORITATIVE |
 | G03 | 3 | Agent User Dashboard - Gaps and Clarifications | Google Doc | `1ZHkBPdxI-iN-k8wf0ZbR4caJUxuBmlC3U5qK7XaMPe0` | pradeepa.pv@futuristglobal.com | 2026-05-28 | AUTHORITATIVE |
@@ -494,6 +505,7 @@ Every document in scope, including superseded ones (listed by name only). 4628 b
 | G04 | 4 | STORIES | Google Doc | `1mu6LvvT48_YYalvQ1eEEyUOkou4vxiJx9ZYm6vgWIoo` | pradeepa.pv@futuristglobal.com | 2026-04-08 | AUTHORITATIVE as the only user-story backlog — but written from doc #6 (v2 "Product Requirements", Mar 2026); many ACs are overridden by #1/#2/#3 (flagged) |
 | G04 | 5 | Epics | Google Doc | `1AvBwlAm-7olxkqe4AwqYKI5hv__adTE-qtsMG64U3is` | pradeepa.pv@futuristglobal.com | 2026-03-13 | AUTHORITATIVE as the only epic index (same caveat as #4) |
 | G04 | 6 | Product Requirements | Google Doc | `1cItzZ2AKsqzt3UnOi9RYMs3eaDO2-UxluhGCVwyLUMc` | pradeepa.pv@futuristglobal.com | 2026-03-19 | HISTORY (superseded by Product Requirments (1)-FINAL OCT 2 and Keydemand_PRD_v1) |
+| G04 | 7 | Product Requirments (3).xlsx | Excel .xlsx (5 tabs, 3 hidden) | `1Al39CXgHI1XjTK9P0KKFsemcfAuBewTX` | pradeepa.pv@futuristglobal.com | 2026-12-03 | AUTHORITATIVE for its new tab only: "Notification Updated-3 Nov", transcribed in group 12 as *Notification Updated-3 Nov.md*. Its other tabs (Property Input Fields (2), Property Input Fields (3), Notification, Notification Final) are identical to the same tabs of doc 1 and are not repeated (checked 2026-12-04: 100%, 100%, 98.9% and 98.5% of text pieces present; the rest are link and comment-marker lines) |
 | G05 | 1 | Version 1.0 Master Sheet Fields- Story wise - Phase 1 - FINAL | Google Doc | `1cHdivqBmfSS08uMiRJd_otlDaD1acAg7yuXBKx8FM-0` | pradeepa.pv@futuristglobal.com | 2026-10-08 | AUTHORITATIVE (Phase 1) |
 | G05 | 2 | Master Sheet Fields- Story wise - Phase 2 - FINAL -Epic 13 to 18 | Google Doc | `13kg6W0GHO_2SMKGQadXlFrz-McuKKL0_bQ79AuLp3pI` | pradeepa.pv@futuristglobal.com | 2026-07-06 | AUTHORITATIVE (Phase 2 scope — EP-013 to EP-018) |
 | G05 | 3 | Master Sheet Fields- Story wise - Phase 1 - FINAL | Google Doc | `1bMWbCXa7y4FUAGeXfAGo_loEbwSziCebyOcXEP7p0R4` | pradeepa.pv@futuristglobal.com | 2026-09-07 | HISTORY (superseded by Version 1.0 Master Sheet Fields- Story wise - Phase 1 - FINAL) |
@@ -508,8 +520,11 @@ Every document in scope, including superseded ones (listed by name only). 4628 b
 | G07 | 2 | Properties and projects relavancy/similar matches | Google Sheet, 2 tabs | `1QNT9o_tREQro2OFa9uhx58ZDlJpGhKHpRWExI_FYIIU` | arvind.m@futuristglobal.com | 2026-10-10 | AUTHORITATIVE |
 | G07 | 3 | Images for Demand -Relevancy and Enterprise End Use as discussed in Client call today(8th October) | Google Doc | `1To607MwaovFvLD7jj2spXYhhRPv_AsdaidcHvm8tof4` | pradeepa.pv@futuristglobal.com | 2026-10-14 | AUTHORITATIVE |
 | G07 | 4 | Keydemand Relevancy — Business Guide - DO NOT TAKE. .docx | Word (.docx) | `1cM4ZE069Xb12FWrItTipiSOp6oKrPKfB` | pradeepa.pv@futuristglobal.com | 2026-10-06 | NON-AUTHORITATIVE (title says "DO NOT TAKE"; body says "DO NOT USE THIS DOCUMENT") |
-| G07 | 5 | KeyDemand V2 Relevance Logic – Business Approval | Google Sheet, 4 tabs | `1pO37bzXWSkpT_-poaFu1XI73e1319ZWWzejLAt02Ur8` | sithara.j@futuristglobal.com | 2026-11-05 | AUTHORITATIVE (field-level V2 match scoring for Office, Retail, F&B, Managed Space; newer than Relevancy Logics.xlsx; added 2026-11-01; re-checked 2026-11-06) |
-| G07 | 6 | PR-to-V2_Relevance_Implementation_Tracker | Google Sheet (1 tab) | `1H1GduVqzQnP-KT163CpRCPgpfCIH7NYqqos7VpaANHI` | sithara.j@futuristglobal.com | 2026-11-05 | AUTHORITATIVE (implementation tracker for the V2 relevance logic: PR vs V1 vs V2 schema, gaps, open questions and dated decisions per field; status and notes change often; added 2026-11-06) |
+| G07 | 5 | KeyDemand V2 Relevance Logic – Business Approval | Google Sheet, 4 tabs | `1pO37bzXWSkpT_-poaFu1XI73e1319ZWWzejLAt02Ur8` | sithara.j@futuristglobal.com | 2026-11-25 | AUTHORITATIVE (field-level V2 match scoring for Office, Retail, F&B, Managed Space; newer than Relevancy Logics.xlsx; added 2026-11-01; re-checked 2026-11-06, 2026-11-15 and 2026-12-04) |
+| G07 | 6 | PR-to-V2_Relevance_Implementation_Tracker | Google Sheet (1 tab) | `1H1GduVqzQnP-KT163CpRCPgpfCIH7NYqqos7VpaANHI` | sithara.j@futuristglobal.com | 2026-11-24 | AUTHORITATIVE (implementation tracker for the V2 relevance logic: PR vs V1 vs V2 schema, gaps, open questions and dated decisions per field; status and notes change often; added 2026-11-06; re-checked 2026-11-15 and 2026-12-04) |
+| G07 | 7 |  V2 – Demand-Project Relevance Logic v1.0 | Google Sheet, 2 tabs | `11PjNDgPoN59LPt2jiGRw31xTzz6NAs7wwEKSzESRqoU` | sithara.j@futuristglobal.com | 2026-12-03 | AUTHORITATIVE (field-level V2 scoring for Demand ↔ Project relevance: Retail/F&B/Office and Managed Space; newer than the "Project Relvancy" tab of Relevancy Logics.xlsx; working sheet with open points; added 2026-12-04) |
+| G07 | 8 | KeyDemand V2 ML – Field-wise Backend & Business Clarification Register— all 15 relevance fields | Google Doc | `1YY52EeUbJVdLT-uo_bAbVq5glJwCZcTBBdpZbfOC5TY` | sithara.j@futuristglobal.com | 2026-11-24 | AUTHORITATIVE (question-and-answer log of the 17–20 Nov 2026 Backend and Business clarifications for the 15 relevance fields, with 25 comments; added 2026-12-04) |
+| G07 | 9 | KeyDemand V2 ML – Production Data-Readiness Analysis (Discussion Reference) | Google Doc | `1QVEXd4Tb0zjFM1HCJJ9tHOSAjIo1FYSAiKiWKNRiMNs` | sithara.j@futuristglobal.com | 2026-11-18 | AUTHORITATIVE (V2 production data analysis per relevance field, 942 Demands and 462 Properties; discussion reference, data facts only; added 2026-12-04) |
 | G08 | 1 | Version 1.0 - Landing Page Main- Unregistered User Flow, Enterprise Solutions Page, About Us | Google Doc | `1QTO_ZrDd_Z3Z-UdeJDuqYQjkUSHjUiPDeJoMpv2cnCc` | pradeepa.pv@futuristglobal.com | 2026-10-15 | AUTHORITATIVE |
 | G08 | 2 | Landing Page Main- Unregistered User Flow, Enterprise Solutions Page, About Us | Google Doc | `1gW6_NYr5I-GjGBtZE19K97o2bUorBqmlCmfWIyYGvRM` | pradeepa.pv@futuristglobal.com | 2026-08-05 | HISTORY (superseded by Version 1.0 - Landing Page Main- Unregistered User Flow, Enterprise Solutions Page, About Us) |
 | G08 | 3 | Version 1.0 Enterprise - Brand(F&B, Retail), Tenant, Managed Space Occupier | Google Doc | `1AYt0SdmjORmTxSEIoZMczSxEQ05r2HUVELQGbCjD8LA` | pradeepa.pv@futuristglobal.com | 2026-10-06 | AUTHORITATIVE |
@@ -533,17 +548,19 @@ Every document in scope, including superseded ones (listed by name only). 4628 b
 | G10 | 5 | Keydemand team- Specific Page | Google Doc | `1ltuysizKtddbyFNpYRs836Oh57TvwdSEz0QLM5sx2Ck` | pradeepa.pv@futuristglobal.com | 2026-07-29 | HISTORY (superseded by Version 2.0 Keydemand Team Specific Page - Registered) |
 | G10 | 6 | Version 1.0 - Keydemand Team- Dashboard 30062026 - Final.docx | Word (.docx) | `1Iql1n5LaO46KTs3ticv3Hfk33E2d32Y2` | pradeepa.pv@futuristglobal.com | 2026-08-10 | AUTHORITATIVE (dashboard family) |
 | G10 | 7 | Keydemand Team- Dashboard 30062026 - Final.docx | Word (.docx) | `1Dck2ggJdwOHxreN5hV0DFrBndchuHbcr` | pradeepa.pv@futuristglobal.com | 2026-08-12 | HISTORY (superseded by Version 1.0 - Keydemand Team- Dashboard 30062026 - Final.docx) |
+| G10 | 8 | Keydemand_Leads_Filters_Spec (1).pdf | PDF (10 pages) | `1hPJPsePj_uRBrMyd3j8hAgsxm71WZsfj` | pradeepa.pv@futuristglobal.com | 2026-11-20 | AUTHORITATIVE (design spec: the eight lead types and the search, filters and sort on each Leads tab of the team dashboard; added 2026-12-04) |
 | G11 | 1 | Version 2.0 Control Panel V2.1 -0 .docx | docx | `1Kv7FiKdeRP53F0vYiV8THEdMNrlvgSM4` | pradeepa.pv@futuristglobal.com | 2026-10-29 (re-checked 2026-11-01: text unchanged from the 2026-10-09 version) | AUTHORITATIVE |
 | G11 | 2 | Version 1.0 Control Panel V2.1 -0.docx | docx | `1TzelTFc-ie1E1pp1zFwMXDEAI8RGhvEA` | pradeepa.pv@futuristglobal.com | 2026-10-04 | HISTORY (superseded by Version 2.0 Control Panel V2.1 -0) — note: content is actually the Phase 1 platform BRD (EP-001…EP-019), not a Control Panel spec |
-| G11 | 3 | Control Panel V2.1 -0 Keydemand.docx | docx | `1CcjZcH6RU1G48AW47ZqjrcsoGfPOhlyy` | pradeepa.pv@futuristglobal.com | 2026-10-14 | HISTORY (superseded by Version 2.0 Control Panel V2.1 -0). **VERSION CONFLICT, user to confirm** (see top) |
+| G11 | 3 | Control Panel V2.1 -0 Keydemand.docx | docx | `1CcjZcH6RU1G48AW47ZqjrcsoGfPOhlyy` | pradeepa.pv@futuristglobal.com | 2026-11-18 (was 2026-11-13, 2026-10-14) | HISTORY (superseded by Version 2.0 Control Panel V2.1 -0). **VERSION CONFLICT, user to confirm** (see top) |
 | G11 | 4 | Super Admin, Normal Admin what they can do | gdoc | `1qh1Uh-T8MWhGs2WumwpJY8mzXv3v9UhEVE2N4vp2cak` | pradeepa.pv@futuristglobal.com | 2026-08-27 | AUTHORITATIVE |
 | G11 | 5 | Keydemand Admin | gdoc | `1drGbp4uUpXFFrLQka8Vfg1s2HIR7QlJgg7iM1AwNomg` | pradeepa.pv@futuristglobal.com | 2026-06-11 | AUTHORITATIVE |
 | G11 | 6 | Overview of Keydemand Backend and Admin Control - Phase 1 | gdoc | `1tJjfwBQiPdCqbkNC172vcMam7uSjZwZq2AFbpv_qMnQ` | pradeepa.pv@futuristglobal.com | 2026-05-19 | AUTHORITATIVE |
 | G11 | 6a | KeyDemand Daily Summary.pdf (linked from doc 5) | pdf | `1UBbIFk4jDgHOXmAXl3gvS9RjfiPsW452` | — | — | Referenced attachment of doc 5. Read to define the admin email content |
 | G12 | 1 | Reference Guide to User Roles, CTA's, Dev Links, Tech Stack for Keydemand V2 Platform | Google Doc | `13IxQfdp4HhjqRNUp3K6rGDf1y454LstSLOE-z0CNkE4` | pradeepa.pv@futuristglobal.com | 2026-09-22 | AUTHORITATIVE (for Dev links, Tech stack, CTAs, Persona journeys; for role-journey text that overlaps doc 2, doc 2 is newer and wins — see Group notes) |
 | G12 | 2 | Reference Guide to User Roles on Keydemand Platform | Google Doc | `1v84nXG7_YORBZH2okgSiOfibYemXa7zZ3KK9KliOqcM` | pradeepa.pv@futuristglobal.com | 2026-10-06 | AUTHORITATIVE (complementary; newer revision of the role-journey/access sections) |
-| G12 | 3 | Notifications Breakdown | Google Doc | `1HkwJ-9ZHhL9snZmncJVg0iWImGh_L5lBKWdkgYDAZPo` | pradeepa.pv@futuristglobal.com | 2026-10-16 (content as read); 2026-10-30 emptied and renamed "Rough 2" in Drive | AUTHORITATIVE, last-known content (explainer of notification-matrix column semantics only; the matrix itself is not in this doc) |
+| G12 | 3 | Notifications Breakdown | Google Doc | `1HkwJ-9ZHhL9snZmncJVg0iWImGh_L5lBKWdkgYDAZPo` | pradeepa.pv@futuristglobal.com | 2026-10-16 (content as read); 2026-10-30 emptied and renamed "Rough 2" in Drive; 2026-11-13 and 2026-12-03 modified again, still "Rough 2" and still empty | AUTHORITATIVE, last-known content (explainer of notification-matrix column semantics only; the matrix itself is not in this doc) |
 | G12 | 4 | HTL workflow | Google Doc | `1eUnwSbr1CxBnc1VANFYdSp2h92QsTOeXAaGmcaZDtsQ` | pradeepa.pv@futuristglobal.com | 2026-06-30 | AUTHORITATIVE |
+| G12 | 5 | Notification Updated-3 Nov.md | Markdown file | `1fX9U-Du_DaNJkn1tlg6PfjPyCq9QEull` | pradeepa.pv@futuristglobal.com | 2026-12-03 | AUTHORITATIVE (latest notification matrix, by recipient: 86 notifications with WhatsApp, Email, Notification and Toast texts; same content as the "Notification Updated-3 Nov" tab of Product Requirments (3).xlsx `1Al39CXgHI1XjTK9P0KKFsemcfAuBewTX` and the Google Doc copy `1cydnWEk_1fyhoHQ22enR3n_uZPlImtSvNlo2-fOH1iw`; added 2026-12-04) |
 | G16 | 1 | PRODUCT-DOCUMENTATION-Keydemand Phase 1.md | Markdown file | `16bNpRanUa26t4ghlQS_YMTFobZiEPEqC` | pradeepa.pv@futuristglobal.com | 2026-11-01 | AUTHORITATIVE (as-built product overview, status date 2026-10-28) |
 | G16 | 2 | Unregistered-Journey.md | Markdown file | `1ZHgE0tipCzoNLRzWTZPCcopQy8JUGZv-` | arvind.m@futuristglobal.com | 2026-11-04 | AUTHORITATIVE (as-built journey of the Unregistered User persona; app-checked revision, published as "Unregistered User Journey with Screenshots.pdf") |
 | G16 | 3 | Agent-Journey.md | Markdown file | `10SO1kaDJqvv0np2sQtnw8VziYf9ue9Ir` | arvind.m@futuristglobal.com | 2026-11-03 | AUTHORITATIVE (as-built journey of the Agent persona; app-checked revision, published as "Agent Journey with Screenshots.pdf") |
@@ -565,6 +582,8 @@ Every document in scope, including superseded ones (listed by name only). 4628 b
 | G16 | 19 | Managed Space Operator Complete Journey-Product Documentation.md | Markdown file | `1PZ5i98eGEtCrJsJE07JMOpRpT8UiJYMv` | pradeepa.pv@futuristglobal.com | 2026-11-02 | HISTORY (superseded by Managed-Operator-Journey.md) |
 | G16 | 20 | Developer  Operator Complete Journey-Product Documentation.md | Markdown file | `1ja-gh_laEk9A3mJGS8oXFVfpGw1Stk24` | pradeepa.pv@futuristglobal.com | 2026-11-02 | HISTORY (superseded by Developer-Journey.md) |
 | G16 | 21 | Keydemand team - User Journey-Product Documentation.md | Markdown file | `1cVt2ONFHxZjtFn9YE5h3wBz1FHkkfRse` | pradeepa.pv@futuristglobal.com | 2026-11-02 | HISTORY (superseded by Keydemand-Team-Journey.md) |
+| G16 | 22 | Keydemand: Product Explainer Script | Google Doc | `1x5PSIII6I1LIOXoxkXmVBQcJWv8PU768rZFr-UVlEJ8` | pradeepa.pv@futuristglobal.com | 2026-12-01 | AUTHORITATIVE (voiceover script and shot list for a product explainer video, 13 scenes; linked from the Delivery Plan; added 2026-12-04) |
+| G16 | 23 | Keydemand-V2 code repository — changes merged 4 Nov to 3 Dec 2026 | GitHub repository (merged pull requests) | `github-Keydemand-V2-merged-prs-2026-11-04` | Keydemand-Org | 2026-12-03 | AUTHORITATIVE (as built after the journey documents: 44 merged changes, 33 with their descriptions, and where each is live; added 2026-12-04) |
 
 ---
 
@@ -580,11 +599,11 @@ Every document in scope, including superseded ones (listed by name only). 4628 b
 | 5 | Recent enhancements | Google Doc | `1ayBF6ywdSTdCRePAJD7dchfFGOMFSbj9l3FcWAHREso` | pradeepa.pv@futuristglobal.com | 2026-06-30 08:48 UTC | AUTHORITATIVE (for 30 Jun 2026; several items later changed — see Conflicts) |
 | 6 | Phase 1 - CR's and New Business Rule additions - July 9th | Google Sheet (1 tab) | `1oim_dW0m5wSOUKhM9W2wgHCCLX810uKdA6VbGgKNAIk` | pradeepa.pv@futuristglobal.com | 2026-07-12 18:14 UTC | HISTORY (superseded by Phase 1 - CRs and New Business - Final) |
 | 7 | Rough 2- My Drafts | Google Doc | `1f1LOJkqKIrq3kgC42h9E6tPlKREqseVBiPj_eicY1ps` | pradeepa.pv@futuristglobal.com | 2026-10-22 09:24 UTC | NON-AUTHORITATIVE (personal draft; document body is empty) |
-| 8 | Business Rules Template for Keydemand CR's and Enhancements - Post Production | Google Sheet (2 tabs) | `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` | pradeepa.pv@futuristglobal.com | 2026-11-04 | AUTHORITATIVE (post-production CR register, November 2026 sprint; latest dated decisions in this group) |
+| 8 | Business Rules Template for Keydemand CR's and Enhancements - Post Production | Google Sheet (2 tabs) | `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` | pradeepa.pv@futuristglobal.com | 2026-11-18 | AUTHORITATIVE (post-production CR register, November 2026 sprint; latest dated decisions in this group; re-checked 2026-12-04) |
 
 **Conventions used in this section**
 - BR numbering: BR-CR-001…205 are the rows of the Final sheet (authoritative register). BR-CR-206 onward are rules found in the other docs that are **not** already stated identically in the Final sheet (new rules, extra detail, or a different value). Where a doc repeats a Final-sheet rule word-for-word or near-verbatim, it is cross-referenced ("also stated: BR-CR-xxx") instead of being re-numbered.
-- BR-CR-376…409 are the post-production change requests of the November 2026 sprint sheet (added 2026-11-06). That sheet has its own local Rule IDs (BR-001…BR-016); they are quoted as "sheet BR-0NN".
+- BR-CR-376…410 are the post-production change requests of the November 2026 sprint sheet (added 2026-11-06; BR-CR-410 added 2026-12-04). That sheet has its own local Rule IDs (BR-001…BR-017); they are quoted as "sheet BR-0NN".
 - Comments in Google Docs are shown inline as `⟦comment <id> start⟧ … ⟦comment <id> end — <author> (<date>, <status>): "<text>"⟧`.
 - Struck-through text in the source is shown as `~~text~~ *(struck through in source)*`.
 - No passwords, OTPs, keys or tokens appear in any of these documents; nothing was redacted.
@@ -2136,14 +2155,14 @@ To support internal sales and BD staff (who may not be tech-savvy), the portal u
 
 ---
 ### Business Rules Template for Keydemand CR's and Enhancements - Post Production  [AUTHORITATIVE]
-**Source:** Google Sheet · ID `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` · owner pradeepa.pv@futuristglobal.com · created 2026-10-30, modified 2026-11-04 · tabs read: Business Rule Changes-November 2026 Sprint (A1:AA999, 16 populated rows), Keydemand Product Backlog & Traceability Matrix (A1:W1000, 78 populated rows) · read coverage: 100% of cell values in both tabs · linked from the Delivery Plan, tab "Phase 2.1 Important Links", as "Final Business Rules Excel Copy" · unreadable on 2026-11-01, readable since 2026-11-06.
+**Source:** Google Sheet · ID `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` · owner pradeepa.pv@futuristglobal.com · created 2026-10-30, modified 2026-11-18 · tabs read: Business Rule Changes-November 2026 Sprint (A1:AA999, 17 populated rows), Keydemand Product Backlog & Traceability Matrix (A1:W1000, 78 populated rows) · read coverage: 100% of cell values in both tabs · linked from the Delivery Plan, tab "Phase 2.1 Important Links", as "Final Business Rules Excel Copy" · unreadable on 2026-11-01, readable since 2026-11-06. · re-checked 2026-12-04 against the 2026-11-18 revision (xlsx export, both tabs compared cell by cell): one new row, sheet BR-017; the backlog tab is unchanged.
 
 #### Content
 
-##### Tab "Business Rule Changes-November 2026 Sprint" (post-production CR register, rows 1–16)
+##### Tab "Business Rule Changes-November 2026 Sprint" (post-production CR register, rows 1–17)
 Columns: Rule ID · Feature / Area · JIRA -Id · Type of Request · Current Behavior (As-Is) · New Business Rule (To-Be) · Questions to Confirm · Edge Cases · Business Comments · Status · Business Rule confirmed on.
 Notes on the source layout:
-- The sheet's own Rule IDs (BR-001 … BR-016) are local to this sheet. They are not the `BR-CR-…` IDs of this knowledge base. There is no BR-008.
+- The sheet's own Rule IDs (BR-001 … BR-017) are local to this sheet. They are not the `BR-CR-…` IDs of this knowledge base. There is no BR-008.
 - Every row has Type of Request = "Change Request" and Status = "Approved".
 - Seven rows carry a placeholder sentence in the JIRA -Id column instead of an ID.
 
@@ -2164,6 +2183,7 @@ Notes on the source layout:
 | BR-014 | FG-06 / FG-12: Control Panel Navigation & Outcomes | PPBL-21 | Change Request | Outcome counts on the control panel are static and not clickable | Each outcome count must be clickable and open its section with the new entries shown (e.g. New Demands: 4 opens Demands with those 4 new demands). Do add redirection for ease use | Does the dev concern (extra API calls) block this? Should 'new' reset after the count is clicked? Are filters kept when navigating back? | Count is 0; count changes between viewing and clicking; user lacks permission for the target section. | Dev comment: no re-routing from the dashboard to avoid unnecessary API calls - needs decision. Related to BR-007 | Approved | Nov 3 |
 | BR-015 | FG-06 / FG-08 / FG-12: Automated Lead Routing | PPBL-25 | Change Request | New leads are assigned manually to users from the control panel | Auto-assign new leads from the backend: Agent leads go to Karan Kajalkar. Retail, F&B, Office and Managed (incomplete) leads go to Shamli. Since they are incomplete, Shamli will co-ordinate with them and  fix them. | Assign to named people or roles (to handle leave/attrition)? What field decides the lead category? Who handles uncategorised leads? | Assignee on leave; lead fits multiple categories; manual override/reassignment needed. | To be discussed with the Dev team. Priority: P2 - High | Approved | Nov 3 |
 | BR-016 | FG-01: Global Field Rules (Filters) | PPBL-26 | Change Request | Filters slider limits for properties and demands | Filter<br>Max and Min<br>Carpet area<br>50 to 1,00,0000<br>Built-up area<br>70 to 1,50,00,000<br>Rent per month<br>5,000 to 50,00,00,000<br>Ceiling height<br>8 to 60<br>Frontage<br>50 to 2000<br>Car parking<br>0 to 10,000<br>Bike parking<br>0 to 25,000<br>Lease tenure<br>1 to 99<br>Lock-in period<br>0 to 240 |  |  |  | Approved | Nov 4 |
+| BR-017 | FG-06 / FG-12: Project Enquiries & Lead Management |  | Change Request |  | Registered Users and Unregistered Users  - Project Enquiries must come to lisitng leads and Projects also-yes |  |  |  | Approved | Nov 17 |
 
 BR-016 filter limits, restated as a table (same values as the cell above):
 
@@ -2318,8 +2338,10 @@ All rules below are post-production change requests with Status "Approved". They
 - **BR-CR-407** — [Filter limits] Lease tenure filter slider: min 1, max 99. _(§ November 2026 Sprint › sheet BR-016, JIRA PPBL-26)_
 - **BR-CR-408** — [Filter limits] Lock-in period filter slider: min 0, max 240. _(§ November 2026 Sprint › sheet BR-016, JIRA PPBL-26)_
 - **BR-CR-409** — [Traceability] Post-production CRs are tagged to one of 15 Feature Groups, FG-01 … FG-15 (names in the Feature Group lookup table above), and the backlog is organised as 20 epics (EP-001 … EP-019 plus EP-004U). _(§ Keydemand Product Backlog & Traceability Matrix R4–R22)_
+- **BR-CR-410** — [Project enquiries] For Registered Users and Unregistered Users, Project Enquiries must come to listing leads and to Projects as well ("-yes"). Approved; confirmed on 17 Nov 2026. No JIRA ID, As-Is text, questions or edge cases are filled in. _(§ November 2026 Sprint › sheet BR-017)_
 
 #### Open questions / ambiguities in this doc
+- Sheet BR-017 (17 Nov 2026) is one short line: "Project Enquiries must come to lisitng leads and Projects also-yes". It does not say which screens are meant (the Listing Leads list and the project's own enquiries list are assumed), who receives the lead, or whether an unregistered user's enquiry needs OTP first. No JIRA ID is given.
 - **Questions still listed on Approved rules.** The "Questions to Confirm" and "Edge Cases" columns are filled on 10 of the 15 rules although every Status is "Approved". None of the questions has a recorded answer in the sheet, except where the To-Be text answers it (BR-002 limit = 1000; BR-005 fields not mandatory; BR-006 month wise).
 - **BR-005 GSTIN length.** The sheet says "total 16 characters". A standard Indian GSTIN has 15 characters. Needs confirmation before the validation is built. It is also unclear whether "Name, number and alphanumeric" describes one field or the two fields (Business Name, GSTIN Number).
 - **BR-016 carpet area maximum.** "1,00,0000" is not a valid digit grouping; it may mean 10,00,000 or 1,00,00,000. Units are not given for any filter (sq.ft, ₹, ft, months or years).
@@ -2342,7 +2364,7 @@ All rules below are post-production change requests with Status "Approved". They
 - **CR Doc (Phase 1 - CR's and New Business Rule additions):** running log created 30 Jun, last modified 27 Sep; contains dated additions (7 Jul, 13 Jul, 14 Jul, 16 Jul, 29 Jul). Its July 29 section is a verbatim copy of the July 29 doc. The undated base content is the source for the July 9th/Final sheet rows (the sheets restate it per row).
 - **June docs (Changes told…, Recent enhancements, both 30 Jun):** earliest decisions; authoritative for their date, superseded where later docs changed a rule.
 - **Rough 2:** empty personal draft.
-- **Business Rules Template … Post Production (created 30 Oct, last modified 4 Nov 2026):** the post-production CR register. Its "November 2026 Sprint" tab holds 15 approved change requests confirmed on 3–4 Nov 2026. These are the latest dated decisions in the group, so they override any earlier rule on the same point. The chronology below continues: … → Final sheet (3 Aug) → **November 2026 sprint sheet (3–4 Nov)**.
+- **Business Rules Template … Post Production (created 30 Oct, last modified 18 Nov 2026):** the post-production CR register. Its "November 2026 Sprint" tab holds 15 approved change requests confirmed on 3–4 Nov 2026 and, since the 18 Nov revision, a 16th confirmed on 17 Nov (sheet BR-017, project enquiries). These are the latest dated decisions in the group, so they override any earlier rule on the same point. The chronology below continues: … → Final sheet (3 Aug) → **November 2026 sprint sheet (3–4 Nov)**.
 - Chronology applied for "latest dated decision wins": 25 Jun → 30 Jun → 7 Jul → 9 Jul sheet → 13/14/16 Jul → 29 Jul → Final sheet (3 Aug, 11:20 UTC) ≈ July 29 doc last edit (3 Aug, 12:11 UTC). Final sheet rows inherited from the base CR list carry the date of the sheet, but where a rule is clearly older text copied forward and a dated meeting note changed it later (e.g., July 13 Office registration), this is flagged rather than silently resolved.
 
 #### Conflicts across docs in this group
@@ -3154,6 +3176,7 @@ Subscription Plans Document - Discarded
 | 4 | STORIES | Google Doc | `1mu6LvvT48_YYalvQ1eEEyUOkou4vxiJx9ZYm6vgWIoo` | pradeepa.pv@futuristglobal.com | 2026-04-08 | AUTHORITATIVE as the only user-story backlog — but written from doc #6 (v2 "Product Requirements", Mar 2026); many ACs are overridden by #1/#2/#3 (flagged) |
 | 5 | Epics | Google Doc | `1AvBwlAm-7olxkqe4AwqYKI5hv__adTE-qtsMG64U3is` | pradeepa.pv@futuristglobal.com | 2026-03-13 | AUTHORITATIVE as the only epic index (same caveat as #4) |
 | 6 | Product Requirements | Google Doc | `1cItzZ2AKsqzt3UnOi9RYMs3eaDO2-UxluhGCVwyLUMc` | pradeepa.pv@futuristglobal.com | 2026-03-19 | HISTORY (superseded by Product Requirments (1)-FINAL OCT 2 and Keydemand_PRD_v1) |
+| 7 | Product Requirments (3).xlsx | Excel .xlsx (5 tabs, 3 hidden) | `1Al39CXgHI1XjTK9P0KKFsemcfAuBewTX` | pradeepa.pv@futuristglobal.com | 2026-12-03 | AUTHORITATIVE for its new tab only: "Notification Updated-3 Nov", transcribed in group 12 as *Notification Updated-3 Nov.md*. Its other tabs (Property Input Fields (2), Property Input Fields (3), Notification, Notification Final) are identical to the same tabs of doc 1 and are not repeated (checked 2026-12-04: 100%, 100%, 98.9% and 98.5% of text pieces present; the rest are link and comment-marker lines) |
 
 Legend used below: **⚠OVERRIDDEN** = rule in a base/older doc that the Oct 2 sheet (or a later authoritative doc) changes. Cell references (e.g. `BB13`) are spreadsheet cells. `<br>` inside table cells = a line break in the source cell.
 
@@ -6946,6 +6969,8 @@ Reference list of brands (with end use), developers, malls, office tenants and m
 
 ##### Tab: Notification Final (current)
 
+> **Superseded on 2026-12-03 (noted 2026-12-04).** A newer notification matrix, "Notification Updated-3 Nov", exists as a tab of *Product Requirments (3).xlsx* and as *Notification Updated-3 Nov.md*; it is transcribed in group 12 (BR-NTF-019 to 104) and wins where it differs from this tab. This tab is kept because doc 1 itself was not changed and because it holds items the new matrix does not: the Push channel, the daily-digest and daily-cap columns, "Listing is 90 days old", and the deactivated/deleted events.
+
 
 ##### Notification Final — Columns A–U: (untitled block)
 
@@ -10379,6 +10404,7 @@ Every epic has Owners "SAT (backend), KRI (frontend)" (EP-010 adds "SIT (ML rank
 - **Keydemand_PRD_v1 08-04-2026 (.docx, created 2026-04-15, modified 2026-06-23)** — user-journey PRD; body dated "8 April 2025" (year typo). Supersedes the March gdoc on journeys, roles and limits.
 - **Access Permissions (2026-05-19/20)** — synthesis of "V1 PRD and Phase 1 Master Document"; adds hard limits (60-day demand expiry, 72-hour contact SLA, 24-hour onboarding, 90-day deactivation).
 - **Product Requirments (1)-FINAL OCT 2 (created 2026-10-04, modified 2026-10-10)** — latest; AUTHORITATIVE per user instruction. Inside it, hidden tabs "Property Input Fields (2)/(3)" and "Notification" are older drafts of "Property & Project Input Fields" (dated 17-06-2026) and "Notification Final".
+- **Product Requirments (3).xlsx (created 2026-12-03)** — a 5-tab Excel export of the requirements sheet. Four tabs repeat doc 1; the fifth, "Notification Updated-3 Nov", is new and is the latest notification matrix (group 12). Doc 1 on Drive was not modified and does not have this tab.
 Decision basis: user instruction (Oct 2 authoritative; PRD v1 base) plus modified dates; no "Version N.N" numbering distinguishes these docs.
 
 #### Conflicts across docs in this group
@@ -14680,8 +14706,11 @@ Business Rules
 | 2 | Properties and projects relavancy/similar matches | Google Sheet, 2 tabs | `1QNT9o_tREQro2OFa9uhx58ZDlJpGhKHpRWExI_FYIIU` | arvind.m@futuristglobal.com | 2026-10-10 | AUTHORITATIVE |
 | 3 | Images for Demand -Relevancy and Enterprise End Use as discussed in Client call today(8th October) | Google Doc | `1To607MwaovFvLD7jj2spXYhhRPv_AsdaidcHvm8tof4` | pradeepa.pv@futuristglobal.com | 2026-10-14 | AUTHORITATIVE |
 | 4 | Keydemand Relevancy — Business Guide - DO NOT TAKE. .docx | Word (.docx) | `1cM4ZE069Xb12FWrItTipiSOp6oKrPKfB` | pradeepa.pv@futuristglobal.com | 2026-10-06 | NON-AUTHORITATIVE (title says "DO NOT TAKE"; body says "DO NOT USE THIS DOCUMENT") |
-| 5 | KeyDemand V2 Relevance Logic – Business Approval | Google Sheet, 4 tabs | `1pO37bzXWSkpT_-poaFu1XI73e1319ZWWzejLAt02Ur8` | sithara.j@futuristglobal.com | 2026-11-05 | AUTHORITATIVE (field-level V2 match scoring for Office, Retail, F&B, Managed Space; newer than Relevancy Logics.xlsx; added 2026-11-01; re-checked 2026-11-06) |
-| 6 | PR-to-V2_Relevance_Implementation_Tracker | Google Sheet (1 tab) | `1H1GduVqzQnP-KT163CpRCPgpfCIH7NYqqos7VpaANHI` | sithara.j@futuristglobal.com | 2026-11-05 | AUTHORITATIVE (implementation tracker for the V2 relevance logic: PR vs V1 vs V2 schema, gaps, open questions and dated decisions per field; status and notes change often; added 2026-11-06) |
+| 5 | KeyDemand V2 Relevance Logic – Business Approval | Google Sheet, 4 tabs | `1pO37bzXWSkpT_-poaFu1XI73e1319ZWWzejLAt02Ur8` | sithara.j@futuristglobal.com | 2026-11-25 | AUTHORITATIVE (field-level V2 match scoring for Office, Retail, F&B, Managed Space; newer than Relevancy Logics.xlsx; added 2026-11-01; re-checked 2026-11-06, 2026-11-15 and 2026-12-04) |
+| 6 | PR-to-V2_Relevance_Implementation_Tracker | Google Sheet (1 tab) | `1H1GduVqzQnP-KT163CpRCPgpfCIH7NYqqos7VpaANHI` | sithara.j@futuristglobal.com | 2026-11-24 | AUTHORITATIVE (implementation tracker for the V2 relevance logic: PR vs V1 vs V2 schema, gaps, open questions and dated decisions per field; status and notes change often; added 2026-11-06; re-checked 2026-11-15 and 2026-12-04) |
+| 7 |  V2 – Demand-Project Relevance Logic v1.0 | Google Sheet, 2 tabs | `11PjNDgPoN59LPt2jiGRw31xTzz6NAs7wwEKSzESRqoU` | sithara.j@futuristglobal.com | 2026-12-03 | AUTHORITATIVE (field-level V2 scoring for Demand ↔ Project relevance: Retail/F&B/Office and Managed Space; newer than the "Project Relvancy" tab of Relevancy Logics.xlsx; working sheet with open points; added 2026-12-04) |
+| 8 | KeyDemand V2 ML – Field-wise Backend & Business Clarification Register— all 15 relevance fields | Google Doc | `1YY52EeUbJVdLT-uo_bAbVq5glJwCZcTBBdpZbfOC5TY` | sithara.j@futuristglobal.com | 2026-11-24 | AUTHORITATIVE (question-and-answer log of the 17–20 Nov 2026 Backend and Business clarifications for the 15 relevance fields, with 25 comments; added 2026-12-04) |
+| 9 | KeyDemand V2 ML – Production Data-Readiness Analysis (Discussion Reference) | Google Doc | `1QVEXd4Tb0zjFM1HCJJ9tHOSAjIo1FYSAiKiWKNRiMNs` | sithara.j@futuristglobal.com | 2026-11-18 | AUTHORITATIVE (V2 production data analysis per relevance field, 942 Demands and 462 Properties; discussion reference, data facts only; added 2026-12-04) |
 
 ---
 ### Relevancy Logics.xlsx  [AUTHORITATIVE]
@@ -14991,13 +15020,34 @@ Use the following images to show for Demand Card Relevancy
 
 ---
 ### KeyDemand V2 Relevance Logic – Business Approval  [AUTHORITATIVE]
-**Source:** Google Sheet · ID `1pO37bzXWSkpT_-poaFu1XI73e1319ZWWzejLAt02Ur8` · owner sithara.j@futuristglobal.com · created 2026-10-05, modified 2026-11-05 · tabs read: Office_V2_Relevance_Logic, Retail_V2_Relevance_Logic, F&B_V2_Relevance_Logic, Managed_Space_V2_Relevance_Logic (4 of 4) · comments: none · read coverage: 100% of cell text · added 2026-11-01 (2026-10-29 revision, xlsx export) · re-checked 2026-11-06 against the 2026-11-05 revision (Sheets API, all 4 tabs in full)
+**Source:** Google Sheet · ID `1pO37bzXWSkpT_-poaFu1XI73e1319ZWWzejLAt02Ur8` · owner sithara.j@futuristglobal.com · created 2026-10-05, modified 2026-11-25 · tabs read: Office_V2_Relevance_Logic, Retail_V2_Relevance_Logic, F&B_V2_Relevance_Logic, Managed_Space_V2_Relevance_Logic (4 of 4) · comments: none · read coverage: 100% of cell text · added 2026-11-01 (2026-10-29 revision, xlsx export) · re-checked 2026-11-06 against the 2026-11-05 revision (Sheets API, all 4 tabs in full) · re-checked 2026-11-15 against the 2026-11-09 revision (Sheets API, all 4 tabs in full; Drive comments: none) · re-checked 2026-12-04 against the 2026-11-25 revision (xlsx export, all 4 tabs in full, every cell compared; cell comments: none)
 
 **Status note:** This is the field-level V2 relevance spec (demand ↔ property/supply) for Office, Retail, F&B and Managed Space. For each field it records the Approved V1 logic, the latest V2 business decision, the Sep 22, 2026 technical/backend confirmations (Sathish) and the Oct 27, 2026 business confirmation (Himanshu). It keeps the same field lists and block weights as *Relevancy Logics.xlsx* (2026-10-14) and adds the per-field scoring, so it is treated as AUTHORITATIVE and newer. Where the two disagree, see *Conflicts across docs in this group*. Project relevancy is out of scope here ("Demand–Project Relevance scope"); *Relevancy Logics.xlsx* still governs projects. The 2026-11-05 revision adds the Nov 3, 2026 technical discussion on Location (Backend/ML split) and the 05 Nov 2026 final confirmation that Store Type is Mandatory for F&B; see *Changes in the 2026-11-05 revision* below.
 
 Notes on transcription: one `#####` block per sheet row. The table gives the Demand field, M/O, Weight, Effective Weight and Supply Field cells. The Comments, Match Score Interpretation, Examples and Latest Decision columns follow word for word. "(merged above)" marks a Weight cell merged with the first row's. Two unlabelled trailing columns on the Other Interested Location rows hold wrapper pseudo-code and are shown as text blocks.
 
 #### Content
+
+##### Changes in the 2026-11-25 revision (re-checked 2026-12-04)
+The sheet now carries the 17–20 Nov 2026 confirmations. Text was added to 54 cells (Office 9, Retail 18, F&B 20, Managed Space 7), all in the "Comments", "Match Score Interpretation" and "Latest Decision / Pending Clarification" columns. Every addition is in place in the blocks below, word for word. New rules BR-REL-180 to 192.
+- **All four tabs — Asset Class, Transaction Type, City, "Latest Decision":** a "Backend Confirmation – November 17, 2026 (Sathish)" paragraph is appended: Backend will filter candidate pairs on Asset Class / Transaction Type / City compatibility before passing them to ML (BR-REL-180).
+- **All four tabs — Location + Other Interested Location, "Latest Decision":** the 17 Nov Backend confirmation (four bullets on Locality comparison and air distances), Himanshu's 18 Nov "Retain the 5 km Location scoring range." and four "Pending Technical Clarifications" are appended (BR-REL-181).
+- **Office, Retail, F&B — Carpet Area, Possession; Managed Space — Possession:** "Match Score Interpretation" gains the compulsory-input sentence; "Latest Decision" gains the 17 Nov Backend and 18 Nov Business confirmations (BR-REL-182, 183).
+- **Office, Retail, F&B — Fitouts, "Latest Decision":** 17 Nov and 18 Nov notes appended (BR-REL-184).
+- **Retail and F&B — Asset Class, "Match Score Interpretation" (G3):** old → "… the confirmed common Mandatory relevance fields plus Store Type, with each applicable field using its finalized V2 Match Score logic."; new → the eight fields are now named in brackets after "Store Type" and a "Business Clarification – November 20, 2026 (Himanshu)" paragraph sets equal weightage for Retail ↔ F&B cross-matching (12.5% each when all eight fields apply); "Latest Decision" (I3) repeats it in short (BR-REL-185).
+- **Retail and F&B — Ceiling Height, Floor, Frontage, Store type:** 17–20 Nov notes appended: Ceiling Height rounding, Floor scoring when Demand Store Type = Any (also a "Business Clarification – November 20, 2026" line in the Floor "Comments" cell), compulsory-input statements, data corrections (BR-REL-186 to 189).
+- **F&B — Cooking Type, Non veg served, "Latest Decision":** 17 Nov and 18 Nov notes appended (BR-REL-190, 191).
+- **Managed Space — Number of seats, "Latest Decision":** 17 Nov and 18 Nov notes appended (BR-REL-192).
+- **Office — Asset Class, "Latest Decision" (I3):** the line "Pending Clarification: None for Office Asset Class." is no longer in the cell; it is removed here.
+
+No rows or columns were added or removed (field rows: Office 8, Retail 12, F&B 14, Managed Space 7). Columns A to E (Demand field, M/O, Weight, Effective Weight, Supply Field) are unchanged in every tab, so no same-asset-class weight or M/O flag changed. Correction made in this re-check: the last Location band reads "\>5 km → 0" in the sheet; the KB had dropped the ">" in four places.
+
+##### Changes in the 2026-11-09 revision (re-checked 2026-11-15)
+- **Office_V2_Relevance_Logic — Other interested location (R10), unlabelled column J (wrapper / relevance-engine implementation note):** old → the cell ended with "Note: Primary Location and Other Interested Locations have equal priority for relevance evaluation. The final scoring applied to each follows the finalized applicable Location logic. The distance-based component remains dependent on the pending Location decision."; new → that Note is removed; the cell now ends with "Relevance Engine → score each using the same applicable Location logic → max() → one final Location Match Score".
+- **Retail_V2_Relevance_Logic — Other interested location (R14), unlabelled column J:** old → the cell contained "Note: The Primary Location + Other Interested Location aggregation approach and use of the highest Match Score are confirmed. The specific Location scoring applied within location_match() will follow the final V2 Location decision, including the pending confirmation on the Location levels/fields and distance-based component." before the closing line "Primary + OILs → score each → max(scores) → one final Location Match Score"; new → that Note is removed; the closing line stays.
+- **F&B_V2_Relevance_Logic — Other interested location (R16), unlabelled column J:** old → the cell ended with "Note: The Primary Location + Other Interested Location aggregation approach and use of the highest Match Score are confirmed. The specific scoring within location_match() will follow the final V2 Location decision, including the pending Location levels/fields and distance-based component."; new → that Note is removed; the cell now ends with "Final Location Match Score = 1.0".
+
+Managed_Space_V2_Relevance_Logic is unchanged: its OIL (R9) column J still ends with the same "Note: … including the pending Location levels/fields and distance-based component." and its OIL "Match Score Interpretation" still says the distance-based component remains pending. No rows, columns, weights, M/O flags or Match Score values changed (field rows: Office 8, Retail 12, F&B 14, Managed Space 7); every other cell is unchanged. No Drive comments.
 
 ##### Changes in the 2026-11-05 revision (re-checked 2026-11-06)
 - **Office_V2_Relevance_Logic — Location + Other Interested Location (R6), "Latest Decision / Pending Clarification" column:** old → the cell ended with the "Weight: Latest live-sheet configuration confirmed — 80% total Mandatory weight …" line; new → one paragraph is appended after it: "\*\*Technical Discussion – Nov 3, 2026:\*\* Sathish proposed that Backend handle initial eligibility filtering, Location comparisons and distance calculations for Primary Location and OIL, passing the required information to ML." (new rule BR-REL-162).
@@ -15095,9 +15145,11 @@ Latest Decision: Office Asset Class remains an exact-match criterion. Cross-matc
 
 Technical / Backend Confirmation – Sep 22, 2026: The standardized V2 backend Asset Class value for Office is office. No additional backend dependency/change was identified for the Office Asset Class logic.  
 
-Pending Clarification: None for Office Asset Class.  
-
 Weight: Latest live-sheet configuration confirmed — 80% total Mandatory weight across 5 Mandatory fields, giving 16% effective weight per Mandatory field.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on Asset Class compatibility before passing them to ML for relevance scoring. Permitted Retail ↔ F&B cross-matching must be preserved.  
 
 ###### Transaction Type
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -15177,6 +15229,10 @@ Pending Clarification: None for Office Transaction Type.
 
 Weight: Latest live-sheet configuration confirmed — 80% total Mandatory weight across 5 Mandatory fields, giving 16% effective weight per Mandatory field.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on Transaction Type compatibility before passing them to ML for relevance scoring.  
+
 ###### City
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -15231,6 +15287,10 @@ Technical / Backend Confirmation – Sep 22, 2026: Sathish confirmed that releva
 Pending Clarification: None for Office City.  
 
 Weight: Latest live-sheet configuration confirmed — 80% total Mandatory weight across 5 Mandatory fields, giving 16% effective weight per Mandatory field.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on City compatibility before passing them to ML for relevance scoring.  
 
 ###### Location + Other Interested Location
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -15384,7 +15444,7 @@ Different Area within same City → distance-based Match Score
 3 km to ≤ 4 km → 0.5  
 4 km to ≤ 5 km → 0.3  
 
-5 km → 0  
+\>5 km → 0  
 Different City → 0  
 
 Supply Location is evaluated against Demand Primary Location and each Other Interested Location using the same Location logic. The highest Match Score is used as the single final Location Match Score. Primary Location and Other Interested Locations have equal priority; OIL has no separate relevance weight.  
@@ -15408,6 +15468,24 @@ Weight: Latest live-sheet configuration confirmed — 80% total Mandatory weight
 \*\*Technical Discussion – Nov 3, 2026:\*\*  
 
 Sathish proposed that Backend handle initial eligibility filtering, Location comparisons and distance calculations for Primary Location and OIL, passing the required information to ML.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+- Backend can provide Locality comparison information, same-parent-Locality indicators and air distances.  
+- ML can independently calculate air distances using available coordinates, avoiding Google API calls where possible.  
+- Backend can assist with populating missing OIL coordinates and provide air distances where ML cannot calculate them independently.  
+- The exact Backend-to-ML input structure will be discussed separately.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Retain the 5 km Location scoring range.  
+
+Pending Technical Clarifications:  
+
+- Method for same-parent-Locality identification and its reuse for Stage-1 labelled-data generation.  
+- Handling of unavailable Primary Location and OIL distances.  
+- Alignment of Backend pre-ML filtering with the 5 km Location scoring range.  
+- Final division of responsibilities between Backend and ML for air-distance calculations.  
 
 ###### Carpet Area (sq. ft.)
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -15463,6 +15541,10 @@ So 0.8 is no longer part of the latest V2 Carpet Area Match Score logic.
 Technical / Representation Status: Dev DB revalidation is complete. Demand currently provides both carpetArea and carpetAreaRange, with carpetArea = carpetAreaRange.min = carpetAreaRange.max in all reviewed populated records; Supply uses single numeric carpetArea.  
 
 Technical / Backend Confirmation – Sep 22, 2026: Demand carpetArea can be used as the primary Carpet Area input for V2 relevance and Stage-1 labelled-data generation. Fallback handling will be retained if the primary value is unavailable; the exact fallback field/order will be finalized after review of the migrated V2 data.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Property Carpet Area is a compulsory input field. A Property should not be published without Carpet Area. If published without it due to a technical error, the Property should not match.  
 
 **Examples:**
 
@@ -15550,6 +15632,14 @@ Pending: If primary Demand carpetArea is unavailable, fallback handling should b
 
 Weight: Latest live-sheet configuration confirmed — 80% total Mandatory weight across 5 Mandatory fields, giving 16% effective weight for Carpet Area.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Carpet Area is measured in square feet. Using carpetAreaRange.min as a fallback when Demand carpetArea is unavailable was suggested but not finalized.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Property Carpet Area is a compulsory input field. A Property should not be published without Carpet Area. If published without it due to a technical error, the Property should not match.  
+
 ###### Possession
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -15589,6 +15679,10 @@ Immediate → Within 3 months → Within 6 months → Within 9 months → After 
 0.8 → Supply available one bucket later  
 0.5 → Supply available two buckets later  
 0 → Supply available more than two buckets later  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Possession is a compulsory input field for Property. If a compulsory Possession value is missing, the record should not proceed to relevance matching, even if published due to a technical error.  
 
 **Examples:**
 
@@ -15646,6 +15740,14 @@ Technical / Backend Confirmation – Sep 22, 2026: Sathish confirmed that Posses
 Pending Clarification: None for Office Possession.  
 
 Weight: Latest Office live-sheet configuration confirmed — 5%.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+ML can convert the stored propertyAvailableFrom categories in its mapping layer.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Possession is a compulsory input field for Property. If a compulsory Possession value is missing, the record should not proceed to relevance matching, even if published due to a technical error.  
 
 ###### Fitouts
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -15738,6 +15840,10 @@ Missing / Not Provided: If Demand Fitouts is missing/not provided, exclude Fitou
 Technical / Backend Clarification – Sep 22, 2026: The reviewed V2 data contains categorical fitOutStatus and Boolean fitoutsRequired / fitoutsAvailable fields. fitOutStatus is populated in the reviewed data, while the Boolean fields are largely unpopulated. Sathish reiterated that Fitouts is an Optional relevance field.  
 
 Weight: Latest Office live sheet confirms Fitouts = 15% as an Optional relevance field.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Fit-outs is optional. Missing optional Fit-outs information will not independently prevent overall relevance calculation under the applicable rules.  
 
 ###### Other interested location
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -15857,8 +15963,6 @@ Location Dependency: No separate technical clarification remains for Other Inter
     Conceptually:
     Wrapper → [Primary, OIL1, OIL2]
     Relevance Engine → score each using the same applicable Location logic → max() → one final Location Match Score
-    
-    Note: Primary Location and Other Interested Locations have equal priority for relevance evaluation. The final scoring applied to each follows the finalized applicable Location logic. The distance-based component remains dependent on the pending Location decision.
 
 **Implementation reference 2 (unlabelled column):**
 
@@ -15904,7 +16008,6 @@ For each such field, a match score is assigned according to the approved field-l
 
 The final relevance score is computed as a weighted and normalized combination of the match scores across all demand-specified fields.  
 
-
 ##### Tab 2 — Retail_V2_Relevance_Logic
 **Title (R1):** RETAIL DEMAND & SUPPLY RELEVANCY
 
@@ -15948,7 +16051,13 @@ Therefore:
 - F&B Demand + Managed Space Supply → 0
 
 Cross-Match Relevance:  
-For a Retail ↔ F&B pair, Asset Class receives Match Score 1. The pair is then evaluated using the confirmed common Mandatory relevance fields plus Store Type, with each applicable field using its finalized V2 Match Score logic. Asset-class-specific Optional relevance fields are excluded from the cross-match calculation.  
+For a Retail ↔ F&B pair, Asset Class receives Match Score 1. The pair is then evaluated using the confirmed common Mandatory relevance fields plus Store Type(Asset Class, Transaction Type, City, Location + OIL, Carpet Area, Floor, Ceiling Height, and Store Type), with each applicable field using its finalized V2 Match Score logic. Asset-class-specific Optional relevance fields are excluded from the cross-match calculation.  
+
+Business Clarification – November 20, 2026 (Himanshu):  
+
+For Retail ↔ F&B cross-matching, equal weightage applies across the applicable relevance fields, calculated as 100% divided by the total number of applicable fields. When all eight confirmed common relevance fields are applicable, each field carries a weightage of 12.5% (100% ÷ 8).  
+
+Existing same-asset-class scoring weights remain unchanged.  
 
 **Examples:**
 
@@ -16014,6 +16123,12 @@ Latest Live-Sheet Weight Update: Mandatory-field total weight changed from 75% t
 Technical / Backend Confirmation – Sep 22, 2026: The V2 backend continues to retain Retail and F&B as separate Asset Classes (retail and f-and-b). No additional backend dependency/change was identified by Sathish for supporting the confirmed Retail ↔ F&B cross-match.  
 
 Business Decision – Downstream Display Cutoff: Business has not yet finalized the Retail ↔ F&B cross-match display cutoff. Sathish confirmed that a separate configurable cutoff can be maintained once the final percentage is provided. The 50% mentioned during the Sep 22 discussion is temporary and is not the final business-approved cutoff.  
+
+Business Clarification – November 20, 2026 (Himanshu): Equal weightage applies across the applicable relevance fields for Retail ↔ F&B cross-matching (12.5% each when all eight fields are applicable). Refer to G3 for the scoring clarification.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on Asset Class compatibility before passing them to ML for relevance scoring. Permitted Retail ↔ F&B cross-matching must be preserved.  
 
 ###### Transaction type
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -16094,6 +16209,10 @@ ML / Implementation: Use the current V2 backend Transaction Type representation 
 Latest Live-Sheet Weight Update:  
 Mandatory-field total weight changed from 75% to 80%. With 7 mandatory Retail fields, the effective Transaction Type weight changes from 75% / 7 ≈ 10.71% to 80% / 7 ≈ 11.43%.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on Transaction Type compatibility before passing them to ML for relevance scoring.  
+
 ###### City
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -16153,6 +16272,10 @@ ML / Implementation: Use the actual Demand and Supply City values with the exist
 Latest Live-Sheet Weight Update:  
 Latest live sheet: Mandatory group = 80%  
 Effective City weight = 80% ÷ 7 ≈ 11.43%  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on City compatibility before passing them to ML for relevance scoring.  
 
 ###### Location + Other Interested Location
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -16295,7 +16418,7 @@ Different Area but same City → distance-based scoring:
 2 km to ≤ 3 km → 0.6  
 3 km to ≤ 4 km → 0.5  
 4 km to ≤ 5 km → 0.3  
-5 km → 0  
+\>5 km → 0  
 
 Different City → 0 and should not be considered/shown as a Location match.  
 
@@ -16323,6 +16446,24 @@ Bengaluru → Indiranagar → 100 Feet Road.
 \*\*Technical Discussion – Nov 3, 2026:\*\*  
 
 Sathish proposed that Backend handle initial eligibility filtering, Location comparisons and distance calculations for Primary Location and OIL, passing the required information to ML.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+- Backend can provide Locality comparison information, same-parent-Locality indicators and air distances.  
+- ML can independently calculate air distances using available coordinates, avoiding Google API calls where possible.  
+- Backend can assist with populating missing OIL coordinates and provide air distances where ML cannot calculate them independently.  
+- The exact Backend-to-ML input structure will be discussed separately.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Retain the 5 km Location scoring range.  
+
+Pending Technical Clarifications:  
+
+- Method for same-parent-Locality identification and its reuse for Stage-1 labelled-data generation.  
+- Handling of unavailable Primary Location and OIL distances.  
+- Alignment of Backend pre-ML filtering with the 5 km Location scoring range.  
+- Final division of responsibilities between Backend and ML for air-distance calculations.  
 
 ###### Carpet Area (sq. ft.)
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -16376,6 +16517,10 @@ So 0.8 is no longer part of the latest V2 Carpet Area Match Score logic.
 Technical / Representation Status: Dev DB revalidation is complete. Demand currently provides both carpetArea and carpetAreaRange, with carpetArea = min = max whenever populated; Supply uses single numeric carpetArea. The confirmed V2 variance-band logic remains unchanged.  
 
 Technical / Backend Confirmation – Sep 22, 2026: carpetArea is the primary Demand Carpet Area input for V2 relevance. If carpetArea is unavailable, fallback handling should be retained using an available Carpet Area representation. The exact fallback field/order will be finalized after reviewing the migrated V2 data.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Property Carpet Area is a compulsory input field. A Property should not be published without Carpet Area. If published without it due to a technical error, the Property should not match.  
 
 **Examples:**
 
@@ -16473,6 +16618,14 @@ Latest Live-Sheet Weight Update
 
 Retail mandatory-field total changed from 75% to 80%. With 7 mandatory fields, the effective Carpet Area weight changes from 75% / 7 ≈ 10.71% to 80% / 7 ≈ 11.43%.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Carpet Area is measured in square feet. Using carpetAreaRange.min as a fallback when Demand carpetArea is unavailable was suggested but not finalized.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Property Carpet Area is a compulsory input field. A Property should not be published without Carpet Area. If published without it due to a technical error, the Property should not match.  
+
 ###### Ceiling Height (ft.)
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -16527,6 +16680,23 @@ Latest V2:
 0.5 → Supply Ceiling Height is more than 30% above Demand.  
 
 0 → Supply Ceiling Height falls below the applicable permitted lower-side variance.  
+
+Business Clarification – November 18, 2026 (Himanshu):  
+
+Decimal Ceiling Height values should be rounded to the nearest whole foot.  
+
+- Decimal part below 0.5 → Round down.  
+- Decimal part of 0.5 or above → Round up.  
+
+Examples:  
+
+14.4 ft → 14 ft  
+14.5 ft → 15 ft  
+20.4 ft → 20 ft  
+20.5 ft → 21 ft  
+20.6 ft → 21 ft  
+
+Ceiling Height is a compulsory input for both Demand and Property.  
 
 **Examples:**
 
@@ -16606,6 +16776,19 @@ V2 provides Demand Ceiling Height through ceilingHeightMinFt and Supply Ceiling 
 Weight:  
 Latest live sheet mandatory-field total = 80%. With 7 mandatory fields, effective Ceiling Height weight = 80% ÷ 7 ≈ 11.43%.  
 
+Backend Clarification – November 17, 2026 (Sathish):  
+
+Verify the measurement unit against the V2 form.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+- Decimal Ceiling Height values should be rounded to the nearest whole foot. Refer to Column G for the rounding rules.  
+- Ceiling Height is a compulsory input for both Demand and Property.  
+
+Business Data Correction Update – November 18, 2026 (Himanshu):  
+
+Historical records with missing Ceiling Height values were reportedly updated. The corrections will be verified against the refreshed production data.  
+
 ###### Floor
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -16630,6 +16813,10 @@ Floor continues to be evaluated together with Store Type, but the earlier V1 Sto
 - Ground + Mall: Supply Ground, Upper Ground, 1st Floor, 2nd Floor, 3rd Floor or Above 3rd Floor → 1; Basement → 0
 
 - Any Floor: can match across all available Supply Floors; where Store Type is specified, Store Type must still be considered during matching.
+
+Business Clarification – November 20, 2026:  
+
+When Demand Store Type = Any, Floor is evaluated independently of Store Type, according to the updated scoring rules in Column G.  
 
 **Match Score Interpretation:**
 
@@ -16668,6 +16855,23 @@ Demand Floor = Any
 
 1 → Any available Supply Floor can satisfy the Floor requirement.  
 Where Store Type is specified, Store Type must still be considered separately during matching.  
+
+Business Clarification – November 20, 2026 (Himanshu):  
+
+When Demand Store Type = Any, the Store Type-dependent Floor rules do not apply.  
+
+Demand Floor = Ground + Demand Store Type = Any:  
+
+1 → Supply Floor = Ground  
+0 → All other Supply Floors  
+
+Demand Floor = Any + Demand Store Type = Any:  
+
+1 → All available Supply Floors  
+
+Backend Clarification – November 17, 2026 (Sathish):  
+
+ Floor is a compulsory input for Retail and F&B  Properties.  
 
 **Examples:**
 
@@ -16744,6 +16948,24 @@ V2 provides Demand Floor through floorPreference and Supply Floor through floor.
 
 Weight:  
 Latest live sheet mandatory-field total = 80%. With 7 mandatory fields, effective Floor weight = 80% ÷ 7 ≈ 11.43%.  
+
+Business Clarification – November 20, 2026 (Himanshu):  
+
+When Demand Store Type = Any, the Store Type-dependent Floor rules do not apply. Refer to the updated Match Score Interpretation in Column G.  
+
+Backend Clarification – November 17, 2026 (Sathish):  
+
+Unexpected Floor values may originate from migrated V1 records.  
+
+Business Confirmation – November 18–19, 2026 (Himanshu):  
+
+Floor is a compulsory input for Retail Properties. Properties with unexpected Floor values can be excluded pending correction.  
+
+Business Data Correction Update – November 20, 2026 (Himanshu):  
+
+Fourth/Fifth Floor values were mapped to Above Third Floor, and Lower Ground was mapped to Ground.  
+
+The reported corrections will be verified against the refreshed production data.  
 
 ###### Fitouts required
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -16841,6 +17063,14 @@ If Demand Fitouts is missing/not provided, exclude Fitouts from the relevance ca
 Technical / Backend Status – Sep 22, 2026:  
 The reviewed V2 data contains categorical fitOutStatus and Boolean fitoutsRequired / fitoutsAvailable. fitOutStatus is populated, while the Boolean fields are largely unpopulated. The applicable Fitouts representation will be revalidated against the migrated V1→V2 data before Stage-1 implementation.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Missing Fit-outs values must remain distinguishable from explicit False.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Fit-outs is optional. Missing optional Fit-outs information will not independently prevent overall relevance calculation under the applicable rules.  
+
 ###### Possession
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -16877,6 +17107,10 @@ Immediate → Within 3 months → Within 6 months → Within 9 months → After 
 0.8 → Supply available one bucket later  
 0.5 → Supply available two buckets later  
 0 → Supply available more than two buckets later  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Possession is a compulsory input field for Property. If a compulsory Possession value is missing, the record should not proceed to relevance matching, even if published due to a technical error.  
 
 **Examples:**
 
@@ -16926,6 +17160,14 @@ For Retail, Possession is confirmed as an Optional relevance field with 5% weigh
 
 Technical / Backend Confirmation – Sep 22, 2026:  
 The business/UI terminology is standardized as Possession, while the V2 backend will continue using propertyAvailableFrom on both Demand and Supply. No backend field rename or additional MongoDB wrapper change is required solely for the terminology standardization.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+ML can convert the stored propertyAvailableFrom categories in its mapping layer.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Possession is a compulsory input field for Property. If a compulsory Possession value is missing, the record should not proceed to relevance matching, even if published due to a technical error.  
 
 ###### Frontage in feet
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -17035,6 +17277,18 @@ No immediate backend clarification is required for the confirmed Frontage scorin
 Weight:  
 Frontage remains an Optional relevance field with 5% weight in the latest Retail live sheet.  
 
+Backend Clarification – November 17, 2026 (Sathish):  
+
+Suggested retaining available data rather than automatically excluding outliers.  
+
+Business Data Correction Update – November 20, 2026 (Himanshu):  
+
+The Retail Property record containing the 500 ft Frontage value was deleted. This will be verified against the refreshed production data.  
+
+Pending Technical Clarification:  
+
+Confirm that Demand and Property Frontage values are consistently measured in feet.  
+
 ###### Store type
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -17084,6 +17338,12 @@ Demand Store Type = Any + Supply Store Type = Highstreet or Mall → 1
 
 Store Type is a confirmed input field, but it is Optional in the relevance configuration.  
 Store Type–Floor dependency follows the latest confirmed V2 Floor–Store Type logic.  
+
+Store Type is a compulsory input for both Demand and Property.  
+
+Business Clarification – November 20, 2026 (Himanshu):  
+
+When Demand Store Type = Any, Store Type-dependent Floor rules do not apply. Refer to the Floor Match Score Interpretation for the detailed scoring rules.  
 
 **Examples:**
 
@@ -17156,6 +17416,22 @@ Legacy V1 Store Type values outside the finalized V2 values will be aligned duri
 
 Post-Migration Review:  
 Unexpected legacy/multi-value Store Type records, if still present after migration, will be reviewed separately. No multi-value Store Type scoring rule is currently defined.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+The ML wrapper can handle Store Type array-to-scalar conversion.  
+
+Retaining both High Street and Mall in the multi-value Demand records was suggested but not approved as a scoring rule.  
+
+Business Confirmation – November 19, 2026 (Himanshu):  
+
+Store Type is a compulsory input for both Demand and Property.  
+
+Business Data Correction Update – November 20, 2026 (Himanshu):  
+
+Himanshu confirmed that the affected Demand had only High Street selected, although the earlier data extract showed both High Street and Mall. He advised obtaining a fresh production data extract from Sathish, which should reflect only High Street.  
+
+The updated values will be verified against the refreshed production data. If the discrepancy persists, it will be reported to Himanshu.  
 
 ###### Other interested location
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -17292,8 +17568,6 @@ Location Dependency: The scoring applied to Primary Location and OIL will follow
     Final Location Match Score = 1.0
     
     
-    Note: The Primary Location + Other Interested Location aggregation approach and use of the highest Match Score are confirmed. The specific Location scoring applied within location_match() will follow the final V2 Location decision, including the pending confirmation on the Location levels/fields and distance-based component.
-    
     Primary + OILs → score each → max(scores) → one final Location Match Score
 
 **Implementation reference 2 (unlabelled column):**
@@ -17363,7 +17637,6 @@ For each such field, a match score is assigned according to the approved field-l
 
 The final relevance score is computed as a weighted and normalized combination of the match scores across all demand-specified fields.  
 
-
 ##### Tab 3 — F&B_V2_Relevance_Logic
 **Title (R1):** F&B DEMAND & SUPPLY RELEVANCY
 
@@ -17407,7 +17680,13 @@ Therefore:
 - F&B Demand + Managed Space Supply → 0
 
 Cross-Match Relevance:  
-For a Retail ↔ F&B pair, Asset Class receives Match Score 1. The pair is then evaluated using the confirmed common Mandatory relevance fields plus Store Type, with each applicable field using its finalized V2 Match Score logic. Asset-class-specific Optional relevance fields are excluded from the cross-match calculation.  
+For a Retail ↔ F&B pair, Asset Class receives Match Score 1. The pair is then evaluated using the confirmed common Mandatory relevance fields plus Store Type(Asset Class, Transaction Type, City, Location + OIL, Carpet Area, Floor, Ceiling Height, and Store Type), with each applicable field using its finalized V2 Match Score logic. Asset-class-specific Optional relevance fields are excluded from the cross-match calculation.  
+
+Business Clarification – November 20, 2026 (Himanshu):  
+
+For Retail ↔ F&B cross-matching, equal weightage applies across the applicable relevance fields, calculated as 100% divided by the total number of applicable fields. When all eight confirmed common relevance fields are applicable, each field carries a weightage of 12.5% (100% ÷ 8).  
+
+Existing same-asset-class scoring weights remain unchanged.  
 
 **Examples:**
 
@@ -17469,6 +17748,12 @@ For Retail ↔ F&B cross-matching, relevance will be calculated using the common
 Technical / Backend Confirmation – Sep 22, 2026: The V2 backend continues to retain Retail and F&B as separate Asset Classes (retail and f-and-b). No additional backend dependency/change was identified by Sathish for supporting the confirmed Retail ↔ F&B cross-match.  
 
 Business Decision – Downstream Display Cutoff: Business has not yet finalized the Retail ↔ F&B cross-match display cutoff. Sathish confirmed that a separate configurable cutoff can be maintained once the final percentage is provided. The 50% mentioned during the Sep 22 discussion is temporary and is not the final business-approved cutoff.  
+
+Business Clarification – November 20, 2026 (Himanshu): Equal weightage applies across the applicable relevance fields for Retail ↔ F&B cross-matching (12.5% each when all eight fields are applicable). Refer to G3 for the scoring clarification.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on Asset Class compatibility before passing them to ML for relevance scoring. Permitted Retail ↔ F&B cross-matching must be preserved.  
 
 ###### Transcation type
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -17541,6 +17826,10 @@ Technical / Backend Confirmation – Sep 22, 2026: Sathish confirmed that the cu
 
 ML / Implementation: Use the current V2 backend Transaction Type representation directly for relevance processing. No Buy ↔ Sale normalization is required in the MongoDB wrapper solely to reconcile the UI/business terminology.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on Transaction Type compatibility before passing them to ML for relevance scoring.  
+
 ###### City
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -17594,6 +17883,10 @@ Supply City: Bengaluru
 Technical / Backend Confirmation – Sep 22, 2026: Sathish confirmed that relevance matching should use the actual City associated with the Demand and Supply. PAN_INDIA is a subscription-level option and should not be treated as the City for relevance matching. The PAN_INDIA / India values previously observed in V2 were identified as early/test data and are not the intended current City representation.  
 
 ML / Implementation: Use the actual Demand and Supply City values with the existing exact-match rule. No special PAN_INDIA Match Score logic is required.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on City compatibility before passing them to ML for relevance scoring.  
 
 ###### Location + Other Interested Location*
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -17737,7 +18030,7 @@ Different Area but same City → distance-based scoring:
 2 km to ≤ 3 km → 0.6  
 3 km to ≤ 4 km → 0.5  
 4 km to ≤ 5 km → 0.3  
-5 km → 0  
+\>5 km → 0  
 
 Different City → 0 and should not be considered/shown as a Location match.  
 
@@ -17761,6 +18054,24 @@ Bengaluru → Indiranagar → 100 Feet Road.
 
 Sathish proposed that Backend handle initial eligibility filtering, Location comparisons and distance calculations for Primary Location and OIL, passing the required information to ML.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+- Backend can provide Locality comparison information, same-parent-Locality indicators and air distances.  
+- ML can independently calculate air distances using available coordinates, avoiding Google API calls where possible.  
+- Backend can assist with populating missing OIL coordinates and provide air distances where ML cannot calculate them independently.  
+- The exact Backend-to-ML input structure will be discussed separately.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Retain the 5 km Location scoring range.  
+
+Pending Technical Clarifications:  
+
+- Method for same-parent-Locality identification and its reuse for Stage-1 labelled-data generation.  
+- Handling of unavailable Primary Location and OIL distances.  
+- Alignment of Backend pre-ML filtering with the 5 km Location scoring range.  
+- Final division of responsibilities between Backend and ML for air-distance calculations.  
+
 ###### Carpet area in sq.ft*
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -17781,6 +18092,10 @@ The refreshed V2 Dev DB revalidation confirmed that Demand carpetArea, carpetAre
 
 Latest Live-Sheet Weight:  
 F&B mandatory-field total = 75%. With 8 mandatory fields, effective Carpet Area weight = 75% ÷ 8 = 9.375% ≈ 9.38%.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Property Carpet Area is a compulsory input field. A Property should not be published without Carpet Area. If published without it due to a technical error, the Property should not match.  
 
 **Match Score Interpretation:**
 
@@ -17893,6 +18208,14 @@ The refreshed V2 Dev DB confirms that Demand carpetArea, carpetAreaRange.min, an
 Remaining Implementation Point:  
 Fallback handling should be retained if the primary Demand carpetArea is unavailable. The exact fallback field/order will be finalized after reviewing the migrated V2 data.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Carpet Area is measured in square feet. Using carpetAreaRange.min as a fallback when Demand carpetArea is unavailable was suggested but not finalized.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Property Carpet Area is a compulsory input field. A Property should not be published without Carpet Area. If published without it due to a technical error, the Property should not match.  
+
 ###### Floor Preference*
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -17915,6 +18238,10 @@ Floor continues to be evaluated together with Store Type, but the earlier V1 Sto
 - Ground + High Street: Supply Ground or Upper Ground → 1; all other Supply Floors → 0
 - Ground + Mall: Supply Ground, Upper Ground, 1st Floor, 2nd Floor, 3rd Floor or Above 3rd Floor → 1; Basement → 0
 - Any Floor: Can match across all available Supply Floors; where Store Type is specified, Store Type must still be considered during matching.
+
+Business Clarification – November 20, 2026:  
+
+When Demand Store Type = Any, Floor is evaluated independently of Store Type, according to the updated scoring rules in Column G.  
 
 **Match Score Interpretation:**
 
@@ -17953,6 +18280,23 @@ Demand Floor = Any
 
 1 → Any available Supply Floor can satisfy the Floor requirement.  
 Where Store Type is specified, Store Type must still be considered separately during matching.  
+
+Business Clarification – November 20, 2026 (Himanshu):  
+
+When Demand Store Type = Any, the Store Type-dependent Floor rules do not apply.  
+
+Demand Floor = Ground + Demand Store Type = Any:  
+
+1 → Supply Floor = Ground  
+0 → All other Supply Floors  
+
+Demand Floor = Any + Demand Store Type = Any:  
+
+1 → All available Supply Floors  
+
+Backend Clarification – November 17, 2026 (Sathish):  
+
+ Floor is a compulsory input for Retail and F&B  Properties.  
 
 **Examples:**
 
@@ -18032,6 +18376,24 @@ V2 provides Demand Floor through floorPreference and Supply Floor through floor.
 Latest Live-Sheet Weight:  
 Mandatory-field total remains 75% across 8 mandatory fields; effective Floor weight = 75% ÷ 8 = 9.375% ≈ 9.38%.  
 
+Business Clarification – November 20, 2026 (Himanshu):  
+
+When Demand Store Type = Any, the Store Type-dependent Floor rules do not apply. Refer to the updated Match Score Interpretation in Column G.  
+
+Backend Clarification – November 17, 2026 (Sathish):  
+
+Unexpected Floor values may originate from migrated V1 records.  
+
+Business Confirmation – November 18–19, 2026 (Himanshu):  
+
+Floor is a compulsory input for Retail and F&B Properties. Properties with unexpected Floor values can be excluded pending correction.  
+
+Business Data Correction Update – November 20, 2026 (Himanshu):  
+
+Fourth/Fifth Floor values were mapped to Above Third Floor, and Lower Ground was mapped to Ground.  
+
+The reported corrections will be verified against the refreshed production data.  
+
 ###### Clear ceiling height
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -18088,6 +18450,23 @@ Latest V2:
 0.5 → Supply Ceiling Height is more than 30% above Demand.  
 
 0 → Supply Ceiling Height is below the applicable permitted lower-side variance.  
+
+Business Clarification – November 18, 2026 (Himanshu):  
+
+Decimal Ceiling Height values should be rounded to the nearest whole foot.  
+
+- Decimal part below 0.5 → Round down.  
+- Decimal part of 0.5 or above → Round up.  
+
+Examples:  
+
+14.4 ft → 14 ft  
+14.5 ft → 15 ft  
+20.4 ft → 20 ft  
+20.5 ft → 21 ft  
+20.6 ft → 21 ft  
+
+Ceiling Height is a compulsory input for both Demand and Property.  
 
 **Examples:**
 
@@ -18171,6 +18550,19 @@ V2 provides Demand Ceiling Height through ceilingHeightMinFt and Supply Ceiling 
 Latest Live-Sheet Weight:  
 Mandatory-field total remains 75% across 8 mandatory fields; effective Ceiling Height weight = 75% ÷ 8 = 9.375% ≈ 9.38%.  
 
+Backend Clarification – November 17, 2026 (Sathish):  
+
+Verify the measurement unit against the V2 form.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+- Decimal Ceiling Height values should be rounded to the nearest whole foot. Refer to Column G for the rounding rules.  
+- Ceiling Height is a compulsory input for both Demand and Property.  
+
+Business Data Correction Update – November 18, 2026 (Himanshu):  
+
+Historical records with missing Ceiling Height values were reportedly updated. The corrections will be verified against the refreshed production data.  
+
 ###### Store type*
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -18227,6 +18619,12 @@ Demand Store Type ≠ Supply Store Type → 0
 Demand Store Type = Any + Supply Store Type = Highstreet or Mall → 1  
 Store Type is a confirmed input field and Mandatory in the relevance configuration.  
 Store Type–Floor dependency follows the latest confirmed V2 Floor–Store Type logic.  
+
+Store Type is a compulsory input for both Demand and Property.  
+
+Business Clarification – November 20, 2026 (Himanshu):  
+
+When Demand Store Type = Any, Store Type-dependent Floor rules do not apply. Refer to the Floor Match Score Interpretation for the detailed scoring rules.  
 
 **Examples:**
 
@@ -18292,6 +18690,22 @@ Technical / Backend Confirmation – Sep 22, 2026:
 V2 will continue storing Store Type as a list, with one value expected. The existing wrapper approach can continue converting the one-value list to the scalar Store Type value required by the relevance engine. Unexpected legacy/multi-value records, if still present after migration, will be reviewed separately.  
 
 Pending Clarification: None currently identified for Store Type.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+The ML wrapper can handle Store Type array-to-scalar conversion.  
+
+Retaining both High Street and Mall in the multi-value Demand records was suggested but not approved as a scoring rule.  
+
+Business Confirmation – November 19, 2026 (Himanshu):  
+
+Store Type is a compulsory input for both Demand and Property.  
+
+Business Data Correction Update – November 20, 2026 (Himanshu):  
+
+Himanshu confirmed that the affected Demand had only High Street selected, although the earlier data extract showed both High Street and Mall. He advised obtaining a fresh production data extract from Sathish, which should reflect only High Street.  
+
+The updated values will be verified against the refreshed production data. If the discrepancy persists, it will be reported to Himanshu.  
 
 ###### Fitouts required
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -18371,6 +18785,14 @@ The reviewed V2 data contains categorical fitOutStatus and Boolean fitoutsRequir
 Weight:  
 Fitouts remains an Optional relevance field with 5% weight in the latest F&B live sheet.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Missing Fit-outs values must remain distinguishable from explicit False.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Fit-outs is optional. Missing optional Fit-outs information will not independently prevent overall relevance calculation under the applicable rules.  
+
 ###### Possession
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -18408,6 +18830,10 @@ Immediate → Within 3 months → Within 6 months → Within 9 months → After 
 - Supply available 1 bucket later → 0.8
 - Supply available 2 buckets later → 0.5
 - Supply available more than 2 buckets later → 0
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Possession is a compulsory input field for Property. If a compulsory Possession value is missing, the record should not proceed to relevance matching, even if published due to a technical error.  
 
 **Examples:**
 
@@ -18459,6 +18885,14 @@ Possession is compulsory during both Demand and Supply creation. For F&B relevan
 Possession is compulsory during both Demand and Supply creation. For F&B relevance scoring, Possession is confirmed as an Optional field with 5% weight. The Optional relevance classification and compulsory data-entry requirement are therefore treated separately. Since Possession is compulsory during creation, no separate missing-value Match Score treatment is required for the intended V2 flow.  
 
 Technical / Backend Confirmation – Sep 22, 2026: The V2 backend will continue using propertyAvailableFrom on both Demand and Supply, while Possession remains the standardized business/UI terminology. No backend field rename or additional MongoDB wrapper change is required solely for this terminology standardization.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+ML can convert the stored propertyAvailableFrom categories in its mapping layer.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Possession is a compulsory input field for Property. If a compulsory Possession value is missing, the record should not proceed to relevance matching, even if published due to a technical error.  
 
 ###### Frontage in feet
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -18566,6 +19000,14 @@ No immediate backend clarification is required for the confirmed Frontage scorin
 
 Weight:  
 Frontage remains an Optional relevance field with 5% weight in the latest F&B live sheet.  
+
+Backend Clarification – November 17, 2026 (Sathish):  
+
+Suggested retaining available data rather than automatically excluding outliers.  
+
+Pending Technical Clarification:  
+
+Confirm that Demand and Property Frontage values are consistently measured in feet.  
 
 ###### Cooking Type
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -18685,6 +19127,19 @@ Post-Migration Data Review:
 Any unexpected legacy multi-value cookingTypes records remaining after migration will be reviewed separately before deciding their relevance treatment. No multi-value scoring rule is currently defined.  
 
 Pending Clarification: None currently identified for the confirmed Cooking Type relevance logic.  
+
+Backend Clarification – November 17, 2026 (Sathish):  
+
+Missing Cooking Type values may be associated with migrated records. This will be reassessed using the refreshed V2 production data.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Cooking Type is optional. Empty values may indicate that users have not provided the information.  
+
+Pending Technical Clarifications:  
+
+- Confirm the Property-side Cooking Type field and representation when F&B Properties become available.  
+- Confirm the handling of unexpected or multiple Cooking Type values.  
 
 ###### Non veg served
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -18807,6 +19262,14 @@ The distinction between explicit False and missing/null was raised with Sathish.
 
 Post-Migration Verification:  
 Verify whether explicit No is represented as False for both Demand nonVegServed and Supply nonVegAllowed, and whether missing/null represents unavailable/not-specified data rather than No. True, False, and missing/null must remain distinct because they can produce different relevance outcomes.  
+
+Backend Clarification – November 17, 2026 (Sathish):  
+
+Suggested checking migrated versus fresh V2 records and obtaining the missing Non-Veg information.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Non-Veg information is optional. Himanshu acknowledged the missing data.  
 
 ###### Other interested location
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -18949,8 +19412,6 @@ Location Dependency: The scoring applied to Primary Location and OIL will follow
     max()
             ↓
     Final Location Match Score = 1.0
-    
-    Note: The Primary Location + Other Interested Location aggregation approach and use of the highest Match Score are confirmed. The specific scoring within location_match() will follow the final V2 Location decision, including the pending Location levels/fields and distance-based component.
 
 **Implementation reference 2 (unlabelled column):**
 
@@ -19017,7 +19478,6 @@ For each such field, a match score is assigned according to the approved field-l
 - Non-matches receive zero score.
 
 The final relevance score is computed as a weighted and normalized combination of the match scores across all demand-specified fields.  
-
 
 ##### Tab 4 — Managed_Space_V2_Relevance_Logic
 **Title (R1):** Manged Office Demand & Supply Relevancy
@@ -19100,6 +19560,10 @@ Technical / Backend Confirmation – Sep 22, 2026: Sathish confirmed that the di
 
 Implementation Impact: No Asset Class Match Score logic change is required for Managed Space. The standardized managed-space backend representation will be used for Managed Space Demand ↔ Managed Space Centre relevance: managed-space ↔ managed-space → 1; different Asset Class → 0.  
 
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on Asset Class compatibility before passing them to ML for relevance scoring. Permitted Retail ↔ F&B cross-matching must be preserved.  
+
 ###### Transaction type*
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
 |---|---|---|---|---|
@@ -19154,6 +19618,10 @@ Latest Business Decision: Managed Space Transaction Type remains a Mandatory rel
 V2 Data Validation: All 34 reviewed Managed Space Demands and all 18 Managed Space Supplies currently have transactionType = "lease".  
 
 ML / Implementation: Use the current V2 backend Transaction Type representation directly. No Buy ↔ Sale normalization is required for Managed Space.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on Transaction Type compatibility before passing them to ML for relevance scoring.  
 
 ###### City*
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -19212,6 +19680,10 @@ Latest Decision: City continues with exact matching in V2: same City = 1; differ
 Technical / Backend Confirmation – Sep 22, 2026: Sathish confirmed that relevance matching should use the actual City associated with the Demand and Supply. PAN_INDIA is a subscription-level option and should not be treated as the City for relevance matching. The PAN_INDIA / India values previously observed in V2 were identified as early/test data and are not the intended current City representation.  
 
 ML / Implementation: Use the actual Demand and Supply City values with the existing exact-match rule. No special PAN_INDIA Match Score logic is required.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+Backend will filter candidate pairs based on City compatibility before passing them to ML for relevance scoring.  
 
 ###### Location + Other Interested Location*
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -19353,7 +19825,7 @@ Different Area but same City → distance-based scoring:
 2 km to ≤ 3 km → 0.6  
 3 km to ≤ 4 km → 0.5  
 4 km to ≤ 5 km → 0.3  
-5 km → 0  
+\>5 km → 0  
 Different City → 0.  
 
 Primary Location + OIL Confirmation: Primary Location and each Other Interested Location use the same Location Match Score logic. The highest Match Score across them is used as the single final Location Match Score. Primary Location and OIL have equal priority and remain separate backend fields.  
@@ -19373,6 +19845,24 @@ Bengaluru → Indiranagar → 100 Feet Road.
 \*\*Technical Discussion – Nov 3, 2026:\*\*  
 
 Sathish proposed that Backend handle initial eligibility filtering, Location comparisons and distance calculations for Primary Location and OIL, passing the required information to ML.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+- Backend can provide Locality comparison information, same-parent-Locality indicators and air distances.  
+- ML can independently calculate air distances using available coordinates, avoiding Google API calls where possible.  
+- Backend can assist with populating missing OIL coordinates and provide air distances where ML cannot calculate them independently.  
+- The exact Backend-to-ML input structure will be discussed separately.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Retain the 5 km Location scoring range.  
+
+Pending Technical Clarifications:  
+
+- Method for same-parent-Locality identification and its reuse for Stage-1 labelled-data generation.  
+- Handling of unavailable Primary Location and OIL distances.  
+- Alignment of Backend pre-ML filtering with the 5 km Location scoring range.  
+- Final division of responsibilities between Backend and ML for air-distance calculations.  
 
 ###### Possession
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -19411,6 +19901,10 @@ Immediate → Within 3 months → Within 6 months → Within 9 months → After 
 - Supply available 1 bucket later → 0.8
 - Supply available 2 buckets later → 0.5
 - Supply available more than 2 buckets later → 0
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Records missing compulsory input values should not proceed to relevance matching.  
 
 **Examples:**
 
@@ -19457,6 +19951,16 @@ Latest Decision: Possession remains a Mandatory relevance field for Managed Spac
 Business terminology is standardized as Possession on both Demand and Supply. The latest Managed Space live sheet confirms Possession as one of the 6 mandatory relevance fields, giving an effective weight of 16.67%.  
 
 Technical / Backend Confirmation – Sep 22, 2026: Sathish confirmed that propertyAvailableFrom can continue to be used on both Demand and Supply for Possession. No backend field rename or additional MongoDB wrapper change is required solely for the terminology standardization.  
+
+Backend Confirmation – November 17, 2026 (Sathish):  
+
+ML can convert the stored propertyAvailableFrom categories in its mapping layer.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+Records missing compulsory input values should not proceed to relevance matching.  
+
+Applicability to Managed Space Projects requires confirmation, as Managed Space Demands are intended to match Projects rather than Properties.  
 
 ###### Number of seats*
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -19531,6 +20035,16 @@ The current working V2 field mapping is Demand numberOfSeatsMin → Supply numbe
 
 Pending Technical Clarification – Sep 22, 2026:  
 The additional Demand field numberOfSeatsBucket was raised with Sathish. Sathish indicated that he needs to check what this field represents. Its purpose and relevance role, if any, remain to be clarified before finalizing the Number of Seats field mapping for Stage-1 implementation.  
+
+Backend Clarification – November 17, 2026 (Sathish):  
+
+Suggested retaining the minimum 20-seat validation in ML as well as Backend to accommodate future changes.  
+
+Business Confirmation – November 18, 2026 (Himanshu):  
+
+- Managed Space Demands are intended to match Managed Space Projects, not Managed Space Properties.  
+- The minimum 20-seat input requirement is confirmed.  
+- Himanshu and Pradeepa confirmed that Backend already handles this validation.  
 
 ###### Other interested locations
 | Demand field | M/O | Weight (%) | Effective Weight (%) | Supply Field |
@@ -19765,17 +20279,33 @@ The final relevance score is computed as a weighted and normalized combination o
 - **BR-REL-152** — Office Fitouts uses only Furnished, Unfurnished, Developer/Landlord to do Fitout: Furnished→Furnished 1, Furnished→Unfurnished 0, Furnished→Developer/Landlord 1, Unfurnished→Furnished 0, Unfurnished→Unfurnished 1, Unfurnished→Developer/Landlord 1. If the demand gives no Fitouts, the field is excluded. _(§ Office, Fitouts)_
 - **BR-REL-153** — Retail/F&B Fitouts: Demand Fitout Required Yes/No vs Supply Fitout Available Yes/No: Yes/Yes 1, Yes/No 0, No/Yes 0, No/No 1. "No" is an explicit requirement, not "missing". If either side is missing, the field is excluded. _(§ Retail / F&B, Fitouts required — Sep 18, 2026)_
 - **BR-REL-154** — Ceiling Height (Retail, F&B): supply equal to or up to 30% above demand = 1; more than 30% above = 0.5; slightly lower = 0.8 within a demand-dependent allowance (demand ≤14 ft: up to 1 ft lower; 15–20 ft: up to 2 ft; ≥21 ft: up to 3 ft); lower than that = 0. _(§ Retail / F&B, Ceiling Height)_
-- **BR-REL-155** — Floor is scored with Store Type: Ground + High Street matches supply Ground or Upper Ground only (1; else 0); Ground + Mall matches Ground, Upper Ground, 1st, 2nd, 3rd or Above 3rd (1; Basement 0); "Any Floor" matches all floors, but a selected Store Type is still applied. _(§ Retail / F&B, Floor)_
+- **BR-REL-155** — Floor is scored with Store Type: Ground + High Street matches supply Ground or Upper Ground only (1; else 0); Ground + Mall matches Ground, Upper Ground, 1st, 2nd, 3rd or Above 3rd (1; Basement 0); "Any Floor" matches all floors, but a selected Store Type is still applied. When Demand Store Type = Any, see BR-REL-187 (Nov 20, 2026). _(§ Retail / F&B, Floor)_
 - **BR-REL-156** — Store Type is single-value exact match (1/0); demand "Any" matches Highstreet or Mall (1). It is Optional (5%) for Retail and Mandatory (M) for F&B: Himanshu confirmed this on 05 Nov 2026 and corrected the live sheet; 8 Mandatory fields share 75% equally, so the F&B Store Type weight is 9.375% (≈9.38%) (changed in the 2026-11-05 revision; was: Mandatory for F&B by inference only — the sheet said the live-sheet M/O cell still showed O and treated that as a missed cell update). _(§ Retail / F&B, Store type)_
 - **BR-REL-157** — Frontage is a minimum: supply ≥ demand = 1; up to 15% below = 0.8; more than 15% below = 0. Demand not specified → excluded; demand specified but supply missing → 0. _(§ Retail / F&B, Frontage in feet)_
 - **BR-REL-158** — F&B Cooking Type replaces the V1 gas-connection check: Electric→Electric 1, Electric→Gas 1, Gas→Gas 1, Gas→Electric 0, Either→Electric or Gas 1. Missing on either side → excluded. gasLineRequired has no role. _(§ F&B, Cooking Type)_
 - **BR-REL-159** — F&B Non-veg: Demand Non-Veg Served vs Supply Non-Veg Allowed: Yes/Yes 1, Yes/No 0, No/Yes 1, No/No 1; demand specified but supply missing 0.8; demand not specified → excluded. True, False and missing must stay distinct. _(§ F&B, Non veg served)_
-- **BR-REL-160** — Managed Space Number of Seats: supply numberOfSeats ≥ demand numberOfSeatsMin = 1, else 0. The 20-seat demand minimum is an input rule only. formats.* (totalSeats, availableSeats) are not used. _(§ Managed Space, Number of seats)_
+- **BR-REL-160** — Managed Space Number of Seats: supply numberOfSeats ≥ demand numberOfSeatsMin = 1, else 0. The 20-seat demand minimum is an input rule only. formats.* (totalSeats, availableSeats) are not used. The 20-seat minimum and the Demand ↔ Project target were confirmed on Nov 18, 2026: see BR-REL-192. _(§ Managed Space, Number of seats)_
 - **BR-REL-161** — Managed Space relevance is Managed Space Demand ↔ Managed Space Centre; all Managed Space naming variants map to assetClass "managed-space". _(§ Managed Space, Asset Class)_
 - **BR-REL-162** — Proposed Backend/ML split for Location (technical discussion of Nov 3, 2026; a proposal by Sathish, not recorded as a final decision): the Backend handles the initial eligibility filtering, the Location comparisons and the distance calculations for Primary Location and OIL, and passes the required information to ML. (new in the 2026-11-05 revision) _(§ all four tabs, Location + Other Interested Location, Latest Decision — Technical Discussion Nov 3, 2026)_
+- **BR-REL-180** — Backend pre-ML filtering (Backend Confirmation, November 17, 2026, Sathish): Backend will filter candidate pairs based on Asset Class, Transaction Type and City compatibility before passing them to ML for relevance scoring. Permitted Retail ↔ F&B cross-matching must be preserved. _(§ all four tabs, Asset Class / Transaction Type / City, Latest Decision; tracker rows 2–4, column R)_
+- **BR-REL-181** — Location inputs and range (Nov 17–18, 2026): Backend can provide Locality comparison information, same-parent-Locality indicators and air distances; ML can independently calculate air distances using available coordinates, avoiding Google API calls where possible; Backend can assist with populating missing OIL coordinates and provide air distances where ML cannot calculate them independently; the exact Backend-to-ML input structure will be discussed separately (Sathish, Nov 17). Himanshu confirmed on Nov 18: retain the 5 km Location scoring range. Pending technical clarifications: the method for same-parent-Locality identification and its reuse for Stage-1 labelled-data generation; handling of unavailable Primary Location and OIL distances; alignment of Backend pre-ML filtering with the 5 km Location scoring range; the final division of responsibilities between Backend and ML for air-distance calculations. _(§ all four tabs, Location + Other Interested Location, Latest Decision; tracker row 5, column R)_
+- **BR-REL-182** — Carpet Area is a compulsory input for Property (Himanshu, Nov 18, 2026): a Property should not be published without Carpet Area; if published without it due to a technical error, the Property should not match. Carpet Area is measured in square feet; using carpetAreaRange.min as a fallback when Demand carpetArea is unavailable was suggested but not finalized (Sathish, Nov 17). _(§ Office / Retail / F&B, Carpet Area, Match Score Interpretation and Latest Decision; tracker row 8, column R)_
+- **BR-REL-183** — Possession is a compulsory input field for Property (Himanshu, Nov 18, 2026): if a compulsory Possession value is missing, the record should not proceed to relevance matching, even if published due to a technical error. ML can convert the stored propertyAvailableFrom categories in its mapping layer (Sathish, Nov 17). Managed Space: records missing compulsory input values should not proceed to relevance matching; applicability to Managed Space Projects requires confirmation, as Managed Space Demands are intended to match Projects rather than Properties. _(§ Office / Retail / F&B / Managed Space, Possession, Match Score Interpretation and Latest Decision; tracker row 6, column R)_
+- **BR-REL-184** — Fit-outs is optional (Himanshu, Nov 18, 2026): missing optional Fit-outs information will not independently prevent overall relevance calculation under the applicable rules. Missing Fit-outs values must remain distinguishable from explicit False (Sathish, Nov 17). _(§ Office / Retail / F&B, Fitouts, Latest Decision; tracker row 9, column R)_
+- **BR-REL-185** — Retail ↔ F&B cross-match weightage (Business Clarification, November 20, 2026, Himanshu): equal weightage applies across the applicable relevance fields, calculated as 100% divided by the total number of applicable fields. When all eight confirmed common relevance fields are applicable (Asset Class, Transaction Type, City, Location + OIL, Carpet Area, Floor, Ceiling Height and Store Type), each field carries 12.5% (100% ÷ 8). Asset-class-specific Optional relevance fields are excluded from the cross-match calculation. Existing same-asset-class scoring weights remain unchanged. _(§ Retail / F&B, Asset Class, Match Score Interpretation (G3) and Latest Decision; tracker row 2, column R)_
+- **BR-REL-186** — Ceiling Height rounding (Business Clarification, November 18, 2026, Himanshu): decimal Ceiling Height values are rounded to the nearest whole foot; decimal part below 0.5 → round down; 0.5 or above → round up (14.4 ft → 14 ft; 14.5 ft → 15 ft; 20.4 ft → 20 ft; 20.5 ft → 21 ft; 20.6 ft → 21 ft). Ceiling Height is a compulsory input for both Demand and Property. Sathish (Nov 17): verify the measurement unit against the V2 form. Historical records with missing Ceiling Height values were reportedly updated (Nov 18); the corrections will be verified against the refreshed production data. _(§ Retail / F&B, Ceiling Height, Match Score Interpretation and Latest Decision; tracker row 11, column R)_
+- **BR-REL-187** — Floor when Demand Store Type = Any (Business Clarification, November 20, 2026, Himanshu): the Store Type-dependent Floor rules do not apply and Floor is evaluated independently of Store Type. Demand Floor = Ground + Demand Store Type = Any: 1 → Supply Floor = Ground; 0 → all other Supply Floors. Demand Floor = Any + Demand Store Type = Any: 1 → all available Supply Floors. Floor is a compulsory input for Retail and F&B Properties; Properties with unexpected Floor values (which may originate from migrated V1 records) can be excluded pending correction (Himanshu, Nov 18–19). Data correction (Nov 20): Fourth/Fifth Floor values were mapped to Above Third Floor and Lower Ground was mapped to Ground; to be verified against the refreshed production data. _(§ Retail / F&B, Floor, Comments, Match Score Interpretation and Latest Decision; tracker row 10, column R)_
+- **BR-REL-188** — Frontage data (Nov 17–20, 2026): Sathish suggested retaining available data rather than automatically excluding outliers. The Retail Property record containing the 500 ft Frontage value was deleted (Himanshu, Nov 20); to be verified against the refreshed production data. Pending technical clarification: confirm that Demand and Property Frontage values are consistently measured in feet. _(§ Retail / F&B, Frontage in feet, Latest Decision; tracker row 12, column R)_
+- **BR-REL-189** — Store Type is a compulsory input for both Demand and Property (Himanshu, Nov 19, 2026). The ML wrapper can handle Store Type array-to-scalar conversion; retaining both High Street and Mall in the multi-value Demand records was suggested but not approved as a scoring rule (Sathish, Nov 17). Himanshu confirmed (Nov 20) that the affected Demand had only High Street selected, although the earlier data extract showed both; a fresh production data extract from Sathish should reflect only High Street, and if the discrepancy persists it will be reported to Himanshu. _(§ Retail / F&B, Store type, Match Score Interpretation and Latest Decision; tracker row 13, column R)_
+- **BR-REL-190** — Cooking Type is optional (Himanshu, Nov 18, 2026): empty values may indicate that users have not provided the information; missing values may be associated with migrated records and will be reassessed using the refreshed V2 production data (Sathish, Nov 17). Pending technical clarifications: confirm the Property-side Cooking Type field and representation when F&B Properties become available; confirm the handling of unexpected or multiple Cooking Type values. _(§ F&B, Cooking Type, Latest Decision; tracker row 14, column R)_
+- **BR-REL-191** — Non-Veg information is optional (Himanshu, Nov 18, 2026); Himanshu acknowledged the missing data. Sathish (Nov 17) suggested checking migrated versus fresh V2 records and obtaining the missing Non-Veg information. _(§ F&B, Non veg served, Latest Decision; tracker row 15, column R)_
+- **BR-REL-192** — Managed Space matching target and seats (Himanshu, Nov 18, 2026): Managed Space Demands are intended to match Managed Space Projects, not Managed Space Properties. The minimum 20-seat input requirement is confirmed; Himanshu and Pradeepa confirmed that Backend already handles this validation. Sathish (Nov 17) suggested retaining the minimum 20-seat validation in ML as well as Backend to accommodate future changes. _(§ Managed Space, Number of seats, Latest Decision; tracker row 16, column R)_
 
 #### Open questions / ambiguities in this doc
-- Location: the backend has no separate "Area" level (only Locality and Micro-location), and on Sep 22 Sathish advised against real-time distance/API calls for every comparison. The 2026-11-05 revision adds his Nov 3 proposal that the Backend does the eligibility filtering, the Location comparisons and the distance calculations and passes the result to ML (BR-REL-162), but it is worded as a proposal: the sheet does not say it was accepted, nor what the Backend-to-ML input looks like. The OIL rows are still inconsistent: the F&B and Managed Space "Latest Decision" cells no longer say "pending" (and Retail's no longer says "pending final decision"), but the wrapper notes in the unlabelled column of all four OIL rows and the Managed Space OIL "Match Score Interpretation" cell still call the Location levels/fields and distance-based component "pending". (updated 2026-11-06)
+- Nov 17–20, 2026 additions that are still open: the Backend-to-ML input structure for Location and the four "Pending Technical Clarifications" (BR-REL-181); the Demand carpetAreaRange.min fallback, "suggested but not finalized" (BR-REL-182); whether the Possession rule applies to Managed Space Projects (BR-REL-183); whether Frontage is consistently measured in feet (BR-REL-188); the Property-side Cooking Type field and unexpected or multiple Cooking Type values (BR-REL-190); and every "will be verified against the refreshed production data" item (Ceiling Height, Floor, Frontage, Store Type corrections).
+- Managed Space target: the Nov 18 note says Managed Space Demands match Managed Space Projects, "not Managed Space Properties" (BR-REL-192), while the Managed Space tab scores Demand against "Managed Space Centre" supply fields (BR-REL-161) and the Demand–Project sheet (*V2 – Demand-Project Relevance Logic v1.0*, below) has its own Managed Space tab. Which sheet governs Managed Space scoring is not stated.
+- "Compulsory input" versus M/O flag: Store Type is "a compulsory input for both Demand and Property" (BR-REL-189) but is still Optional (O, 5%) in the Retail relevance weights (BR-REL-156); Ceiling Height and Floor are likewise called compulsory inputs. The sheet does not change any M/O flag, so "compulsory input" is read as a form rule, not a weight change.
+- Location: the backend has no separate "Area" level (only Locality and Micro-location), and on Sep 22 Sathish advised against real-time distance/API calls for every comparison. The 2026-11-05 revision adds his Nov 3 proposal that the Backend does the eligibility filtering, the Location comparisons and the distance calculations and passes the result to ML (BR-REL-162), but it is worded as a proposal: the sheet does not say it was accepted, nor what the Backend-to-ML input looks like. The OIL rows are still inconsistent: the F&B and Managed Space "Latest Decision" cells no longer say "pending" (and Retail's no longer says "pending final decision"), but the wrapper note in the unlabelled column of the Managed Space OIL row and the Managed Space OIL "Match Score Interpretation" cell still call the Location levels/fields and distance-based component "pending". (updated 2026-11-06) (updated 2026-11-15: the 2026-11-09 revision removed the "pending" Note from the Office, Retail and F&B OIL wrapper notes; old → all four OIL wrapper notes said pending, new → only Managed Space's does)
 - Carpet Area fallback field/order when demand carpetArea is missing is not finalized.
 - Retail ↔ F&B cross-match display cutoff is not finalized (50% is temporary). No general display threshold is stated either.
 - Managed Space: purpose of the demand field numberOfSeatsBucket is unknown (Sathish to check).
@@ -19787,13 +20317,23 @@ The final relevance score is computed as a weighted and normalized combination o
 
 ---
 ### PR-to-V2_Relevance_Implementation_Tracker  [AUTHORITATIVE]
-**Source:** Google Sheet · ID `1H1GduVqzQnP-KT163CpRCPgpfCIH7NYqqos7VpaANHI` · owner sithara.j@futuristglobal.com · created 2026-08-05, modified 2026-11-05 · tabs read: PR-to-V2_Master_Implementation_Tracker (1 of 1; 17 rows × 20 columns: 1 header row, 15 field rows, 1 near-empty row; column U empty) · read coverage: 100% of cell values · added 2026-11-06
+**Source:** Google Sheet · ID `1H1GduVqzQnP-KT163CpRCPgpfCIH7NYqqos7VpaANHI` · owner sithara.j@futuristglobal.com · created 2026-08-05, modified 2026-11-24 · tabs read: PR-to-V2_Master_Implementation_Tracker (1 of 1; 17 rows × 20 columns: 1 header row, 15 field rows, 1 near-empty row; column U empty) · read coverage: 100% of cell values · added 2026-11-06 (2026-11-05 revision) · re-checked 2026-11-15 against the 2026-11-11 revision (Sheets API, all cells; Drive comments read: 29 threads, 81 posts, all anchored to columns S/T) · re-checked 2026-12-04 against the 2026-11-24 revision (xlsx export, every cell compared; comment threads unchanged, none newer than 2026-09-17)
 
-**Status note:** This is the per-field tracker that maps the Product Requirement (PR) representation of each relevance field to the approved V1 logic, the V1 MongoDB/wrapper mapping and the actual V2 schema, and records the gap, the required DB or wrapper change, the open business/technical questions and the dated discussion decisions (Himanshu = business, Sathish = backend, Sithara = ML side). It covers 15 fields: Asset Class, Transaction Type, City, Location, Possession, Other Interested Location, Carpet Area, Fitouts, Floor, Ceiling Height, Frontage, Store Type, Cooking Type / Gas Connection, Non-Veg Served, Number of Seats. The sheet does not spell out "PR"; from the text it is the product requirement / UI specification. It is the working log behind the *KeyDemand V2 Relevance Logic – Business Approval* sheet (same owner): the final per-field scores in that sheet are the outcome of the "Discussion Decision / Notes" column here, so the two should agree; this tracker adds backend field names, data-population counts, implementation status and pending items. The two business-comment columns (S, T) are empty. The numbered questions (1 to 42) in column O are the clarification items; most carry an answer in column R.
+**Status note:** This is the per-field tracker that maps the Product Requirement (PR) representation of each relevance field to the approved V1 logic, the V1 MongoDB/wrapper mapping and the actual V2 schema, and records the gap, the required DB or wrapper change, the open business/technical questions and the dated discussion decisions (Himanshu = business, Sathish = backend, Sithara = ML side). It covers 15 fields: Asset Class, Transaction Type, City, Location, Possession, Other Interested Location, Carpet Area, Fitouts, Floor, Ceiling Height, Frontage, Store Type, Cooking Type / Gas Connection, Non-Veg Served, Number of Seats. The sheet does not spell out "PR"; from the text it is the product requirement / UI specification. It is the working log behind the *KeyDemand V2 Relevance Logic – Business Approval* sheet (same owner): the final per-field scores in that sheet are the outcome of the "Discussion Decision / Notes" column here, so the two should agree; this tracker adds backend field names, data-population counts, implementation status and pending items. The two business-comment columns (S, T) have empty cell values but carry 29 Drive comment threads (Aug 6 – Sep 17, 2026), transcribed under *Cell comments* below. The numbered questions (1 to 42) in column O are the clarification items; most carry an answer in column R.
 
 Notes on transcription: the sheet has one tab with 20 populated columns (A to T). The wide table is split into five tables (A to E) that each repeat the sheet row number and the Field column; every cell is kept. In-cell line breaks are shown as `<br>`. Sheet row 17 holds only a blank space in column K.
 
 #### Content
+##### Changes in the 2026-11-24 revision (re-checked 2026-12-04)
+- **Column R "Discussion Decision / Notes", rows 2–6 and 8–16 (14 cells):** the 17–20 Nov 2026 confirmations are appended to each field's cell (Backend: Sathish, 17 Nov; Business: Himanshu, 18–20 Nov). The text is the same as the additions in the Business Approval sheet's 2026-11-25 revision and is in place in Table E below. Rules: BR-REL-180 to 192, listed under the Business Approval sheet.
+
+No other cell changed; still 17 rows × 20 columns. Row 1 (header), row 7 (Other Interested Location) and row 17 are unchanged. No comment thread was added or edited.
+
+##### Changes in the 2026-11-11 revision (re-checked 2026-11-15)
+- **Row 8 Carpet Area, column I "Actual V2 Schema Representation":** old → "Demand stores Carpet Area as carpetAreaRange.min and carpetAreaRange.max. Property stores Carpet Area as carpetArea. Data type: Integer."; new → one paragraph is appended: "Sathish confirmed that, since the currently available Demand-side carpetArea, carpetAreaRange.min, and carpetAreaRange.max values are equivalent in the reviewed V2 data, the V2 relevance implementation can use carpetArea as the primary Demand Carpet Area input." (BR-REL-171 updated).
+
+No other cell changed; still 17 rows × 20 columns. The 29 Drive comment threads on columns S/T were not in the KB before; none was created or edited after 2026-09-17. They are added in full under *Cell comments* below.
+
 ##### Tab — PR-to-V2_Master_Implementation_Tracker
 ###### Table A. Field, scope, objective and PR
 
@@ -19826,7 +20366,7 @@ Notes on transcription: the sheet has one tab with 20 populated columns (A to T)
 | 5 | Location | Retail, Office, and F&B use the approved V1 Location relevance logic, where an exact Location match receives a full score, approved parent-child or broader locality matches receive a partial score, and unrelated locations receive no score. | Location is stored in `microLocation.description` on both Demand and Property. | The MongoDB wrapper reads `microLocation.description` from both Demand and Property and maps it to the Location field used by the V1 relevance engine. | V2 stores Location in the `locality` field on both Demand and Property, with `city` maintained as a separate field. |
 | 6 | Possession | Possession is evaluated using the approved urgency hierarchy.<br><br> Property availability earlier than or equal to the Demand requirement receives a full score, one urgency level later receives a partial score (0.8), two urgency levels later receives a lower partial score (0.5), and more than two urgency levels later receives no score (0). | Demand stores `possessionFrom`, while Property stores `possession`. | The MongoDB wrapper reads Demand `possessionFrom` and Property `possession`, converts both values into the approved urgency hierarchy, and applies the approved bucket-based scoring. | Both Demand and Property store the Possession field using the common `propertyAvailableFrom` field. |
 | 7 | Other Interested Location | Other Interested Location is not part of the approved V1 relevance engine. <br><br>.The match score logic mentioned as “If it matches with the location critera then it should be given 0.9 so that it can be shown with a % drop “<br><br>During the current V1-to-V2 integration, support for this field depends on the approved V2 business requirements and implementation decisions. | Demand stores `otherInterestedLocation` as a structured location object containing location details (such as name, description, placeId, terms, and types), together with the `otherInterestedLocationRequired` flag. Property does not maintain a separate Other Interested Location field. | No V1 wrapper mapping exists because Other Interested Location is not part of the approved V1 relevance engine. | The V2 Demand schema stores `otherInterestedLocations` as an array of structured location objects (`city`, `locality`). <br><br>Property does not contain a corresponding Other Interested Location field and continues to provide its Primary Location (`city`, `locality`) for comparison. |
-| 8 | Carpet Area | Compare the Property Carpet Area against the Demand Carpet Area range. <br><br>Assign a score of 1 when the Property Carpet Area lies within the Demand range, 0.8 when it lies within the approved tolerance, and 0 when it falls outside the permitted tolerance. | Demand stores carpetAreaMin and carpetAreaMax. Property stores carpetAreaMax, which is used for Carpet Area comparison in the approved V1 relevance engine. | The MongoDB wrapper maps Demand carpetAreaMin and carpetAreaMax to the relevance Carpet Area range and maps Property carpetAreaMax to the relevance Carpet Area value. | Demand stores Carpet Area as carpetAreaRange.min and carpetAreaRange.max. Property stores Carpet Area as carpetArea. <br><br>Data type: Integer. |
+| 8 | Carpet Area | Compare the Property Carpet Area against the Demand Carpet Area range. <br><br>Assign a score of 1 when the Property Carpet Area lies within the Demand range, 0.8 when it lies within the approved tolerance, and 0 when it falls outside the permitted tolerance. | Demand stores carpetAreaMin and carpetAreaMax. Property stores carpetAreaMax, which is used for Carpet Area comparison in the approved V1 relevance engine. | The MongoDB wrapper maps Demand carpetAreaMin and carpetAreaMax to the relevance Carpet Area range and maps Property carpetAreaMax to the relevance Carpet Area value. | Demand stores Carpet Area as carpetAreaRange.min and carpetAreaRange.max. Property stores Carpet Area as carpetArea. <br><br>Data type: Integer. <br><br>Sathish confirmed that, since the currently available Demand-side carpetArea, carpetAreaRange.min, and carpetAreaRange.max values are equivalent in the reviewed V2 data, the V2 relevance implementation can use carpetArea as the primary Demand Carpet Area input. |
 | 9 | Fitouts | Retail and F&B compare the Property's Fitouts availability against the Demand's Fitouts requirement using binary matching. <br><br>Office compares the Property's Fitouts category against the Demand's required Fitouts category. | Retail: Demand primarily stores 'fitOutsRequired'; 'fitOuts' is not populated. Property stores 'fitOuts'.<br>F&B: Demand stores 'fitOutsStatus'. Property stores 'fitOuts'.<br>Office: Demand and Property both store 'fitOuts' as categorical values. | Retail: Wrapper maps Demand 'fitOuts' and Property 'fitOuts'.<br><br>F&B: Wrapper maps Demand 'fitOutsStatus 'and Property 'fitOuts'.<br><br>Office: Wrapper maps Demand 'fitOuts' and Property 'fitOuts'. | Demand: 'fitOutStatus', 'fitoutsRequired'<br><br>Property: 'fitOutStatus', 'fitoutsAvailable'<br><br>Data Types: 'fitOutStatus' – String; <br><br>'fitoutsRequired' – Boolean; <br>'fitoutsAvailable' – Boolean. |
 | 10 | Floor | Floor represents the physical location of the Property. <br><br>When Store Type is specified, Floor is evaluated together with Store Type using the approved Store Type–specific Floor matching rules. <br><br>When Store Type is not specified, Floor is evaluated independently using exact Floor matching. | Demand uses 'floor' to store Floor Preference and 'buildingStructure[0].label' to store Store Type. <br><br>Property uses 'additionalDetails.floor' to store the actual Floor and 'additionalDetails.buildingStructure' to store Store Type. | The MongoDB wrapper maps Demand 'floor 'and Property 'additionalDetails.floor', <br><br>and also maps Demand 'buildingStructure[0].label' and Property 'additionalDetails.buildingStructure' to apply the approved Store Type-specific Floor matching rules. | Demand: 'floorPreference' (String). <br><br>Property: 'floor' (String). |
 | 11 | Ceiling Height | Ceiling Height is evaluated by comparing the Property's available clear ceiling height with the Demand's minimum required ceiling height. <br><br>Exact match scores 1, Property Ceiling Height greater than the Demand scores 0.8, and Property Ceiling Height less than the Demand scores 0. | Demand uses 'ceilingHeight' to store the minimum required ceiling height. Property uses 'ceilingHeight' to store the available clear ceiling height. The Demand schema also contains 'ceilingHeightRequired' (Boolean), which is not used by the approved V1 relevance logic. | The MongoDB wrapper directly compares Demand 'ceilingHeight' with Property 'ceilingHeight' using the approved V1 Ceiling Height relevance logic. <br><br>The Boolean field 'ceilingHeightRequired' is not part of the current wrapper implementation. | Demand: 'ceilingHeightMinFt' (Integer). <br><br>Property: 'ceilingHeightFt' (Integer). |
@@ -19883,33 +20423,652 @@ Notes on transcription: the sheet has one tab with 20 populated columns (A to T)
 
 | Sheet row | Field | Discussion Decision / Notes | Business comment_1 | Business comment_2 |
 |---|---|---|---|---|
-| 2 | Asset Class | Business Discussion / Decision<br><br>Himanshu clarified the corresponding Demand and Supply structure for each Asset Class:<br><br>- Retail → Retail Demand / Retail Property<br>- F&B → F&B Demand / F&B Property<br>- Managed Space → Managed Space Demand / Managed Space Centre, where Centre represents the managed-office projects/properties available on KeyDemand.<br><br>For Managed Space, this establishes Managed Space as the common business Asset Class, with different naming for the Demand and Supply-side entities rather than separate relevance Asset Classes.<br><br>Latest Business Decision – Sep 18, 2026 Discussion<br><br>Retail ↔ F&B cross-Asset-Class matching is allowed in both directions:<br><br>- Retail Demand ↔ F&B Property → Asset Class Match Score = 1<br>- F&B Demand ↔ Retail Property → Asset Class Match Score = 1<br><br>The Asset Class difference itself should therefore not exclude a Retail/F&B pair.<br><br>Cross-Asset-Class matching is not intended for Office ↔ Retail or Office ↔ Managed Space / Managed Office.<br><br>For Managed Space, the intended relevance pairing is Managed Space Demand ↔ Managed Space Centre; no separate Office ↔ Managed Space cross-match is defined.<br><br>Latest Business Confirmation – Sep 18, 2026: Retail ↔ F&B Cross-Matching<br><br>For a Retail ↔ F&B cross-match, relevance will be calculated using the common Mandatory relevance fields plus Store Type:<br><br>- Asset Class<br>- Transaction Type<br>- City<br>- Location + Other Interested Location<br>- Carpet Area<br>- Floor<br>- Ceiling Height<br>- Store Type<br><br>Asset-class-specific Optional relevance fields are not included in the Retail ↔ F&B cross-match calculation.<br><br>Each applicable field will use its respective finalized V2 Match Score logic, including partial Match Scores where applicable. All fields are not required to have Match Score = 1.<br><br>Retail Demand ↔ F&B Property and F&B Demand ↔ Retail Property will receive Asset Class Match Score = 1.<br><br>V2 PR / Data Observation<br><br>The latest PR uses multiple Managed Space-related labels across different Demand and Supply journeys, including Managed Space, Flex Space, Managed Office, Managed Offices, and Managed Office Space.<br><br>In the freshly reviewed V2 database, however, assetClass is consistently represented as the scalar value managed-space on both Demand and Supply. The reviewed data contains 34 Managed Space Demands and 18 Managed Space Supplies, with no missing, null, or empty assetClass values observed.<br><br>This indicates that the current V2 backend is already using a common managed-space representation despite the different labels appearing across PR/UI journeys.<br><br>Technical / Backend Confirmation – Managed Space – Sep 22, 2026<br><br>Sathish confirmed that the different Managed Space-related business/PR/UI naming should use the common Managed Space backend representation for relevance. The current V2 database uses assetClass = "managed-space" on both Demand and Supply.<br><br>Therefore, these naming variations will not be treated as separate Asset Class categories or separate ML features. The relevance layer will use the standardized managed-space representation for Managed Space Demand ↔ Managed Space Centre relevance.<br><br>Technical / Backend Confirmation – Retail ↔ F&B – Sep 22, 2026<br><br>The V2 database continues to retain Retail and F&B as separate Asset Classes (retail and f-and-b).<br><br>During the Sep 22 technical discussion, the confirmed Retail ↔ F&B business cross-match logic and applicable field set were explained to Sathish. No additional backend dependency/change was identified by Sathish for supporting this cross-match.<br><br>The relevance implementation can therefore proceed with the confirmed Retail ↔ F&B cross-match logic, using the applicable common Mandatory relevance fields plus Store Type and excluding the asset-class-specific Optional fields as confirmed by Business.<br><br>Downstream Display / Filtering – Retail ↔ F&B – Sep 22, 2026<br><br>Sathish confirmed that a separate configurable cutoff can be maintained for Retail ↔ F&B cross-matched results and that the downstream cutoff can be configured once the final percentage is provided by Business.<br><br>Sathish mentioned 50% as a temporary value for the time being, but this is not the final business-approved cutoff and can be changed later.<br><br>Business to finalize the Retail ↔ F&B cross-match display cutoff. Once finalized, Sathish can configure the corresponding downstream filtering.<br><br>ML / Implementation Impact<br><br>The reviewed V2 data currently uses standardized Asset Class values: retail, office, f-and-b, and managed-space.<br><br>For Managed Space, the standardized backend representation managed-space will be used for Managed Space Demand ↔ Managed Space Centre relevance. Sathish confirmed the common Managed Space backend representation during the Sep 22 technical discussion.<br><br>For Retail ↔ F&B, Asset Class Match Score = 1 in both directions. The cross-match relevance calculation will use the confirmed common Mandatory relevance fields plus Store Type: Asset Class, Transaction Type, City, Location + Other Interested Location, Carpet Area, Floor, Ceiling Height, and Store Type. Asset-class-specific Optional relevance fields will not be included.<br><br>Each applicable field will use its finalized V2 Match Score logic, including partial Match Scores where applicable; all fields are not required to have Match Score = 1. This confirmed logic will be used for Stage-1 labelled-data generation and subsequent ML training.<br><br>The existing V1 Retail engine uses strict Asset Class equality; therefore, the V2 relevance implementation will require an explicit Retail ↔ F&B cross-match rule rather than treating the Asset Class difference as a mismatch.<br><br>No additional backend dependency/change for supporting the Retail ↔ F&B cross-match was identified by Sathish during the Sep 22 technical discussion. |  |  |
-| 3 | Transaction Type | Business Discussion: Himanshu asked Sithara to verify whether any Retail Demand records with Transaction Type 'Buy' are actually present in the V1 database.<br><br>ML Verification: Sithara checked the V1 Retail Demand data and found 0 records with 'transactionType = Buy'. This confirms that 'Buy' is not present in the reviewed V1 Retail Demand records. The database result alone does not indicate why it is absent.<br><br>Technical / Backend Clarification – V1 Historical Question – Sep 22, 2026:<br>The V1 historical Buy representation was discussed with Sathish. He indicated that the relevant implementation/documentation is available in the existing codebase and can be referred to if needed. No further clarification is required for the current V2 relevance implementation, as this historical V1 point does not affect the confirmed V2 Transaction Type handling.<br><br>****<br><br>Latest Business Decision:<br>Himanshu confirmed the intended Transaction Type matching rule:<br><br>Demand Buy + Property Sale = full match (1)<br>Demand Lease + Property Lease = full match (1)<br>Cross/incompatible outcomes = mismatch (0)<br><br>Therefore, Transaction Type matching should follow business transaction equivalence, with Buy on Demand corresponding to Sale on Property for purchase transactions.<br><br>For Managed Space, Himanshu confirmed that Buy/Purchase will not be supported under the current V2 requirement. Managed Space currently supports Lease only. If Buy/Purchase is introduced for Managed Space in the future, the corresponding relevance logic can be defined at that stage.<br><br>Technical / Backend Confirmation – Sep 22, 2026:<br><br>Sathish confirmed that the current V2 backend representation for purchase transactions will continue to use Buy, including on the Supply side. The business/UI terminology may use Sale, but Sathish clarified that Buy and Sale represent the same purchase transaction context and that the backend representation will not be changed solely to match the UI wording.<br><br>Therefore, the relevance implementation should use the existing V2 backend Transaction Type representation. No backend field change or Buy ↔ Sale wrapper conversion is required solely because the business/PR terminology uses Buy on Demand and Sale on Supply.<br><br>From the ML side: Use the current V2 backend Transaction Type representation directly for relevance processing. No Buy ↔ Sale normalization is required in the MongoDB wrapper solely to reconcile the UI/business terminology. The approved business equivalence remains documented as Demand Buy ↔ Supply Sale = full match, while the backend continues with its existing Buy representation.<br><br>*** |  |  |
-| 4 | City | Business Discussion / Decision: Himanshu confirmed that PAN_INDIA is only a subscription-based option and should not be treated as an actual City value for relevance matching. Relevance matching should be based on the actual City and Location, not on PAN_INDIA.<br><br>For City relevance, the existing exact-match interpretation therefore continues:<br><br>Same City → 1<br>Different City → 0<br><br>Technical / Backend Confirmation – Sep 22, 2026:<br><br>Sathish confirmed that relevance matching should use the actual City associated with the Demand and Supply. PAN_INDIA is a subscription-level option and should not be treated as the City for relevance matching.<br><br>The PAN_INDIA / India values observed in some of the previously reviewed V2 records were identified as early/test data and should not be considered as the intended current representation for City relevance.<br><br>From the ML side: No special PAN_INDIA match-score logic is required. City relevance should continue to use the actual Demand and Supply City values with the approved exact-match rule. |  |  |
-| 5 | Location | Business Discussion / Decision<br><br>Himanshu confirmed that V2 Location matching will consider Micro-location, Area, and City, with the following Match Score Interpretation:<br><br>Same Micro-location → 1<br>Different Micro-location but same Area → 1<br><br>For a different Area within the same City, distance/radius-based scoring will apply:<br><br>≤ 1 km → 0.8<br><br>1 km to ≤ 2 km → 0.7<br>2 km to ≤ 3 km → 0.6<br>3 km to ≤ 4 km → 0.5<br>4 km to ≤ 5 km → 0.3<br>5 km → 0<br><br>Different City → 0, and the Property should not be considered/shown as a Location match.<br><br>Himanshu also confirmed that the same Location hierarchy and Match Score Interpretation applies to both Primary Location and Other Interested Location. Other Interested Location will be merged with Location and will no longer have a separate relevance impact.<br><br>Property ranking will be based on the final relevance percentage, irrespective of whether the Location match is through Primary Location or Other Interested Location. If multiple Properties have the same final relevance percentage, the most recently uploaded Property will rank first.<br><br>Latest Business Confirmation – Distance Bands<br><br>Himanshu confirmed the exact distance-band interpretation above, including > 5 km within the same City → Match Score 0. No further business clarification is pending on the distance bands.<br><br>Latest Business Confirmation – Sep 18, 2026: Primary Location + Other Interested Locations<br><br>Himanshu confirmed that the Property Location should be evaluated against the Primary Location and each Other Interested Location using the same confirmed Location Match Score logic.<br><br>The highest Match Score obtained across Primary Location and Other Interested Locations will be used as the single final Location Match Score.<br><br>Primary Location and Other Interested Locations have equal priority for this calculation.<br><br>Example:<br>Primary Location Match Score → 0.5<br>Other Interested Location 1 → 1<br>Other Interested Location 2 → 0.7<br>Final Location Match Score → 1<br><br>Technical / Backend Clarification – Sep 22, 2026:<br>The finalized business Location logic was reviewed with Sathish from the technical/backend perspective.<br><br>Sathish clarified that the current V2 backend does not maintain Area as a separate Location level in the way represented in the business logic. From the backend perspective, Location/Locality represents the main location, while Micro-location represents a sub-location under it. Therefore, a separate Area field should not be introduced into the relevance implementation based on the current backend structure.<br><br>Sathish also clarified that distance can technically be calculated using Google/location services; however, calculating distance through an external API call on the fly for every Demand–Supply relevance comparison would introduce excessive processing/dependency. He therefore advised not to implement the distance-based Match Score calculation at this stage.<br><br>Earlier V2 Location records with inconsistent/free-text locality values were also discussed. Sathish explained that these relate to the earlier stage before Google integration; Location data is expected to be more standardized following the Google integration.<br><br>Client Call Update – Sep 22, 2026<br><br>Sathish raised the distance-based Location relevance logic during the Sep 22 client call. He explained that implementing the kilometre-based comparison would require real-time distance/API processing between the Demand preferred location and available Supply locations, which he considered unnecessarily heavy for relevance processing.<br><br>Sathish therefore recommended avoiding the distance-based calculation, although he confirmed that it is technically possible to implement.<br><br>Karthik agreed to review the point further. No revised Location Match Score logic was finalized during the client call.<br><br>Technical / Backend Confirmation – Primary Location + Other Interested Location – Sep 22, 2026:<br><br>Sathish confirmed that Primary Location and Other Interested Location will continue to be stored separately in the backend. They will not be merged into a single database field.<br><br>The relevance layer/MongoDB wrapper can retrieve the Primary Location and Other Interested Locations separately and apply the finalized business aggregation logic across them.<br><br>Confirmed Business Decision – Himanshu Oct 27<br><br>Area refers to Location/Locality.<br><br>Confirmed hierarchy:<br>City → Location/Locality → Micro-location.<br><br>Example:<br>Bengaluru → Indiranagar → 100 Feet Road.<br><br>**Technical / Backend Discussion – Nov 3, 2026:**<br><br>Sathish proposed that Backend handle initial eligibility filtering, Location comparisons and distance calculations for Primary Location and Other Interested Locations (OIL), passing the required information to ML.<br><br>The exact Backend-to-ML Location input structure and MongoDB wrapper integration will be finalized in a subsequent technical discussion, following the V2 field-readiness analysis.<br><br>**From the ML Side – Updated Nov 3, 2026**<br><br>The September 18 Business-approved Location hierarchy, distance-band Match Scores, and Primary Location + Other Interested Location (OIL) maximum-score aggregation remain the confirmed business logic.<br><br>Primary Location and OIL will be evaluated using the same Location Match Score rules, with the highest score selected as the single final Location Match Score.<br><br>During the Nov 3 technical discussion, Sathish proposed that Backend handle initial eligibility filtering, Location comparisons and distance calculations for Primary Location and OIL, passing the required information to ML. ML can then apply the approved Location Match Score rules using these inputs.<br><br>The earlier September 22 concern about implementing distance calculations within ML is therefore addressed at the proposed responsibility level.<br><br>**Pending technical confirmation:** The Backend-to-ML Location comparison inputs, alignment of pre-ML filtering with the approved Location rules, and MongoDB wrapper integration will be finalized after the V2 field-readiness analysis.<br><br>Sathish will confirm the technical approach before proceeding with Business sign-off. |  |  |
-| 6 | Possession | Business Discussion / Decision<br><br>Himanshu confirmed that the approved urgency-based Possession Match Score logic will continue in V2 using the five Possession buckets:<br><br>Immediate → Within 3 months → Within 6 months → Within 9 months → After 9 months<br><br>The confirmed Match Score Interpretation is:<br><br>Property available at the same time as or earlier than the Demand requirement → 1<br>Property available one bucket later → 0.8<br>Property available two buckets later → 0.5<br>Property available more than two buckets later → 0<br><br>For example, if the Demand requirement is Within 9 months, a Property available Immediate, Within 3 months, Within 6 months, or Within 9 months receives 1, while a Property available After 9 months receives 0.8.<br><br>The business terminology is to be standardized as “Possession” on both Demand and Property.<br><br>Latest Business Decision<br><br>Himanshu confirmed that Possession is an Optional relevance field for Retail, F&B, and Office, with a 5% relevance weight.<br><br>This Optional classification applies to the relevance configuration/weighting and does not mean that Possession is optional during data entry.<br><br>Himanshu separately confirmed that Demand and Property will always provide the Possession value/date, as it is a compulsory field while creating both Demand and Property. Therefore, missing Possession values are not expected in the intended V2 flow, and no separate missing-value Match Score treatment is required for the current implementation.<br><br>For Managed Space, the already-established relevance configuration remains unchanged, where Possession is one of the Mandatory relevance fields.<br><br>Technical / Backend Confirmation – Sep 22, 2026<br><br>Sathish confirmed that “Possession” is the business/UI terminology, while the existing V2 backend field propertyAvailableFrom can continue to be used on both Demand and Supply.<br><br>No backend field rename or additional MongoDB wrapper change is required solely for the terminology standardization. The relevance implementation can continue using propertyAvailableFrom for the Possession logic.<br><br>From the ML side<br><br>The confirmed Possession Match Score logic remains 1 / 0.8 / 0.5 / 0.<br><br>For Retail, F&B, and Office, the relevance configuration should use Possession as an Optional field with 5% weight. Since Possession is compulsory during Demand and Supply creation, no missing-value scoring rule is required for the intended V2 flow.<br><br>For Managed Space, the existing Mandatory relevance-field configuration remains unchanged. |  |  |
+| 2 | Asset Class | Business Discussion / Decision<br><br>Himanshu clarified the corresponding Demand and Supply structure for each Asset Class:<br><br>- Retail → Retail Demand / Retail Property<br>- F&B → F&B Demand / F&B Property<br>- Managed Space → Managed Space Demand / Managed Space Centre, where Centre represents the managed-office projects/properties available on KeyDemand.<br><br>For Managed Space, this establishes Managed Space as the common business Asset Class, with different naming for the Demand and Supply-side entities rather than separate relevance Asset Classes.<br><br>Latest Business Decision – Sep 18, 2026 Discussion<br><br>Retail ↔ F&B cross-Asset-Class matching is allowed in both directions:<br><br>- Retail Demand ↔ F&B Property → Asset Class Match Score = 1<br>- F&B Demand ↔ Retail Property → Asset Class Match Score = 1<br><br>The Asset Class difference itself should therefore not exclude a Retail/F&B pair.<br><br>Cross-Asset-Class matching is not intended for Office ↔ Retail or Office ↔ Managed Space / Managed Office.<br><br>For Managed Space, the intended relevance pairing is Managed Space Demand ↔ Managed Space Centre; no separate Office ↔ Managed Space cross-match is defined.<br><br>Latest Business Confirmation – Sep 18, 2026: Retail ↔ F&B Cross-Matching<br><br>For a Retail ↔ F&B cross-match, relevance will be calculated using the common Mandatory relevance fields plus Store Type:<br><br>- Asset Class<br>- Transaction Type<br>- City<br>- Location + Other Interested Location<br>- Carpet Area<br>- Floor<br>- Ceiling Height<br>- Store Type<br><br>Asset-class-specific Optional relevance fields are not included in the Retail ↔ F&B cross-match calculation.<br><br>Each applicable field will use its respective finalized V2 Match Score logic, including partial Match Scores where applicable. All fields are not required to have Match Score = 1.<br><br>Retail Demand ↔ F&B Property and F&B Demand ↔ Retail Property will receive Asset Class Match Score = 1.<br><br>V2 PR / Data Observation<br><br>The latest PR uses multiple Managed Space-related labels across different Demand and Supply journeys, including Managed Space, Flex Space, Managed Office, Managed Offices, and Managed Office Space.<br><br>In the freshly reviewed V2 database, however, assetClass is consistently represented as the scalar value managed-space on both Demand and Supply. The reviewed data contains 34 Managed Space Demands and 18 Managed Space Supplies, with no missing, null, or empty assetClass values observed.<br><br>This indicates that the current V2 backend is already using a common managed-space representation despite the different labels appearing across PR/UI journeys.<br><br>Technical / Backend Confirmation – Managed Space – Sep 22, 2026<br><br>Sathish confirmed that the different Managed Space-related business/PR/UI naming should use the common Managed Space backend representation for relevance. The current V2 database uses assetClass = "managed-space" on both Demand and Supply.<br><br>Therefore, these naming variations will not be treated as separate Asset Class categories or separate ML features. The relevance layer will use the standardized managed-space representation for Managed Space Demand ↔ Managed Space Centre relevance.<br><br>Technical / Backend Confirmation – Retail ↔ F&B – Sep 22, 2026<br><br>The V2 database continues to retain Retail and F&B as separate Asset Classes (retail and f-and-b).<br><br>During the Sep 22 technical discussion, the confirmed Retail ↔ F&B business cross-match logic and applicable field set were explained to Sathish. No additional backend dependency/change was identified by Sathish for supporting this cross-match.<br><br>The relevance implementation can therefore proceed with the confirmed Retail ↔ F&B cross-match logic, using the applicable common Mandatory relevance fields plus Store Type and excluding the asset-class-specific Optional fields as confirmed by Business.<br><br>Downstream Display / Filtering – Retail ↔ F&B – Sep 22, 2026<br><br>Sathish confirmed that a separate configurable cutoff can be maintained for Retail ↔ F&B cross-matched results and that the downstream cutoff can be configured once the final percentage is provided by Business.<br><br>Sathish mentioned 50% as a temporary value for the time being, but this is not the final business-approved cutoff and can be changed later.<br><br>Business to finalize the Retail ↔ F&B cross-match display cutoff. Once finalized, Sathish can configure the corresponding downstream filtering.<br><br>Backend Confirmation – November 17, 2026 (Sathish):<br><br>Backend will filter candidate pairs based on Asset Class compatibility before passing them to ML for relevance scoring. Permitted Retail ↔ F&B cross-matching must be preserved.<br><br>Business Clarification – November 20, 2026 (Himanshu): Equal weightage applies across the applicable relevance fields for Retail ↔ F&B cross-matching (12.5% each when all eight fields are applicable). Refer to G3 for the scoring clarification.<br><br>ML / Implementation Impact<br><br>The reviewed V2 data currently uses standardized Asset Class values: retail, office, f-and-b, and managed-space.<br><br>For Managed Space, the standardized backend representation managed-space will be used for Managed Space Demand ↔ Managed Space Centre relevance. Sathish confirmed the common Managed Space backend representation during the Sep 22 technical discussion.<br><br>For Retail ↔ F&B, Asset Class Match Score = 1 in both directions. The cross-match relevance calculation will use the confirmed common Mandatory relevance fields plus Store Type: Asset Class, Transaction Type, City, Location + Other Interested Location, Carpet Area, Floor, Ceiling Height, and Store Type. Asset-class-specific Optional relevance fields will not be included.<br><br>Each applicable field will use its finalized V2 Match Score logic, including partial Match Scores where applicable; all fields are not required to have Match Score = 1. This confirmed logic will be used for Stage-1 labelled-data generation and subsequent ML training.<br><br>The existing V1 Retail engine uses strict Asset Class equality; therefore, the V2 relevance implementation will require an explicit Retail ↔ F&B cross-match rule rather than treating the Asset Class difference as a mismatch.<br><br>No additional backend dependency/change for supporting the Retail ↔ F&B cross-match was identified by Sathish during the Sep 22 technical discussion. |  |  |
+| 3 | Transaction Type | Business Discussion: Himanshu asked Sithara to verify whether any Retail Demand records with Transaction Type 'Buy' are actually present in the V1 database.<br><br>ML Verification: Sithara checked the V1 Retail Demand data and found 0 records with 'transactionType = Buy'. This confirms that 'Buy' is not present in the reviewed V1 Retail Demand records. The database result alone does not indicate why it is absent.<br><br>Technical / Backend Clarification – V1 Historical Question – Sep 22, 2026:<br>The V1 historical Buy representation was discussed with Sathish. He indicated that the relevant implementation/documentation is available in the existing codebase and can be referred to if needed. No further clarification is required for the current V2 relevance implementation, as this historical V1 point does not affect the confirmed V2 Transaction Type handling.<br><br>****<br><br>Latest Business Decision:<br>Himanshu confirmed the intended Transaction Type matching rule:<br><br>Demand Buy + Property Sale = full match (1)<br>Demand Lease + Property Lease = full match (1)<br>Cross/incompatible outcomes = mismatch (0)<br><br>Therefore, Transaction Type matching should follow business transaction equivalence, with Buy on Demand corresponding to Sale on Property for purchase transactions.<br><br>For Managed Space, Himanshu confirmed that Buy/Purchase will not be supported under the current V2 requirement. Managed Space currently supports Lease only. If Buy/Purchase is introduced for Managed Space in the future, the corresponding relevance logic can be defined at that stage.<br><br>Technical / Backend Confirmation – Sep 22, 2026:<br><br>Sathish confirmed that the current V2 backend representation for purchase transactions will continue to use Buy, including on the Supply side. The business/UI terminology may use Sale, but Sathish clarified that Buy and Sale represent the same purchase transaction context and that the backend representation will not be changed solely to match the UI wording.<br><br>Therefore, the relevance implementation should use the existing V2 backend Transaction Type representation. No backend field change or Buy ↔ Sale wrapper conversion is required solely because the business/PR terminology uses Buy on Demand and Sale on Supply.<br><br>Backend Confirmation – November 17, 2026 (Sathish):<br><br>Backend will filter candidate pairs based on Transaction Type compatibility before passing them to ML for relevance scoring.<br><br>From the ML side: Use the current V2 backend Transaction Type representation directly for relevance processing. No Buy ↔ Sale normalization is required in the MongoDB wrapper solely to reconcile the UI/business terminology. The approved business equivalence remains documented as Demand Buy ↔ Supply Sale = full match, while the backend continues with its existing Buy representation.<br><br>*** |  |  |
+| 4 | City | Business Discussion / Decision: Himanshu confirmed that PAN_INDIA is only a subscription-based option and should not be treated as an actual City value for relevance matching. Relevance matching should be based on the actual City and Location, not on PAN_INDIA.<br><br>For City relevance, the existing exact-match interpretation therefore continues:<br><br>Same City → 1<br>Different City → 0<br><br>Technical / Backend Confirmation – Sep 22, 2026:<br><br>Sathish confirmed that relevance matching should use the actual City associated with the Demand and Supply. PAN_INDIA is a subscription-level option and should not be treated as the City for relevance matching.<br><br>The PAN_INDIA / India values observed in some of the previously reviewed V2 records were identified as early/test data and should not be considered as the intended current representation for City relevance.<br><br>Backend Confirmation – November 17, 2026 (Sathish):<br><br>Backend will filter candidate pairs based on City compatibility before passing them to ML for relevance scoring.<br><br>From the ML side: No special PAN_INDIA match-score logic is required. City relevance should continue to use the actual Demand and Supply City values with the approved exact-match rule. |  |  |
+| 5 | Location | Business Discussion / Decision<br><br>Himanshu confirmed that V2 Location matching will consider Micro-location, Area, and City, with the following Match Score Interpretation:<br><br>Same Micro-location → 1<br>Different Micro-location but same Area → 1<br><br>For a different Area within the same City, distance/radius-based scoring will apply:<br><br>≤ 1 km → 0.8<br><br>1 km to ≤ 2 km → 0.7<br>2 km to ≤ 3 km → 0.6<br>3 km to ≤ 4 km → 0.5<br>4 km to ≤ 5 km → 0.3<br>5 km → 0<br><br>Different City → 0, and the Property should not be considered/shown as a Location match.<br><br>Himanshu also confirmed that the same Location hierarchy and Match Score Interpretation applies to both Primary Location and Other Interested Location. Other Interested Location will be merged with Location and will no longer have a separate relevance impact.<br><br>Property ranking will be based on the final relevance percentage, irrespective of whether the Location match is through Primary Location or Other Interested Location. If multiple Properties have the same final relevance percentage, the most recently uploaded Property will rank first.<br><br>Latest Business Confirmation – Distance Bands<br><br>Himanshu confirmed the exact distance-band interpretation above, including > 5 km within the same City → Match Score 0. No further business clarification is pending on the distance bands.<br><br>Latest Business Confirmation – Sep 18, 2026: Primary Location + Other Interested Locations<br><br>Himanshu confirmed that the Property Location should be evaluated against the Primary Location and each Other Interested Location using the same confirmed Location Match Score logic.<br><br>The highest Match Score obtained across Primary Location and Other Interested Locations will be used as the single final Location Match Score.<br><br>Primary Location and Other Interested Locations have equal priority for this calculation.<br><br>Example:<br>Primary Location Match Score → 0.5<br>Other Interested Location 1 → 1<br>Other Interested Location 2 → 0.7<br>Final Location Match Score → 1<br><br>Technical / Backend Clarification – Sep 22, 2026:<br>The finalized business Location logic was reviewed with Sathish from the technical/backend perspective.<br><br>Sathish clarified that the current V2 backend does not maintain Area as a separate Location level in the way represented in the business logic. From the backend perspective, Location/Locality represents the main location, while Micro-location represents a sub-location under it. Therefore, a separate Area field should not be introduced into the relevance implementation based on the current backend structure.<br><br>Sathish also clarified that distance can technically be calculated using Google/location services; however, calculating distance through an external API call on the fly for every Demand–Supply relevance comparison would introduce excessive processing/dependency. He therefore advised not to implement the distance-based Match Score calculation at this stage.<br><br>Earlier V2 Location records with inconsistent/free-text locality values were also discussed. Sathish explained that these relate to the earlier stage before Google integration; Location data is expected to be more standardized following the Google integration.<br><br>Client Call Update – Sep 22, 2026<br><br>Sathish raised the distance-based Location relevance logic during the Sep 22 client call. He explained that implementing the kilometre-based comparison would require real-time distance/API processing between the Demand preferred location and available Supply locations, which he considered unnecessarily heavy for relevance processing.<br><br>Sathish therefore recommended avoiding the distance-based calculation, although he confirmed that it is technically possible to implement.<br><br>Karthik agreed to review the point further. No revised Location Match Score logic was finalized during the client call.<br><br>Technical / Backend Confirmation – Primary Location + Other Interested Location – Sep 22, 2026:<br><br>Sathish confirmed that Primary Location and Other Interested Location will continue to be stored separately in the backend. They will not be merged into a single database field.<br><br>The relevance layer/MongoDB wrapper can retrieve the Primary Location and Other Interested Locations separately and apply the finalized business aggregation logic across them.<br><br>Confirmed Business Decision – Himanshu Oct 27<br><br>Area refers to Location/Locality.<br><br>Confirmed hierarchy:<br>City → Location/Locality → Micro-location.<br><br>Example:<br>Bengaluru → Indiranagar → 100 Feet Road.<br><br>**Technical / Backend Discussion – Nov 3, 2026:**<br><br>Sathish proposed that Backend handle initial eligibility filtering, Location comparisons and distance calculations for Primary Location and Other Interested Locations (OIL), passing the required information to ML.<br><br>The exact Backend-to-ML Location input structure and MongoDB wrapper integration will be finalized in a subsequent technical discussion, following the V2 field-readiness analysis.<br><br>Backend Confirmation – November 17, 2026 (Sathish):<br><br>- Backend can provide Locality comparison information, same-parent-Locality indicators and air distances.<br>- ML can independently calculate air distances using available coordinates, avoiding Google API calls where possible.<br>- Backend can assist with populating missing OIL coordinates and provide air distances where ML cannot calculate them independently.<br>- The exact Backend-to-ML input structure will be discussed separately.<br><br>Business Confirmation – November 18, 2026 (Himanshu):<br><br>Retain the 5 km Location scoring range.<br><br>Pending Technical Clarifications:<br><br>- Method for same-parent-Locality identification and its reuse for Stage-1 labelled-data generation.<br>- Handling of unavailable Primary Location and OIL distances.<br>- Alignment of Backend pre-ML filtering with the 5 km Location scoring range.<br>- Final division of responsibilities between Backend and ML for air-distance calculations.<br><br>**From the ML Side – Updated Nov 3, 2026**<br><br>The September 18 Business-approved Location hierarchy, distance-band Match Scores, and Primary Location + Other Interested Location (OIL) maximum-score aggregation remain the confirmed business logic.<br><br>Primary Location and OIL will be evaluated using the same Location Match Score rules, with the highest score selected as the single final Location Match Score.<br><br>During the Nov 3 technical discussion, Sathish proposed that Backend handle initial eligibility filtering, Location comparisons and distance calculations for Primary Location and OIL, passing the required information to ML. ML can then apply the approved Location Match Score rules using these inputs.<br><br>The earlier September 22 concern about implementing distance calculations within ML is therefore addressed at the proposed responsibility level.<br><br>**Pending technical confirmation:** The Backend-to-ML Location comparison inputs, alignment of pre-ML filtering with the approved Location rules, and MongoDB wrapper integration will be finalized after the V2 field-readiness analysis.<br><br>Sathish will confirm the technical approach before proceeding with Business sign-off. |  |  |
+| 6 | Possession | Business Discussion / Decision<br><br>Himanshu confirmed that the approved urgency-based Possession Match Score logic will continue in V2 using the five Possession buckets:<br><br>Immediate → Within 3 months → Within 6 months → Within 9 months → After 9 months<br><br>The confirmed Match Score Interpretation is:<br><br>Property available at the same time as or earlier than the Demand requirement → 1<br>Property available one bucket later → 0.8<br>Property available two buckets later → 0.5<br>Property available more than two buckets later → 0<br><br>For example, if the Demand requirement is Within 9 months, a Property available Immediate, Within 3 months, Within 6 months, or Within 9 months receives 1, while a Property available After 9 months receives 0.8.<br><br>The business terminology is to be standardized as “Possession” on both Demand and Property.<br><br>Latest Business Decision<br><br>Himanshu confirmed that Possession is an Optional relevance field for Retail, F&B, and Office, with a 5% relevance weight.<br><br>This Optional classification applies to the relevance configuration/weighting and does not mean that Possession is optional during data entry.<br><br>Himanshu separately confirmed that Demand and Property will always provide the Possession value/date, as it is a compulsory field while creating both Demand and Property. Therefore, missing Possession values are not expected in the intended V2 flow, and no separate missing-value Match Score treatment is required for the current implementation.<br><br>For Managed Space, the already-established relevance configuration remains unchanged, where Possession is one of the Mandatory relevance fields.<br><br>Technical / Backend Confirmation – Sep 22, 2026<br><br>Sathish confirmed that “Possession” is the business/UI terminology, while the existing V2 backend field propertyAvailableFrom can continue to be used on both Demand and Supply.<br><br>No backend field rename or additional MongoDB wrapper change is required solely for the terminology standardization. The relevance implementation can continue using propertyAvailableFrom for the Possession logic.<br><br>Backend Confirmation – November 17, 2026 (Sathish):<br><br>ML can convert the stored propertyAvailableFrom categories in its mapping layer.<br><br>Business Confirmation – November 18, 2026 (Himanshu):<br><br>Possession is a compulsory input field for Property. If a compulsory Possession value is missing, the record should not proceed to relevance matching, even if published due to a technical error.<br><br>Applicability to Managed Space Projects requires confirmation, as Managed Space Demands are intended to match Projects rather than Properties.<br><br>From the ML side<br><br>The confirmed Possession Match Score logic remains 1 / 0.8 / 0.5 / 0.<br><br>For Retail, F&B, and Office, the relevance configuration should use Possession as an Optional field with 5% weight. Since Possession is compulsory during Demand and Supply creation, no missing-value scoring rule is required for the intended V2 flow.<br><br>For Managed Space, the existing Mandatory relevance-field configuration remains unchanged. |  |  |
 | 7 | Other Interested Location | Business Discussion / Decision<br><br>Himanshu confirmed that Other Interested Location will be merged with Primary Location for relevance evaluation and will no longer be treated as a separate weighted relevance field or use the earlier separate 0.9 Match Score.<br><br>The same finalized Location Match Score logic will apply when evaluating a Supply against either the Primary Location or an Other Interested Location. Therefore, the Location hierarchy/distance-based scoring finalized under the Location field will also govern Other Interested Location matches.<br><br>Himanshu further clarified that an Other Interested Location match does not receive any negative treatment simply because it comes from an additional location. If the result from an Other Interested Location is higher than the result from the Primary Location, the corresponding Supply can be showcased higher.<br><br>Latest Business Confirmation – Sep 18, 2026: Primary Location + Other Interested Locations<br><br>Himanshu confirmed that the Supply should be evaluated against the Primary Location and each Other Interested Location using the same finalized Location Match Score logic.<br><br>The highest resulting Match Score will be used as the single final Location Match Score.<br><br>Primary Location and Other Interested Locations have equal priority in this calculation.<br><br>Example:<br>Primary Location Match Score → 0.5<br>Other Interested Location 1 Match Score → 1<br>Other Interested Location 2 Match Score → 0.7<br>Final Location Match Score → 1<br><br>Technical / Backend Confirmation – Sep 22, 2026<br><br>Sathish confirmed that Primary Location and Other Interested Locations will continue to remain separate in the V2 backend. Primary Location is stored separately from otherInterestedLocations[]; they will not be merged into a single backend field.<br><br>For relevance implementation, the MongoDB wrapper can retrieve the Primary Location and all Other Interested Locations separately and expose them in a consistent structure so that the same finalized Location Match Score logic can be applied to each.<br><br>**Location Technical Update – Nov 3, 2026**<br><br>Following the discussion with Sathish, Backend can handle Location comparisons and distance calculations for both Primary Location and Other Interested Locations (OIL), passing the required information to ML.<br><br>This addresses the earlier September 22 concern about performing distance calculations within ML. The exact Backend-to-ML input structure and MongoDB wrapper integration will be discussed separately after the V2 field-readiness analysis.<br><br>**From the ML Side – Updated Nov 3, 2026**<br><br>Other Interested Location remains part of the unified Location relevance feature, without a separate weight or Match Score multiplier.<br><br>For each Demand–Supply pair, the same September 18 Business-approved Location Match Score rules will be applied to Primary Location and every OIL. The highest resulting score will be used as the single final Location Match Score.<br><br>Backend will retain Primary Location and OIL as separate fields. Based on the November 3 discussion, Backend can provide the geographic comparison and distance information needed for ML scoring, subject to final technical confirmation of the input structure.<br><br>Implementation Approach – Confirmed Backend Structure<br><br>Backend remains separate:<br><br>locality = Primary Location<br>otherInterestedLocations[] = Other Interested Locations<br><br>Wrapper: Read Primary Location and all Other Interested Locations and expose them in a consistent structure for relevance processing.<br><br>Relevance Engine: Apply the same applicable Location scoring function to the Supply Location against Primary Location and each Other Interested Location, then take the highest Match Score as the single final Location Match Score.<br><br>Conceptually:<br><br>Wrapper → [Primary, OIL1, OIL2]<br>Relevance Engine → score each → max(score) → one Location Match Score<br><br>The Business-approved distance-based scoring rules remain applicable. The Backend-to-ML geographic inputs and wrapper integration will be finalized in the next technical implementation discussion. |  |  |
-| 8 | Carpet Area | Business Discussion / Decision<br><br>Himanshu confirmed that the Demand-Carpet-Area-based variance table will be used for V2 relevance across Office, Retail, and F&B. The applicable lower and upper variance percentages are determined by the Demand Carpet Area band.<br><br>Confirmed V2 Carpet Area Variance Bands:<br><br>≤ 500 sq. ft.: Lower 10% \| Upper 50%<br>501–1,000: Lower 10% \| Upper 25%<br>1,001–2,000: Lower 10% \| Upper 20%<br>2,001–4,000: Lower 10% \| Upper 20%<br>4,001–6,000: Lower 10% \| Upper 15%<br>6,001–10,000: Lower 5% \| Upper 15%<br>10,001–15,000: Lower 5% \| Upper 10%<br>15,001–25,000: Lower 10% \| Upper 15%<br>≥ 25,001: Lower 15% \| Upper 20%<br><br>Himanshu also confirmed that 500 sq. ft. is included in the first band (≤ 500 sq. ft.).<br><br>Match Score Interpretation:<br><br>1 → Supply Carpet Area falls within the applicable lower and upper variance limits.<br>0 → Supply Carpet Area falls outside the applicable variance limits.<br><br>Examples:<br><br>Demand = 5,000 sq. ft. → Lower 10%, Upper 15% → acceptable Supply range = 4,500–5,750 sq. ft.<br><br>Demand = 10,000 sq. ft. → Lower 5%, Upper 15% → acceptable Supply range = 9,500–11,500 sq. ft.<br><br>The latest PR defines Demand Carpet Area as a single numeric value, which directly maps a Demand value to one of the confirmed V2 variance bands.<br><br>Earlier reviewed V2 data represented Demand Carpet Area through carpetAreaRange.min and carpetAreaRange.max, while Supply used a single numeric carpetArea. <br><br>Latest Business Clarification: Himanshu confirmed that Property Carpet Area will be a single numeric value, while Project Carpet Area may be represented as a range.<br><br>For the current Demand–Property Relevancy scope, Property Carpet Area should therefore be evaluated as a single numeric value. Project Carpet Area range handling belongs to the separate Demand–Project Relevancy scope.<br><br>Technical / Backend Clarification – Revalidation Completed<br><br>Sathish confirmed that both CarpetArea and CarpetAreaRange are available on the Demand side and provided a freshly restored keydemand_v2_dev database for revalidation.<br><br>The refreshed Dev DB was revalidated across Retail, Office, and F&B.<br><br>Demand-side findings:<br>- Both carpetArea and carpetAreaRange are present whenever Carpet Area is populated.<br>- Across all populated reviewed records:<br>  carpetArea = carpetAreaRange.min = carpetAreaRange.max.<br>- No true min–max Demand ranges were found.<br>- No mismatch was found between carpetArea and carpetAreaRange.<br>- Records with missing Carpet Area had both representations missing.<br><br>Supply-side findings:<br>- Supply consistently uses the single numeric carpetArea.<br>- No carpetAreaRange representation was found on the Supply side.<br>- No Supply Carpet Area was missing in the reviewed Retail, Office, and F&B records.<br><br>Therefore, the earlier Demand min–max data ambiguity is not present in the freshly restored Dev DB. The current Demand data effectively represents a single Carpet Area value, while retaining both scalar and range fields.<br><br>V1 Relevance-Engine Integration<br><br>The approved V1 Carpet Area logic remains range-based:<br><br>1 → Supply Carpet Area lies within the Demand Carpet Area range.<br>0.8 → Supply Carpet Area lies within ±10% variance of the Demand range, applied to both lower and upper bounds.<br>0 → Supply Carpet Area falls outside the ±10% variance.<br><br>For the existing V1 relevance-engine integration, the V2 carpetAreaRange.min and carpetAreaRange.max fields can continue to be mapped through the MongoDB wrapper to the Demand min/max inputs used by the approved V1 engine.<br><br>The refreshed Dev DB retains these fields, and their current values are equal. Therefore, the existing V1 range-based engine can continue without changing the approved V1 Carpet Area scoring logic.<br><br>Technical / Backend Confirmation – Demand Carpet Area – Sep 22, 2026<br><br>Sathish confirmed that, since the currently available Demand-side carpetArea, carpetAreaRange.min, and carpetAreaRange.max values are equivalent in the reviewed V2 data, the V2 relevance implementation can use carpetArea as the primary Demand Carpet Area input.<br><br>Sathish also advised keeping fallback handling in case the primary Carpet Area value is unavailable. For example, an available Carpet Area representation such as carpetAreaRange.min could be considered as a fallback. The exact fallback field/order was not explicitly finalized during the discussion and can be confirmed based on the available Carpet Area representation in the final migrated V2 data.<br><br>ML / Implementation Impact<br><br>V2 Carpet Area scoring will use the business-confirmed Demand-area-based variance bands with binary 1/0 scoring across Office, Retail, and F&B.<br><br>For the current Demand–Property Relevancy, Supply/Property Carpet Area will be treated as a single numeric value. On the Demand side, carpetArea can be used as the primary Carpet Area input for V2 relevance and Stage-1 labelled-data generation.<br><br>Fallback handling should be retained if the primary Demand carpetArea value is unavailable—for example, using an available Carpet Area representation such as carpetAreaRange.min. The exact fallback field/order can be finalized after reviewing the migrated V2 data. |  |  |
-| 9 | Fitouts | Business Discussion / Decision<br><br>Himanshu confirmed that the Fitouts representation and Match Score Interpretation differ by asset class.<br><br>Office<br><br>Future V2 Office Fitouts logic will use only:<br><br>-Furnished<br>- Unfurnished<br>- Developer/Landlord to do Fitout<br><br>The detailed V1 Fitouts categories will not be carried forward into the future V2 Office logic.<br><br>Confirmed Office Match Score Interpretation:<br><br>- Demand Furnished + Supply Furnished → 1<br>- Demand Furnished + Supply Unfurnished → 0<br>- Demand Furnished + Supply Developer/Landlord to do Fitout → 1<br>- Demand Unfurnished + Supply Furnished → 0<br>- Demand Unfurnished + Supply Unfurnished → 1<br>- Demand Unfurnished + Supply Developer/Landlord to do Fitout → 1<br><br>Retail & F&B<br><br>Fitouts will use Fitout Required Yes/No logic:<br><br>- Demand Yes + Supply Yes → 1<br>- Demand Yes + Supply No → 0<br>- Demand No + Supply Yes → 0<br>- Demand No + Supply No → 1<br><br>Business Clarification – Confirmed:  <br><br>For Retail and F&B, when Demand Fitouts Required = No, it means the Demand specifically requires a Supply without Fitouts; it does not mean that the Demand has no Fitouts preference. <br>Therefore, Supply No = 1 and Supply Yes = 0.<br><br>A missing/not-provided Fitouts value is different from an explicit No selection and should be handled separately as a missing value.<br><br>Latest Business Confirmation – Sep 18, 2026: Missing / Not-Provided Fitouts<br><br>- Demand Fitouts missing/not provided: Fitouts should be excluded from the relevance calculation.<br><br>- Retail & F&B: If Demand Fitouts is provided but Property Fitouts is missing/not provided, Fitouts should also be excluded from the relevance calculation rather than assigning a 0 or partial Match Score.<br><br>- Office: Property Fitouts is expected to be a compulsory input; therefore, Demand Fitouts provided + Property Fitouts missing is not expected in the normal flow.<br><br>Technical / Backend Clarification – Sep 22, 2026<br><br>The V2 assessment identified two Fitouts representations: categorical fitOutStatus and Boolean fitoutsRequired / fitoutsAvailable. In the reviewed V2 data, fitOutStatus is populated across Retail, Office, and F&B, while the Boolean fields are largely unpopulated.<br><br>During the Sep 22 discussion, Sathish emphasized that Fitouts is an Optional relevance field and that the implementation should appropriately handle whether the relevant Fitouts value is available or not available.<br><br>From the ML Side<br><br>The asset-class-specific Fitouts Match Score logic is confirmed for Office, Retail, and F&B.<br><br>For V2 relevance:<br><br>If Demand Fitouts is missing/not provided, exclude Fitouts from the relevance calculation.<br>If Demand Fitouts is provided, apply the confirmed asset-class-specific Fitouts Match Score.<br>For Retail and F&B, if Property Fitouts is missing/not provided, exclude Fitouts from the relevance calculation.<br>For Office, Property Fitouts is expected to be compulsory, so a missing Property Fitouts value is not expected in the normal flow.<br>Final implementation depends on confirmation of the V2 backend field representation. |  |  |
-| 10 | Floor | Business Discussion / Decision<br><br>Himanshu confirmed that Floor continues to be evaluated together with Store Type in V2.<br><br>Demand Floor = Ground + Store Type = High Street:<br><br>- Supply Ground → 1<br>- Supply Upper Ground → 1<br>- All other Supply Floors → 0<br><br>Demand Floor = Ground + Store Type = Mall:<br><br>- Supply Basement → 0<br>- Supply Ground → 1<br>- Supply Upper Ground, 1st Floor, 2nd Floor, 3rd Floor, Above 3rd Floor → 1<br><br>Demand Floor = Any:<br>Demand can match across all available Supply Floors. Where Store Type is selected on the Demand, Store Type must still be considered during matching.<br><br>Latest V2 Store Type Decision:<br>Himanshu clarified that the earlier V1 Store Type outcomes will not continue as-is in V2. The V2 Floor–Store Type logic will use Mall and High Street.<br><br>This latest clarification supersedes the earlier understanding that all approved V1 Store Type-dependent Floor outcomes would continue unchanged in V2.<br><br>Technical / Backend<br><br>V2 provides Demand Floor through floorPreference and Supply Floor through floor. These fields can be used for the V2 Floor Match Score implementation together with the applicable Demand Store Type.<br><br>No additional Floor-specific backend clarification is currently required. The relevance implementation should apply the confirmed V2 Floor–Store Type logic using these values.<br><br>From the ML side<br><br>Future V2 Floor scoring should use the confirmed Mall / High Street Store Type-dependent Floor outcomes above. The previous V1 Store Type outcome combinations should not be carried forward into the V2 Stage-1 labelled-data generation logic.<br><br>Floor will continue to produce a single Floor Match Score based on the applicable combination of Demand Floor preference, Demand Store Type, and Supply Floor. |  |  |
-| 11 | Ceiling Height | Business Discussion / Decision<br><br>Himanshu confirmed the V2 Ceiling Height scoring approach, including both the previously discussed +30% upper variance and the latest lower-side variance logic.<br><br>Confirmed V2 Match-Score Logic:<br><br>Upper-side logic:<br><br>Supply Ceiling Height equal to the Demand requirement or up to 30% above Demand → 1<br>Supply Ceiling Height more than 30% above Demand → 0.5<br><br>Lower-side logic:<br><br>Demand Ceiling Height ≤14 ft → Supply up to 1 ft lower than Demand → 0.8<br>Demand Ceiling Height 15–20 ft → Supply up to 2 ft lower than Demand → 0.8<br>Demand Ceiling Height ≥21 ft → Supply up to 3 ft lower than Demand → 0.8<br><br>Latest Business Confirmation: Himanshu confirmed the lower-side Ceiling Height variance outcomes:<br><br>- Demand Ceiling Height ≤14 ft → Supply up to 1 ft lower → 0.8<br>- Demand Ceiling Height 15–20 ft → Supply up to 2 ft lower → 0.8<br>- Demand Ceiling Height ≥21 ft → Supply up to 3 ft lower → 0.8<br><br>Supply Ceiling Height falling below the applicable permitted lower-side variance receives 0.<br><br>Therefore, the confirmed V2 Ceiling Height Match Scores are 1 / 0.8 / 0.5 / 0.<br><br>Examples:<br><br>Demand = 14 ft<br>Supply = 13 ft → 0.8<br>Supply = 14 ft → 1<br><br>Demand = 18 ft<br>Supply = 16–17 ft → 0.8<br>Supply = 18 ft → 1<br><br>Demand = 31 ft<br>Supply = 28–30 ft → 0.8<br>Supply = 31 ft → 1<br>Supply < 28 ft → 0<br><br>Upper-Variance Example:<br><br>Demand = 10 ft<br>30% upper variance → upper full-match limit = 13 ft<br><br>Supply = 10–13 ft → 1<br>Supply > 13 ft → 0.5<br><br>This confirms that the earlier example of Supply = 16 ft for Demand = 10 ft falls outside the +30% full-match range and therefore receives 0.5.<br><br>Superseded Earlier Logic:<br><br>The latest confirmed V2 rule supersedes:<br><br>- Approved V1: 1 / 0.8 / 0, where any Supply above Demand received 0.8.<br>- April 23 proposed V2: 1 / 0.9 / 0 with +30% upper variance.<br>- The earlier interim V2 interpretation of 0 / 1 / 0.5, because the latest clarification introduces 0.8 for Supply values within the permitted lower-side variance.<br><br>Technical / Backend Confirmation<br><br>No additional backend clarification is currently required. V2 provides Demand Ceiling Height through ceilingHeightMinFt and Supply Ceiling Height through ceilingHeightFt, which provide the numeric values required to apply the confirmed V2 Ceiling Height Match Score logic.<br><br>ML / Implementation Impact:<br><br>Implement the V2 Ceiling Height Match Score using the confirmed lower- and upper-side rules:<br><br>- Below applicable lower limit → 0<br>- Within applicable lower variance but below Demand → 0.8<br>- Demand through +30% upper limit → 1<br>- Above +30% upper limit → 0.5<br><br>The resulting Ceiling Height Match Score will be combined with the assigned Ceiling Height weight when calculating its contribution to the final relevance score. |  |  |
-| 12 | Frontage | Business Discussion / Decision<br><br>Himanshu confirmed that the V2 Frontage logic will differ from the approved V1 exact-match approach.<br><br>For V2:<br><br>- Supply Frontage equal to or greater than the Demand required Frontage → Match Score = 1<br>- Supply Frontage up to 15% below the Demand requirement → Match Score = 0.8<br>- Supply Frontage more than 15% below the Demand requirement → Match Score = 0<br><br>As Frontage is an Optional relevance field, if the Demand does not specify Frontage, the field is excluded from the applicable relevance calculation in line with the common relevance-scoring approach.<br><br>Latest Business Confirmation<br><br>Himanshu confirmed:<br><br>Supply Frontage ≥ Demand requirement → 1<br>Supply Frontage up to 15% below Demand requirement → 0.8<br>Supply Frontage more than 15% below Demand requirement → 0<br>If Demand Frontage is specified but Property Frontage is missing → 0<br><br>So there is no remaining Frontage business clarification.<br>Technical / Backend<br><br>No immediate backend clarification is required for the confirmed Frontage scoring logic.<br><br>From the ML side<br><br>The V2 Frontage Match Score is confirmed as 1 / 0.8 / 0 based on whether Property Frontage meets/exceeds the Demand requirement or falls within/outside the 15% lower tolerance.<br><br>If Demand Frontage is specified and Property Frontage is missing, assign Match Score = 0. If Demand Frontage is not specified, exclude Frontage from the applicable relevance calculation. |  |  |
-| 13 | Store Type | Business Discussion / Decision<br><br>Himanshu confirmed that V2 Store Type scoring will use single-value exact matching:<br><br>- Demand Store Type = Supply Store Type → Match Score = 1<br>- Demand Store Type ≠ Supply Store Type → Match Score = 0<br><br>Himanshu also confirmed that Store Type will be specified on the Demand side as one of the confirmed input fields.<br><br>The Store Type–Floor dependency remains applicable in V2 and should follow the latest confirmed V2 Floor–Store Type logic.<br><br>Himanshu further clarified that the V1 dataset will be updated to the finalized V2 Store Type fields/values during data upload. Therefore, legacy V1 Store Type values outside the finalized V2 values do not require separate relevance-side mapping.<br><br>Latest Business Confirmation<br><br>Himanshu confirmed the handling of Demand Store Type = Any:<br><br>Demand = Any + Supply = Highstreet → Match Score = 1<br>Demand = Any + Supply = Mall → Match Score = 1<br><br>Asset-Class Classification / Weight:  <br><br>- Retail: Store Type is Optional (O) with 5% weight as per the latest live relevance sheet.<br>- F&B: Store Type is Mandatory (M) and is included within the 75% mandatory-field group. With 8 mandatory relevance fields, the effective Store Type weight is 75% ÷ 8 = 9.375% ≈ 9.38%.<br><br>F&B Live-Sheet Classification – Final Confirmation (05 Nov 2026):<br><br>Himanshu confirmed that Store Type is Mandatory (M) for F&B and corrected the live relevance sheet. With 8 Mandatory fields sharing 75% weightage equally, the effective Store Type weight for F&B is 9.375% (≈9.38%).<br><br>Technical / Backend Decision<br><br>Sathish confirmed that although the latest PR defines Store Type as single-select for both Demand and Supply, the V2 backend will continue to store Store Type as a list, with one Store Type value expected in the list.<br><br>For the completed V1 relevance-engine integration, the MongoDB wrapper converts a one-value V2 Store Type list into the scalar Store Type value required by the existing V1 engine.<br><br>Existing multi-value Demand Store Type records were observed from the earlier multi-select design. Under the finalized V2 design, the expected representation is a single Store Type value within the backend list.<br><br>Technical / Backend Confirmation – Sep 22, 2026<br><br>Sathish confirmed that the existing Store Type wrapper approach can continue for the finalized V2 design. The backend Store Type field remains list-based, with one value expected in the list, and the wrapper can continue converting the single-value list to the scalar Store Type value required by the relevance engine.<br><br>From the ML Side<br><br>V2 Store Type scoring is confirmed as binary exact matching: same Store Type = 1; different Store Type = 0.<br><br>For Demand Store Type = Any, Supply Store Type = Highstreet or Mall receives Match Score = 1, as business-confirmed.<br><br>The Store Type–Floor dependency should follow the latest confirmed V2 Floor–Store Type logic.<br><br>Future V2 relevance/ML should use the finalized single-select Store Type values. The expected backend representation is a one-value Store Type list, which the wrapper will convert to a scalar value before relevance scoring. Unexpected legacy/multi-value records, if still present after migration, can be reviewed separately rather than introducing a multi-value Store Type scoring rule. |  |  |
-| 14 | Cooking Type / Gas Connection | Business Discussion / Decision<br><br>Future F&B Cooking Type relevance will use a direct Demand Cooking Type → Supply Cooking Type comparison following the latest PR:<br><br>- Demand Electric → Supply Electric = 1<br>- Demand Electric → Supply Gas = 1<br>- Demand Gas → Supply Gas = 1<br>- Demand Gas → Supply Electric = 0<br>- Demand Either → Supply Electric or Gas = 1<br><br>The earlier Electric → Gas = 0 rule is superseded. Himanshu confirmed that Electric → Gas = 1, as a Demand requiring Electric would also be acceptable with Gas, and instructed that the updated PR rules should be followed.<br><br>Either is the standardized Demand value from the latest PR and replaces the earlier discussion term Any.<br><br>If Demand Cooking Type is not specified → exclude Cooking Type from the applicable relevance calculation.<br><br>Latest Business Confirmation – Sep 18, 2026: Missing Supply Cooking Type<br><br>Himanshu confirmed that if Demand Cooking Type is specified but Supply Cooking Type is missing/not provided, Cooking Type should be excluded from the relevance calculation, rather than assigning a reduced Match Score.<br><br>Therefore:<br><br>- Demand Cooking Type missing/not provided → exclude Cooking Type<br>- Demand specified + Supply missing/not provided → exclude Cooking Type<br>- Demand specified + Supply specified → apply the confirmed Cooking Type Match Score matrix<br><br>Technical / Backend Confirmation – Sep 22, 2026<br><br>Although the latest PR defines Cooking Type as single-select, the V2 backend intentionally retains cookingTypes as a list for future flexibility. Sathish confirmed that, under the current requirement, the list is expected to contain a single Cooking Type value, and the existing wrapper approach can continue by converting the single-value list to the corresponding scalar Cooking Type before relevance matching.<br><br>Therefore, the list-based backend representation is not a PR-to-V2 gap when it contains the expected single value.<br><br>Demand also contains gasLineRequired; however, the confirmed V2 Cooking Type relevance logic uses cookingTypes for direct Demand–Supply matching, and no relevance role for gasLineRequired is currently defined.<br><br>Technical / Backend Clarification – Legacy Multi-Value Records<br><br>The finalized V2 Cooking Type design is single-select, and the expected backend representation is therefore a single value within cookingTypes.<br><br>From the ML Side<br>Cooking Type will be generated as a field-level Match Score feature using the confirmed Demand Cooking Type → Supply Cooking Type matrix.<br><br>For Stage-1 labelled-data generation:<br><br>- Demand Cooking Type missing/not provided → exclude Cooking Type from the applicable relevance calculation.<br>- Demand specified + Supply specified → generate the Cooking Type Match Score using the confirmed matrix.<br>- Demand specified + Supply missing/not provided → exclude Cooking Type from the applicable relevance calculation.<br><br>For the expected current V2 single-select representation, the wrapper can convert the one-value cookingTypes list to a scalar before applying the Match Score logic. Any unexpected legacy multi-value records remaining after migration should be reviewed separately before deciding their relevance treatment. |  |  |
-| 15 | Non-Veg Served | Business Discussion / Decision<br><br>The latest PR defines:<br><br>- Demand Non-Veg Served: single-select Yes / No<br>- Supply Non-Veg Allowed: single-select Yes / No<br><br>Himanshu confirmed the V2 matching behaviour:<br><br>- Demand Yes + Supply Yes → 1<br>- Demand Yes + Supply No → 0<br>- Demand No + Supply Yes → 1<br>- Demand No + Supply No → 1<br><br>Therefore, a Supply that allows Non-Veg can match both Demand Yes and Demand No. A Supply that does not allow Non-Veg cannot match a Demand requiring Non-Veg, but can match Demand No.<br><br>Missing Supply Value – Latest Business Decision<br><br>Himanshu further confirmed that when Demand Non-Veg Served is specified but Supply Non-Veg Allowed is missing/not provided, the field should receive a Match Score of 0.8, rather than 1 or 0. The Supply can therefore still remain relevant based on the other matching criteria.<br><br>- Demand Yes + Supply Missing → 0.8<br>- Demand No + Supply Missing → 0.8<br><br>If Demand Non-Veg Served is not specified, the field is excluded from relevance scoring under the optional-field approach.<br><br>V2 Data Availability / Observation<br><br>Non-Veg fields are currently observed only for the F&B asset class, consistent with the latest PR. The reviewed V2 schema contains Demand nonVegServed and Supply nonVegAllowed.<br><br>Although the latest PR represents these fields as single-select Yes/No, the V2 schema stores them as Boolean True/False, which is functionally compatible with the PR representation.<br><br>In the reviewed V2 data, the fields were populated only for a subset of records (Demand: 15/92; Supply: 22/127). Only True values were observed; no explicit False values were found.<br><br>Therefore, the reviewed data alone does not yet confirm whether an explicit No is stored as False, or whether some current missing/null values may represent No or Not Specified.<br><br>Earlier Business Clarification – Resolved by Latest PR<br><br>An earlier business discussion referred to Veg, Non-Veg, and Any Demand scenarios. This created a representation question because the V2 Demand field nonVegServed is Boolean and can directly represent only two states.<br><br>The latest PR now defines Demand Non-Veg Served as Yes / No, so the final V2 relevance logic should follow the latest PR representation rather than treating Veg / Non-Veg / Any as three separate Demand values.<br><br>Technical / Backend Clarification – Sep 22, 2026<br><br>The latest PR defines Non-Veg Served / Allowed as Yes / No, while the V2 backend uses Boolean fields:<br><br>Demand → nonVegServed<br>Supply → nonVegAllowed<br><br>The reviewed V2 data currently contains True and missing/null values, while explicit False values were not observed in the reviewed records.<br><br>During the Sep 22 technical discussion, the distinction between explicit False and missing/null was raised with Sathish.  Sathish advised reassessing the data after the V1→V2 migration and identifying any remaining data/backend requirements at that stage.<br><br>From the ML side<br><br>The V2 Non-Veg Match Score logic is business-confirmed as 1 / 0 / 0.8, depending on the Demand–Supply combination.<br><br>The relevance implementation must distinguish three states where applicable:<br><br>-True / Yes<br>-False / No<br>-Missing / Null<br><br>These states must not be combined or defaulted because they can produce different relevance outcomes. <br>The final backend mapping of explicit No (False) versus missing/null should be confirmed after reviewing the migrated V1→V2 data. |  |  |
-| 16 | Number of Seats | Business Discussion / Decision<br><br>Himanshu clarified that Managed Space is project-based, and Number of Seats should be evaluated against the Supply seating capacity.<br><br>The latest PR defines:<br><br>- Demand: Number of Seats — numeric field, minimum input value 20 seats.<br>- Supply: Total Number of Seats — numeric field representing total seating capacity.<br><br>Latest Business Clarification: Himanshu confirmed that the Demand-side minimum input is 20 seats. On the Supply side, there is no lower/upper seat range; Supply has a single Number of Seats value, and ideally this value will not be 0.<br><br>V1 Reference / Latest V2 Business Confirmation – Sep 18, 2026<br><br>V1 uses:<br><br>Supply Seats ≥ Demand Seats → Match Score = 1<br>Supply Seats < Demand Seats → Match Score = 0<br><br>The Number of Seats Match Score logic remains:<br><br>Supply Number of Seats ≥ Demand Number of Seats → 1<br>Supply Number of Seats < Demand Number of Seats → 0<br><br>Himanshu confirmed this interpretation on Sep 18, including the example:<br><br>Demand = 60 seats, Supply = 50 seats → Match Score = 0<br><br>The minimum value of 20 seats is a Demand input requirement and does not introduce a separate Match Score condition.<br><br>V2 Data Observation<br><br>The V1-style comparison works directly for one representation found in the current V2 data:<br><br>Demand: numberOfSeatsMin = 25<br>Supply: numberOfSeats = 50<br><br>→ 50 ≥ 25 → Match Score = 1<br><br>The reviewed V2 data also contains mixed seat representations:<br><br>Demand: numberOfSeatsMin in one record and numberOfSeatsBucket = "less_than_20" in another.<br><br>Supply: top-level numberOfSeats in one record, while some other records also contain formats.totalSeats and formats.availableSeats.<br><br>- One reviewed Supply contains multiple formats with totalSeats / availableSeats values of 40/25, 30/18, 8/6, and 60/60.<br><br>Latest Technical Decision – Sathish:<br><br> Sathish confirmed that formats.* should not be considered for the Managed Space Number of Seats relevance implementation.<br><br>Therefore, formats.totalSeats and formats.availableSeats are excluded from the relevance field selection and Match Score calculation.<br><br>Technical / Backend Clarification – Sep 22, 2026<br><br>The current working V2 field mapping for Number of Seats relevance is:<br><br>Demand → numberOfSeatsMin<br>Supply → numberOfSeats<br><br>Sathish has already confirmed that formats.*, including formats.totalSeats and formats.availableSeats, should not be used for the Number of Seats relevance calculation.<br><br>During the Sep 22 discussion, the additional Demand field numberOfSeatsBucket was raised with Sathish. Sathish indicated that he needs to check what this field represents, and its role was not finalized during the discussion.<br><br>From the ML Side<br><br>The Number of Seats Match Score logic is now business-confirmed:<br><br>Supply Number of Seats ≥ Demand Number of Seats → 1<br>Supply Number of Seats < Demand Number of Seats → 0<br><br>The Demand minimum input value of 20 seats does not introduce a separate Match Score condition.<br><br>formats.* will not be used as relevance inputs, based on Sathish's technical confirmation.<br><br>The current working field mapping is Demand numberOfSeatsMin against Supply numberOfSeats. The remaining technical point is to confirm the purpose and relevance, if any, of numberOfSeatsBucket before finalizing the Number of Seats field mapping for Stage-1 implementation. |  |  |
+| 8 | Carpet Area | Business Discussion / Decision<br><br>Himanshu confirmed that the Demand-Carpet-Area-based variance table will be used for V2 relevance across Office, Retail, and F&B. The applicable lower and upper variance percentages are determined by the Demand Carpet Area band.<br><br>Confirmed V2 Carpet Area Variance Bands:<br><br>≤ 500 sq. ft.: Lower 10% \| Upper 50%<br>501–1,000: Lower 10% \| Upper 25%<br>1,001–2,000: Lower 10% \| Upper 20%<br>2,001–4,000: Lower 10% \| Upper 20%<br>4,001–6,000: Lower 10% \| Upper 15%<br>6,001–10,000: Lower 5% \| Upper 15%<br>10,001–15,000: Lower 5% \| Upper 10%<br>15,001–25,000: Lower 10% \| Upper 15%<br>≥ 25,001: Lower 15% \| Upper 20%<br><br>Himanshu also confirmed that 500 sq. ft. is included in the first band (≤ 500 sq. ft.).<br><br>Match Score Interpretation:<br><br>1 → Supply Carpet Area falls within the applicable lower and upper variance limits.<br>0 → Supply Carpet Area falls outside the applicable variance limits.<br><br>Examples:<br><br>Demand = 5,000 sq. ft. → Lower 10%, Upper 15% → acceptable Supply range = 4,500–5,750 sq. ft.<br><br>Demand = 10,000 sq. ft. → Lower 5%, Upper 15% → acceptable Supply range = 9,500–11,500 sq. ft.<br><br>The latest PR defines Demand Carpet Area as a single numeric value, which directly maps a Demand value to one of the confirmed V2 variance bands.<br><br>Earlier reviewed V2 data represented Demand Carpet Area through carpetAreaRange.min and carpetAreaRange.max, while Supply used a single numeric carpetArea. <br><br>Latest Business Clarification: Himanshu confirmed that Property Carpet Area will be a single numeric value, while Project Carpet Area may be represented as a range.<br><br>For the current Demand–Property Relevancy scope, Property Carpet Area should therefore be evaluated as a single numeric value. Project Carpet Area range handling belongs to the separate Demand–Project Relevancy scope.<br><br>Technical / Backend Clarification – Revalidation Completed<br><br>Sathish confirmed that both CarpetArea and CarpetAreaRange are available on the Demand side and provided a freshly restored keydemand_v2_dev database for revalidation.<br><br>The refreshed Dev DB was revalidated across Retail, Office, and F&B.<br><br>Demand-side findings:<br>- Both carpetArea and carpetAreaRange are present whenever Carpet Area is populated.<br>- Across all populated reviewed records:<br>  carpetArea = carpetAreaRange.min = carpetAreaRange.max.<br>- No true min–max Demand ranges were found.<br>- No mismatch was found between carpetArea and carpetAreaRange.<br>- Records with missing Carpet Area had both representations missing.<br><br>Supply-side findings:<br>- Supply consistently uses the single numeric carpetArea.<br>- No carpetAreaRange representation was found on the Supply side.<br>- No Supply Carpet Area was missing in the reviewed Retail, Office, and F&B records.<br><br>Therefore, the earlier Demand min–max data ambiguity is not present in the freshly restored Dev DB. The current Demand data effectively represents a single Carpet Area value, while retaining both scalar and range fields.<br><br>V1 Relevance-Engine Integration<br><br>The approved V1 Carpet Area logic remains range-based:<br><br>1 → Supply Carpet Area lies within the Demand Carpet Area range.<br>0.8 → Supply Carpet Area lies within ±10% variance of the Demand range, applied to both lower and upper bounds.<br>0 → Supply Carpet Area falls outside the ±10% variance.<br><br>For the existing V1 relevance-engine integration, the V2 carpetAreaRange.min and carpetAreaRange.max fields can continue to be mapped through the MongoDB wrapper to the Demand min/max inputs used by the approved V1 engine.<br><br>The refreshed Dev DB retains these fields, and their current values are equal. Therefore, the existing V1 range-based engine can continue without changing the approved V1 Carpet Area scoring logic.<br><br>Technical / Backend Confirmation – Demand Carpet Area – Sep 22, 2026<br><br>Sathish confirmed that, since the currently available Demand-side carpetArea, carpetAreaRange.min, and carpetAreaRange.max values are equivalent in the reviewed V2 data, the V2 relevance implementation can use carpetArea as the primary Demand Carpet Area input.<br><br>Sathish also advised keeping fallback handling in case the primary Carpet Area value is unavailable. For example, an available Carpet Area representation such as carpetAreaRange.min could be considered as a fallback. The exact fallback field/order was not explicitly finalized during the discussion and can be confirmed based on the available Carpet Area representation in the final migrated V2 data.<br><br>Backend Confirmation – November 17, 2026 (Sathish):<br><br>Carpet Area is measured in square feet. Using carpetAreaRange.min as a fallback when Demand carpetArea is unavailable was suggested but not finalized.<br><br>Business Confirmation – November 18, 2026 (Himanshu):<br><br>Property Carpet Area is a compulsory input field. A Property should not be published without Carpet Area. If published without it due to a technical error, the Property should not match.<br><br>ML / Implementation Impact<br><br>V2 Carpet Area scoring will use the business-confirmed Demand-area-based variance bands with binary 1/0 scoring across Office, Retail, and F&B.<br><br>For the current Demand–Property Relevancy, Supply/Property Carpet Area will be treated as a single numeric value. On the Demand side, carpetArea can be used as the primary Carpet Area input for V2 relevance and Stage-1 labelled-data generation.<br><br>Fallback handling should be retained if the primary Demand carpetArea value is unavailable—for example, using an available Carpet Area representation such as carpetAreaRange.min. The exact fallback field/order can be finalized after reviewing the migrated V2 data. |  |  |
+| 9 | Fitouts | Business Discussion / Decision<br><br>Himanshu confirmed that the Fitouts representation and Match Score Interpretation differ by asset class.<br><br>Office<br><br>Future V2 Office Fitouts logic will use only:<br><br>-Furnished<br>- Unfurnished<br>- Developer/Landlord to do Fitout<br><br>The detailed V1 Fitouts categories will not be carried forward into the future V2 Office logic.<br><br>Confirmed Office Match Score Interpretation:<br><br>- Demand Furnished + Supply Furnished → 1<br>- Demand Furnished + Supply Unfurnished → 0<br>- Demand Furnished + Supply Developer/Landlord to do Fitout → 1<br>- Demand Unfurnished + Supply Furnished → 0<br>- Demand Unfurnished + Supply Unfurnished → 1<br>- Demand Unfurnished + Supply Developer/Landlord to do Fitout → 1<br><br>Retail & F&B<br><br>Fitouts will use Fitout Required Yes/No logic:<br><br>- Demand Yes + Supply Yes → 1<br>- Demand Yes + Supply No → 0<br>- Demand No + Supply Yes → 0<br>- Demand No + Supply No → 1<br><br>Business Clarification – Confirmed:  <br><br>For Retail and F&B, when Demand Fitouts Required = No, it means the Demand specifically requires a Supply without Fitouts; it does not mean that the Demand has no Fitouts preference. <br>Therefore, Supply No = 1 and Supply Yes = 0.<br><br>A missing/not-provided Fitouts value is different from an explicit No selection and should be handled separately as a missing value.<br><br>Latest Business Confirmation – Sep 18, 2026: Missing / Not-Provided Fitouts<br><br>- Demand Fitouts missing/not provided: Fitouts should be excluded from the relevance calculation.<br><br>- Retail & F&B: If Demand Fitouts is provided but Property Fitouts is missing/not provided, Fitouts should also be excluded from the relevance calculation rather than assigning a 0 or partial Match Score.<br><br>- Office: Property Fitouts is expected to be a compulsory input; therefore, Demand Fitouts provided + Property Fitouts missing is not expected in the normal flow.<br><br>Technical / Backend Clarification – Sep 22, 2026<br><br>The V2 assessment identified two Fitouts representations: categorical fitOutStatus and Boolean fitoutsRequired / fitoutsAvailable. In the reviewed V2 data, fitOutStatus is populated across Retail, Office, and F&B, while the Boolean fields are largely unpopulated.<br><br>During the Sep 22 discussion, Sathish emphasized that Fitouts is an Optional relevance field and that the implementation should appropriately handle whether the relevant Fitouts value is available or not available.<br><br>Backend Confirmation – November 17, 2026 (Sathish):<br><br>Missing Fit-outs values must remain distinguishable from explicit False.<br><br>Business Confirmation – November 18, 2026 (Himanshu):<br><br>Fit-outs is optional. Missing optional Fit-outs information will not independently prevent overall relevance calculation under the applicable rules.<br><br>From the ML Side<br><br>The asset-class-specific Fitouts Match Score logic is confirmed for Office, Retail, and F&B.<br><br>For V2 relevance:<br><br>If Demand Fitouts is missing/not provided, exclude Fitouts from the relevance calculation.<br>If Demand Fitouts is provided, apply the confirmed asset-class-specific Fitouts Match Score.<br>For Retail and F&B, if Property Fitouts is missing/not provided, exclude Fitouts from the relevance calculation.<br>For Office, Property Fitouts is expected to be compulsory, so a missing Property Fitouts value is not expected in the normal flow.<br>Final implementation depends on confirmation of the V2 backend field representation. |  |  |
+| 10 | Floor | Business Discussion / Decision<br><br>Himanshu confirmed that Floor continues to be evaluated together with Store Type in V2.<br><br>Demand Floor = Ground + Store Type = High Street:<br><br>- Supply Ground → 1<br>- Supply Upper Ground → 1<br>- All other Supply Floors → 0<br><br>Demand Floor = Ground + Store Type = Mall:<br><br>- Supply Basement → 0<br>- Supply Ground → 1<br>- Supply Upper Ground, 1st Floor, 2nd Floor, 3rd Floor, Above 3rd Floor → 1<br><br>Demand Floor = Any:<br>Demand can match across all available Supply Floors. Where Store Type is selected on the Demand, Store Type must still be considered during matching.<br><br>Latest V2 Store Type Decision:<br>Himanshu clarified that the earlier V1 Store Type outcomes will not continue as-is in V2. The V2 Floor–Store Type logic will use Mall and High Street.<br><br>This latest clarification supersedes the earlier understanding that all approved V1 Store Type-dependent Floor outcomes would continue unchanged in V2.<br><br>Technical / Backend<br><br>V2 provides Demand Floor through floorPreference and Supply Floor through floor. These fields can be used for the V2 Floor Match Score implementation together with the applicable Demand Store Type.<br><br>No additional Floor-specific backend clarification is currently required. The relevance implementation should apply the confirmed V2 Floor–Store Type logic using these values.<br><br>From the ML side<br><br>Future V2 Floor scoring should use the confirmed Mall / High Street Store Type-dependent Floor outcomes above. The previous V1 Store Type outcome combinations should not be carried forward into the V2 Stage-1 labelled-data generation logic.<br><br>Floor will continue to produce a single Floor Match Score based on the applicable combination of Demand Floor preference, Demand Store Type, and Supply Floor.<br><br>Business Clarification – November 20, 2026 (Himanshu):<br><br>When Demand Store Type = Any, the Store Type-dependent Floor rules do not apply.<br><br>Demand Floor = Ground + Demand Store Type = Any:<br><br>1 → Supply Floor = Ground<br>0 → All other Supply Floors<br><br>Demand Floor = Any + Demand Store Type = Any:<br><br>1 → All available Supply Floors<br><br>Backend Clarification – November 17, 2026 (Sathish):<br><br>Unexpected Floor values may originate from migrated V1 records.<br><br>Business Confirmation – November 18–19, 2026 (Himanshu):<br><br>Floor is a compulsory input for Retail and F&B Properties. Properties with unexpected Floor values can be excluded pending correction.<br><br>Business Data Correction Update – November 20, 2026 (Himanshu):<br><br>Fourth/Fifth Floor values were mapped to Above Third Floor, and Lower Ground was mapped to Ground.<br><br>The reported corrections will be verified against the refreshed production data. |  |  |
+| 11 | Ceiling Height | Business Discussion / Decision<br><br>Himanshu confirmed the V2 Ceiling Height scoring approach, including both the previously discussed +30% upper variance and the latest lower-side variance logic.<br><br>Confirmed V2 Match-Score Logic:<br><br>Upper-side logic:<br><br>Supply Ceiling Height equal to the Demand requirement or up to 30% above Demand → 1<br>Supply Ceiling Height more than 30% above Demand → 0.5<br><br>Lower-side logic:<br><br>Demand Ceiling Height ≤14 ft → Supply up to 1 ft lower than Demand → 0.8<br>Demand Ceiling Height 15–20 ft → Supply up to 2 ft lower than Demand → 0.8<br>Demand Ceiling Height ≥21 ft → Supply up to 3 ft lower than Demand → 0.8<br><br>Latest Business Confirmation: Himanshu confirmed the lower-side Ceiling Height variance outcomes:<br><br>- Demand Ceiling Height ≤14 ft → Supply up to 1 ft lower → 0.8<br>- Demand Ceiling Height 15–20 ft → Supply up to 2 ft lower → 0.8<br>- Demand Ceiling Height ≥21 ft → Supply up to 3 ft lower → 0.8<br><br>Supply Ceiling Height falling below the applicable permitted lower-side variance receives 0.<br><br>Therefore, the confirmed V2 Ceiling Height Match Scores are 1 / 0.8 / 0.5 / 0.<br><br>Examples:<br><br>Demand = 14 ft<br>Supply = 13 ft → 0.8<br>Supply = 14 ft → 1<br><br>Demand = 18 ft<br>Supply = 16–17 ft → 0.8<br>Supply = 18 ft → 1<br><br>Demand = 31 ft<br>Supply = 28–30 ft → 0.8<br>Supply = 31 ft → 1<br>Supply < 28 ft → 0<br><br>Upper-Variance Example:<br><br>Demand = 10 ft<br>30% upper variance → upper full-match limit = 13 ft<br><br>Supply = 10–13 ft → 1<br>Supply > 13 ft → 0.5<br><br>This confirms that the earlier example of Supply = 16 ft for Demand = 10 ft falls outside the +30% full-match range and therefore receives 0.5.<br><br>Superseded Earlier Logic:<br><br>The latest confirmed V2 rule supersedes:<br><br>- Approved V1: 1 / 0.8 / 0, where any Supply above Demand received 0.8.<br>- April 23 proposed V2: 1 / 0.9 / 0 with +30% upper variance.<br>- The earlier interim V2 interpretation of 0 / 1 / 0.5, because the latest clarification introduces 0.8 for Supply values within the permitted lower-side variance.<br><br>Technical / Backend Confirmation<br><br>No additional backend clarification is currently required. V2 provides Demand Ceiling Height through ceilingHeightMinFt and Supply Ceiling Height through ceilingHeightFt, which provide the numeric values required to apply the confirmed V2 Ceiling Height Match Score logic.<br><br>Business Clarification – November 18, 2026 (Himanshu):<br><br>Decimal Ceiling Height values should be rounded to the nearest whole foot.<br><br>- Decimal part below 0.5 → Round down.<br>- Decimal part of 0.5 or above → Round up.<br><br>Examples:<br><br>14.4 ft → 14 ft<br>14.5 ft → 15 ft<br>20.4 ft → 20 ft<br>20.5 ft → 21 ft<br>20.6 ft → 21 ft<br><br>Backend Clarification – November 17, 2026 (Sathish):<br><br>Verify the measurement unit against the V2 form.<br><br>Business Confirmation – November 18, 2026 (Himanshu):<br><br>- Decimal Ceiling Height values should be rounded to the nearest whole foot. <br>- Ceiling Height is a compulsory input for both Demand and Property.<br><br>Business Data Correction Update – November 18, 2026 (Himanshu):<br><br>Historical records with missing Ceiling Height values were reportedly updated. The corrections will be verified against the refreshed production data.<br><br>ML / Implementation Impact:<br><br>Implement the V2 Ceiling Height Match Score using the confirmed lower- and upper-side rules:<br><br>- Below applicable lower limit → 0<br>- Within applicable lower variance but below Demand → 0.8<br>- Demand through +30% upper limit → 1<br>- Above +30% upper limit → 0.5<br><br>The resulting Ceiling Height Match Score will be combined with the assigned Ceiling Height weight when calculating its contribution to the final relevance score. |  |  |
+| 12 | Frontage | Business Discussion / Decision<br><br>Himanshu confirmed that the V2 Frontage logic will differ from the approved V1 exact-match approach.<br><br>For V2:<br><br>- Supply Frontage equal to or greater than the Demand required Frontage → Match Score = 1<br>- Supply Frontage up to 15% below the Demand requirement → Match Score = 0.8<br>- Supply Frontage more than 15% below the Demand requirement → Match Score = 0<br><br>As Frontage is an Optional relevance field, if the Demand does not specify Frontage, the field is excluded from the applicable relevance calculation in line with the common relevance-scoring approach.<br><br>Latest Business Confirmation<br><br>Himanshu confirmed:<br><br>Supply Frontage ≥ Demand requirement → 1<br>Supply Frontage up to 15% below Demand requirement → 0.8<br>Supply Frontage more than 15% below Demand requirement → 0<br>If Demand Frontage is specified but Property Frontage is missing → 0<br><br>So there is no remaining Frontage business clarification.<br>Technical / Backend<br><br>No immediate backend clarification is required for the confirmed Frontage scoring logic.<br><br>Backend Clarification – November 17, 2026 (Sathish):<br><br>Suggested retaining available data rather than automatically excluding outliers.<br><br>Business Data Correction Update – November 20, 2026 (Himanshu):<br><br>The Retail Property record containing the 500 ft Frontage value was deleted. This will be verified against the refreshed production data.<br><br>Pending Technical Clarification:<br><br>Confirm that Demand and Property Frontage values are consistently measured in feet.<br><br>From the ML side<br><br>The V2 Frontage Match Score is confirmed as 1 / 0.8 / 0 based on whether Property Frontage meets/exceeds the Demand requirement or falls within/outside the 15% lower tolerance.<br><br>If Demand Frontage is specified and Property Frontage is missing, assign Match Score = 0. If Demand Frontage is not specified, exclude Frontage from the applicable relevance calculation. |  |  |
+| 13 | Store Type | Business Discussion / Decision<br><br>Himanshu confirmed that V2 Store Type scoring will use single-value exact matching:<br><br>- Demand Store Type = Supply Store Type → Match Score = 1<br>- Demand Store Type ≠ Supply Store Type → Match Score = 0<br><br>Himanshu also confirmed that Store Type will be specified on the Demand side as one of the confirmed input fields.<br><br>The Store Type–Floor dependency remains applicable in V2 and should follow the latest confirmed V2 Floor–Store Type logic.<br><br>Himanshu further clarified that the V1 dataset will be updated to the finalized V2 Store Type fields/values during data upload. Therefore, legacy V1 Store Type values outside the finalized V2 values do not require separate relevance-side mapping.<br><br>Latest Business Confirmation<br><br>Himanshu confirmed the handling of Demand Store Type = Any:<br><br>Demand = Any + Supply = Highstreet → Match Score = 1<br>Demand = Any + Supply = Mall → Match Score = 1<br><br>Asset-Class Classification / Weight:  <br><br>- Retail: Store Type is Optional (O) with 5% weight as per the latest live relevance sheet.<br>- F&B: Store Type is Mandatory (M) and is included within the 75% mandatory-field group. With 8 mandatory relevance fields, the effective Store Type weight is 75% ÷ 8 = 9.375% ≈ 9.38%.<br><br>F&B Live-Sheet Classification – Final Confirmation (05 Nov 2026):<br><br>Himanshu confirmed that Store Type is Mandatory (M) for F&B and corrected the live relevance sheet. With 8 Mandatory fields sharing 75% weightage equally, the effective Store Type weight for F&B is 9.375% (≈9.38%).<br><br>Technical / Backend Decision<br><br>Sathish confirmed that although the latest PR defines Store Type as single-select for both Demand and Supply, the V2 backend will continue to store Store Type as a list, with one Store Type value expected in the list.<br><br>For the completed V1 relevance-engine integration, the MongoDB wrapper converts a one-value V2 Store Type list into the scalar Store Type value required by the existing V1 engine.<br><br>Existing multi-value Demand Store Type records were observed from the earlier multi-select design. Under the finalized V2 design, the expected representation is a single Store Type value within the backend list.<br><br>Technical / Backend Confirmation – Sep 22, 2026<br><br>Sathish confirmed that the existing Store Type wrapper approach can continue for the finalized V2 design. The backend Store Type field remains list-based, with one value expected in the list, and the wrapper can continue converting the single-value list to the scalar Store Type value required by the relevance engine.<br><br>Business Clarification – November 20, 2026 (Himanshu):<br><br>When Demand Store Type = Any, Store Type-dependent Floor rules do not apply. Refer to the Floor Match Score Interpretation for the detailed scoring rules.<br><br>Backend Confirmation – November 17, 2026 (Sathish):<br><br>The ML wrapper can handle Store Type array-to-scalar conversion.<br><br>Retaining both High Street and Mall in the multi-value Demand records was suggested but not approved as a scoring rule.<br><br>Business Confirmation – November 19, 2026 (Himanshu):<br><br>Store Type is a compulsory input for both Demand and Property.<br><br>Business Data Correction Update – November 20, 2026 (Himanshu):<br><br>Himanshu confirmed that the affected Demand had only High Street selected, although the earlier data extract showed both High Street and Mall. He advised obtaining a fresh production data extract from Sathish, which should reflect only High Street.<br><br>The updated values will be verified against the refreshed production data. If the discrepancy persists, it will be reported to Himanshu.<br><br>From the ML Side<br><br>V2 Store Type scoring is confirmed as binary exact matching: same Store Type = 1; different Store Type = 0.<br><br>For Demand Store Type = Any, Supply Store Type = Highstreet or Mall receives Match Score = 1, as business-confirmed.<br><br>The Store Type–Floor dependency should follow the latest confirmed V2 Floor–Store Type logic.<br><br>Future V2 relevance/ML should use the finalized single-select Store Type values. The expected backend representation is a one-value Store Type list, which the wrapper will convert to a scalar value before relevance scoring. Unexpected legacy/multi-value records, if still present after migration, can be reviewed separately rather than introducing a multi-value Store Type scoring rule. |  |  |
+| 14 | Cooking Type / Gas Connection | Business Discussion / Decision<br><br>Future F&B Cooking Type relevance will use a direct Demand Cooking Type → Supply Cooking Type comparison following the latest PR:<br><br>- Demand Electric → Supply Electric = 1<br>- Demand Electric → Supply Gas = 1<br>- Demand Gas → Supply Gas = 1<br>- Demand Gas → Supply Electric = 0<br>- Demand Either → Supply Electric or Gas = 1<br><br>The earlier Electric → Gas = 0 rule is superseded. Himanshu confirmed that Electric → Gas = 1, as a Demand requiring Electric would also be acceptable with Gas, and instructed that the updated PR rules should be followed.<br><br>Either is the standardized Demand value from the latest PR and replaces the earlier discussion term Any.<br><br>If Demand Cooking Type is not specified → exclude Cooking Type from the applicable relevance calculation.<br><br>Latest Business Confirmation – Sep 18, 2026: Missing Supply Cooking Type<br><br>Himanshu confirmed that if Demand Cooking Type is specified but Supply Cooking Type is missing/not provided, Cooking Type should be excluded from the relevance calculation, rather than assigning a reduced Match Score.<br><br>Therefore:<br><br>- Demand Cooking Type missing/not provided → exclude Cooking Type<br>- Demand specified + Supply missing/not provided → exclude Cooking Type<br>- Demand specified + Supply specified → apply the confirmed Cooking Type Match Score matrix<br><br>Technical / Backend Confirmation – Sep 22, 2026<br><br>Although the latest PR defines Cooking Type as single-select, the V2 backend intentionally retains cookingTypes as a list for future flexibility. Sathish confirmed that, under the current requirement, the list is expected to contain a single Cooking Type value, and the existing wrapper approach can continue by converting the single-value list to the corresponding scalar Cooking Type before relevance matching.<br><br>Therefore, the list-based backend representation is not a PR-to-V2 gap when it contains the expected single value.<br><br>Demand also contains gasLineRequired; however, the confirmed V2 Cooking Type relevance logic uses cookingTypes for direct Demand–Supply matching, and no relevance role for gasLineRequired is currently defined.<br><br>Technical / Backend Clarification – Legacy Multi-Value Records<br><br>The finalized V2 Cooking Type design is single-select, and the expected backend representation is therefore a single value within cookingTypes.<br><br>Backend Clarification – November 17, 2026 (Sathish):<br><br>Missing Cooking Type values may be associated with migrated records. This will be reassessed using the refreshed V2 production data.<br><br>Business Confirmation – November 18, 2026 (Himanshu):<br><br>Cooking Type is optional. Empty values may indicate that users have not provided the information.<br><br>Pending Technical Clarifications:<br><br>- Confirm the Property-side Cooking Type field and representation when F&B Properties become available.<br>- Confirm the handling of unexpected or multiple Cooking Type values.<br><br>From the ML Side<br>Cooking Type will be generated as a field-level Match Score feature using the confirmed Demand Cooking Type → Supply Cooking Type matrix.<br><br>For Stage-1 labelled-data generation:<br><br>- Demand Cooking Type missing/not provided → exclude Cooking Type from the applicable relevance calculation.<br>- Demand specified + Supply specified → generate the Cooking Type Match Score using the confirmed matrix.<br>- Demand specified + Supply missing/not provided → exclude Cooking Type from the applicable relevance calculation.<br><br>For the expected current V2 single-select representation, the wrapper can convert the one-value cookingTypes list to a scalar before applying the Match Score logic. Any unexpected legacy multi-value records remaining after migration should be reviewed separately before deciding their relevance treatment. |  |  |
+| 15 | Non-Veg Served | Business Discussion / Decision<br><br>The latest PR defines:<br><br>- Demand Non-Veg Served: single-select Yes / No<br>- Supply Non-Veg Allowed: single-select Yes / No<br><br>Himanshu confirmed the V2 matching behaviour:<br><br>- Demand Yes + Supply Yes → 1<br>- Demand Yes + Supply No → 0<br>- Demand No + Supply Yes → 1<br>- Demand No + Supply No → 1<br><br>Therefore, a Supply that allows Non-Veg can match both Demand Yes and Demand No. A Supply that does not allow Non-Veg cannot match a Demand requiring Non-Veg, but can match Demand No.<br><br>Missing Supply Value – Latest Business Decision<br><br>Himanshu further confirmed that when Demand Non-Veg Served is specified but Supply Non-Veg Allowed is missing/not provided, the field should receive a Match Score of 0.8, rather than 1 or 0. The Supply can therefore still remain relevant based on the other matching criteria.<br><br>- Demand Yes + Supply Missing → 0.8<br>- Demand No + Supply Missing → 0.8<br><br>If Demand Non-Veg Served is not specified, the field is excluded from relevance scoring under the optional-field approach.<br><br>V2 Data Availability / Observation<br><br>Non-Veg fields are currently observed only for the F&B asset class, consistent with the latest PR. The reviewed V2 schema contains Demand nonVegServed and Supply nonVegAllowed.<br><br>Although the latest PR represents these fields as single-select Yes/No, the V2 schema stores them as Boolean True/False, which is functionally compatible with the PR representation.<br><br>In the reviewed V2 data, the fields were populated only for a subset of records (Demand: 15/92; Supply: 22/127). Only True values were observed; no explicit False values were found.<br><br>Therefore, the reviewed data alone does not yet confirm whether an explicit No is stored as False, or whether some current missing/null values may represent No or Not Specified.<br><br>Earlier Business Clarification – Resolved by Latest PR<br><br>An earlier business discussion referred to Veg, Non-Veg, and Any Demand scenarios. This created a representation question because the V2 Demand field nonVegServed is Boolean and can directly represent only two states.<br><br>The latest PR now defines Demand Non-Veg Served as Yes / No, so the final V2 relevance logic should follow the latest PR representation rather than treating Veg / Non-Veg / Any as three separate Demand values.<br><br>Technical / Backend Clarification – Sep 22, 2026<br><br>The latest PR defines Non-Veg Served / Allowed as Yes / No, while the V2 backend uses Boolean fields:<br><br>Demand → nonVegServed<br>Supply → nonVegAllowed<br><br>The reviewed V2 data currently contains True and missing/null values, while explicit False values were not observed in the reviewed records.<br><br>During the Sep 22 technical discussion, the distinction between explicit False and missing/null was raised with Sathish.  Sathish advised reassessing the data after the V1→V2 migration and identifying any remaining data/backend requirements at that stage.<br><br>Backend Clarification – November 17, 2026 (Sathish):<br><br>Suggested checking migrated versus fresh V2 records and obtaining the missing Non-Veg information.<br><br>Business Confirmation – November 18, 2026 (Himanshu):<br><br>Non-Veg information is optional. Himanshu acknowledged the missing data.<br><br>From the ML side<br><br>The V2 Non-Veg Match Score logic is business-confirmed as 1 / 0 / 0.8, depending on the Demand–Supply combination.<br><br>The relevance implementation must distinguish three states where applicable:<br><br>-True / Yes<br>-False / No<br>-Missing / Null<br><br>These states must not be combined or defaulted because they can produce different relevance outcomes. <br>The final backend mapping of explicit No (False) versus missing/null should be confirmed after reviewing the migrated V1→V2 data. |  |  |
+| 16 | Number of Seats | Business Discussion / Decision<br><br>Himanshu clarified that Managed Space is project-based, and Number of Seats should be evaluated against the Supply seating capacity.<br><br>The latest PR defines:<br><br>- Demand: Number of Seats — numeric field, minimum input value 20 seats.<br>- Supply: Total Number of Seats — numeric field representing total seating capacity.<br><br>Latest Business Clarification: Himanshu confirmed that the Demand-side minimum input is 20 seats. On the Supply side, there is no lower/upper seat range; Supply has a single Number of Seats value, and ideally this value will not be 0.<br><br>V1 Reference / Latest V2 Business Confirmation – Sep 18, 2026<br><br>V1 uses:<br><br>Supply Seats ≥ Demand Seats → Match Score = 1<br>Supply Seats < Demand Seats → Match Score = 0<br><br>The Number of Seats Match Score logic remains:<br><br>Supply Number of Seats ≥ Demand Number of Seats → 1<br>Supply Number of Seats < Demand Number of Seats → 0<br><br>Himanshu confirmed this interpretation on Sep 18, including the example:<br><br>Demand = 60 seats, Supply = 50 seats → Match Score = 0<br><br>The minimum value of 20 seats is a Demand input requirement and does not introduce a separate Match Score condition.<br><br>V2 Data Observation<br><br>The V1-style comparison works directly for one representation found in the current V2 data:<br><br>Demand: numberOfSeatsMin = 25<br>Supply: numberOfSeats = 50<br><br>→ 50 ≥ 25 → Match Score = 1<br><br>The reviewed V2 data also contains mixed seat representations:<br><br>Demand: numberOfSeatsMin in one record and numberOfSeatsBucket = "less_than_20" in another.<br><br>Supply: top-level numberOfSeats in one record, while some other records also contain formats.totalSeats and formats.availableSeats.<br><br>- One reviewed Supply contains multiple formats with totalSeats / availableSeats values of 40/25, 30/18, 8/6, and 60/60.<br><br>Latest Technical Decision – Sathish:<br><br> Sathish confirmed that formats.* should not be considered for the Managed Space Number of Seats relevance implementation.<br><br>Therefore, formats.totalSeats and formats.availableSeats are excluded from the relevance field selection and Match Score calculation.<br><br>Technical / Backend Clarification – Sep 22, 2026<br><br>The current working V2 field mapping for Number of Seats relevance is:<br><br>Demand → numberOfSeatsMin<br>Supply → numberOfSeats<br><br>Sathish has already confirmed that formats.*, including formats.totalSeats and formats.availableSeats, should not be used for the Number of Seats relevance calculation.<br><br>During the Sep 22 discussion, the additional Demand field numberOfSeatsBucket was raised with Sathish. Sathish indicated that he needs to check what this field represents, and its role was not finalized during the discussion.<br><br>Backend Clarification – November 17, 2026 (Sathish):<br><br>Suggested retaining the minimum 20-seat validation in ML as well as Backend to accommodate future changes.<br><br>Business Confirmation – November 18, 2026 (Himanshu):<br><br>- Managed Space Demands are intended to match Managed Space Projects, not Managed Space Properties.<br>- The minimum 20-seat input requirement is confirmed.<br>- Himanshu and Pradeepa confirmed that Backend already handles this validation.<br><br>From the ML Side<br><br>The Number of Seats Match Score logic is now business-confirmed:<br><br>Supply Number of Seats ≥ Demand Number of Seats → 1<br>Supply Number of Seats < Demand Number of Seats → 0<br><br>The Demand minimum input value of 20 seats does not introduce a separate Match Score condition.<br><br>formats.* will not be used as relevance inputs, based on Sathish's technical confirmation.<br><br>The current working field mapping is Demand numberOfSeatsMin against Supply numberOfSeats. The remaining technical point is to confirm the purpose and relevance, if any, of numberOfSeatsBucket before finalizing the Number of Seats field mapping for Stage-1 implementation. |  |  |
 | 17 |  |  |  |  |
+
+##### Cell comments (Drive comment threads)
+
+The sheet carries 29 open comment threads (81 posts), all anchored to the Business comment_1 (S) and Business comment_2 (T) cells, whose cell values are empty. Authors shown as in Drive: "Keydemand Developer" (business side) and Sithara Jerry (ML side). Dates are each post's last-modified date. Transcribed word for word, ordered by column, then row. Read 2026-11-15 from the 2026-11-11 revision.
+
+###### S2 — Asset Class (Business comment_1) · thread AAACFhA-4nU · open
+
+**Keydemand Developer · 2026-08-18 (comment):**
+> The structure will have two sides for each asset class, with consistent naming across Demand and Property/Project.
+>
+> For Retail, the two sides will be Retail Demand and Retail Property. Similarly, for F&B, they will be F&B Demand and F&B Property.
+>
+> For Managed Space, the Demand side will be called Managed Space Demand, while the supply side will be called Managed Space Centre, as this will represent the managed office projects/properties available on Keydemand.
+
+**Sithara Jerry · 2026-08-18 (reply):**
+> Understood on the naming structure.
+>
+> One clarification pending: for relevance evaluation, should Asset Class continue as a strict exact match between Demand and supply, or are any cross-Asset-Class mappings intended in V2?
+
+###### S3 — Transaction Type (Business comment_1) · thread AAACE5ycduU · open
+
+**Keydemand Developer · 2026-08-06 (comment):**
+> Can we discuss this in tomorrows meeting? Need to get clarity on whats in the V1, Whats the outcome in V2 and where does the buy-verses - sale mismatch is taking place
+
+**Sithara Jerry · 2026-08-06 (reply):**
+> Sure. Let me walk you through the V1 and V2 field-assessment Python notebooks tomorrow and explain what we observed in each.
+
+###### S5 — Location (Business comment_1) · thread AAACFhA-4nI · open
+
+**Keydemand Developer · 2026-08-19 (comment):**
+> The ranking will be based on the relevancy percentage, not on the order in which locations are entered.
+>
+>
+>
+> For example, if a demand has a Primary Location and multiple Other Interested Locations, a property with a 100% match to any of these locations should be shown at the top, even if it matches an Other Interested Location rather than the Primary Location.
+>
+>
+> If multiple properties have the same 100% relevancy, the newest uploaded property should be shown first.
+>
+>
+> Example:
+>
+> Primary Location – Andheri → 80% match
+> Other Interested Location – Lower Parel → 100% match
+> Other Interested Location – Dadar → 100% match
+>
+> The two 100% matching properties will rank higher than the 80% match.
+> If both have 100% relevancy, the most recently uploaded property will appear first.
+
+**Sithara Jerry · 2026-08-19 (reply):**
+> Understood that once the final relevance percentage is calculated, Properties should be ranked by that percentage regardless of whether the Location match comes from the Primary Location or an Other Interested Location. If the final relevance percentage is the same, the newest uploaded Property should rank first.
+>
+> Also understood from your Possession comment that Other Interested Location will be merged with Location and will no longer have a separate impact on the final relevance percentage.
+>
+> I have two clarifications to finalize the Location match-score logic:
+>
+> 1. Location hierarchy and match scores:
+> Since V2 is proposing hierarchy-based Location matching, can we finalize which geographic levels should be considered and what match score should apply at each level?
+>
+> For example, if the Demand specifies a particular Micro-location:
+>
+> Same Micro-location → what match score?
+> Different Micro-location but same Area → what match score?
+> Different Area but same City → what match score?
+> Different City → what match score?
+>
+> 2. Primary Location vs Other Interested Location:
+> Since Other Interested Location is being merged with Location, should Primary Location and Other Interested Location be treated equally for Location scoring?
+>
+> For example, suppose the Primary Location is Gachibowli and an Other Interested Location is Kondapur. If one Property is an exact match for Gachibowli and another Property is an exact match for Kondapur, should both receive the same Location match score, or should the Primary Location match receive a higher score simply because it is the Primary Location?
+
+###### S6 — Possession (Business comment_1) · thread AAACFhA-4nE · open
+
+**Keydemand Developer · 2026-08-18 (comment):**
+> Answered in the row 7 column S
+
+**Sithara Jerry · 2026-08-18 (reply):**
+> Understood that Possession will have a fixed weight of 10%, and that Other Interested Location will be merged with Location rather than having a separate impact on the final relevance percentage. Also understood that the business terminology will be standardized as Possession on both Demand and Property sides.
+>
+> Two Possession scoring clarifications are still pending from my original question:
+>
+> 1. Should Possession continue to be treated as an optional relevance field in V2?
+>
+> 2. If the Demand specifies a Possession requirement but the corresponding Property Possession value is missing, should Possession receive a score of 0, be excluded from relevance scoring, or follow another rule?
+
+###### S7 — Other Interested Location (Business comment_1) · thread AAACFhA-4nA · open
+
+**Keydemand Developer · 2026-08-12 (comment):**
+> The Possession relevancy will be assigned a fixed weight of 10%. Since the Other Interested Location field is being merged with Location, it will no longer have a separate impact on the relevancy percentage.
+>
+> The field name will also be standardized as “Possession” on both the Demand and Property sides to keep the terminology consistent.
+>
+> The overall relevancy percentage allocation has also been updated after removing the separate Other Interested Location factor, with the revised weightage distributed across the respective asset classes under the relevancy sheet.
+
+###### S8 — Carpet Area (Business comment_1) · thread AAACFhA-4m8 · open
+
+**Keydemand Developer · 2026-08-26 (comment):**
+> The carpet area variance logic will be based on different upper and lower variance limits depending on the carpet area required.
+>
+>
+>
+> This means a property will be considered relevant only if its carpet area falls within the defined variance range for that demand.
+>
+>
+> 500 or less - variance upper limit 50% & lower limit 10%
+> 501 to1000 - Variance upper limit 25% and lower limit 10%
+> 1001 to 2000 - Variance upper limit 20% and lower limit 10%
+> 2001 to 4000 - Variance upper limit 20% and lower limit 10%
+> 4001 to 6000 - Variance upper limit 15% and lower limit 10%
+> 6001 to 10,000 - Variance upper limit 15% and lower limit 5%
+> 10,001 to 15,000 - Variance upper limit 10% and lower limit 5%
+> 15,001 to 25,000 - Variance upper limit 15% and lower limit 10%
+> 25,001 and above - Variance upper limit 20% and lower limit 15%
+>
+>
+> Example:
+> If the required carpet area is 5,000 sq. ft., the applicable variance is 15% on the upper side and 10% on the lower side. Therefore, properties between 4,500 sq. ft. and 5,750 sq. ft. would be considered relevant.
+>
+>
+> Example 2:
+> For a demand of 10,000 sq. ft., the applicable variance is 15% upper and 5% lower. Therefore, properties between 9,500 sq. ft. and 11,500 sq. ft. would be considered relevant.
+
+**Sithara Jerry · 2026-08-18 (reply):**
+> Understood that Carpet Area will no longer use a single fixed upper/lower tolerance; instead, the applicable variance will depend on the Demand's required Carpet Area range as defined above.
+>
+> Two clarifications:
+>
+> 1. Should this same variance table apply to Carpet Area relevance across Retail, Office, and F&B?
+>
+> 2.For the first range, should “less than 500” be read as “500 and below”? Currently, the next range starts at 501.
+
+###### S9 — Fitouts (Business comment_1) · thread AAACFvMOH48 · open
+
+**Keydemand Developer · 2026-08-19 (comment):**
+> Also add this
+> Only in office properties when its mentioned Developer/Landlord to do fitout it will be matched to demands that have put up fit out in office as Furnished
+
+**Sithara Jerry · 2026-08-19 (reply):**
+> Understood that for Office, when a Property is marked as Developer/Landlord to do Fitout (landlord_fitout), it should match a Demand requiring Furnished.
+>
+> A few clarifications are still pending to finalize the Fitouts matching logic:
+>
+> Office
+>
+> 1. For Property landlord_fitout vs Demand furnished, should this be treated as a full match with a match score of 1, or should a partial/different match score apply?
+>
+> 2. For V2 relevance, should the detailed V1 Fitout categories such as Bare Shell, Warm Shell, Fully Furnished, Semi Furnished, and Owner to do Fitout be mapped to the simplified V2 categories (furnished, unfurnished, landlord_fitout), or should the V2 relevance logic use only the simplified V2 categories going forward?
+>
+> 3. For the standard Furnished/Unfurnished combinations, should we use exact categorical matching — furnished ↔ furnished and unfurnished ↔ unfurnished = 1, and furnished ↔ unfurnished = 0?
+>
+> 4. For the remaining landlord_fitout case, if the Demand is unfurnished and the Property is landlord_fitout, should this be treated as a full match, partial match, or non-match?
+>
+> Retail & F&B
+>
+> 5. You clarified that Fitouts for Retail and F&B should follow a Yes/No requirement-versus-availability approach. One point I still need to clarify is the meaning of Demand fitoutsRequired = False.
+>
+> - Does False mean Fitouts are not required / the Demand has no restriction on Fitouts, so a Property can have Fitouts or not have Fitouts and this field should not affect relevance?
+>
+> - Or does False mean the Demand specifically requires a Property without Fitouts, so a Property with Fitouts should be treated as a non-match?
+
+###### S10 — Floor (Business comment_1) · thread AAACFwUNZlc · open
+
+**Keydemand Developer · 2026-08-18 (comment):**
+> The Store Type logic from V1 will continue to apply in V2.
+>
+> Simple logic:
+>
+> If the Demand requires Ground Floor, it can match properties/projects with Ground Floor or Upper Ground Floor with no relevancy difference.
+> If the Demand selects Any Floor, it can match properties/projects across all available floors, while still considering the Store Type selected.
+> The same logic will apply vice versa from the Property/Project side.
+>
+> Example:
+>
+> Demand: Ground Floor + High Street Store
+> → Ground Floor + High Street = Match
+> → Upper Ground + High Street = Match
+> → First Floor + High Street = No Match
+>
+> Demand: Any Floor + High Street Store
+> → Ground / Upper Ground / First / Second Floor + High Street = Match
+>
+> The Store Type selected must always be considered while matching, irrespective of the floor selection.
+
+**Sithara Jerry · 2026-08-18 (reply):**
+> Understood that the V1 Store Type-dependent Floor logic will continue in V2, and Store Type should always be considered while evaluating Floor.
+>
+> Also understood that for a Demand with Ground Floor, both Property Ground Floor and Upper Ground Floor should match with no relevance difference, while Any Floor can match across all available Property Floors, subject to the selected Store Type.
+>
+> One clarification from my original question is still pending: if the V1 Store Type-dependent Floor logic continues, how should V1 Store Type values that are not currently represented in V2, such as Independent Building, Mixed Use, Kiosks, and Store-in-store, be handled for V2 relevance?
+
+###### S11 — Ceiling Height (Business comment_1) · thread AAACFvMOH5c · open
+
+**Keydemand Developer · 2026-08-18 (comment):**
+> If the property's ceiling height is equal to or within 30% of the height required by the demand, there should be no reduction in relevancy score.
+>
+> If the property's ceiling height is more than 30% higher than the required height, the relevancy score for Ceiling Height should be reduced to 50% of its assigned weightage.
+>
+> Example
+>
+> If the demand requires a 10 ft ceiling height:
+>
+> Property = 10 ft → No relevancy reduction
+> Property = 12 ft → No relevancy reduction
+> Property = 13 ft → No relevancy reduction
+> Property = 16 ft → No relevancy reduction, as it is within the 30% variance
+> Property = 17 ft → 30%+ variance → 50% relevancy score
+>
+> If the Ceiling Height weightage is 5%:
+>
+> Within 30% variance → 5%
+> More than 30% variance → 2.5%
+>
+> Less than the demanded ceiling height will be scored as 0
+
+**Sithara Jerry · 2026-08-18 (reply):**
+> Understood that if the Property Ceiling Height is below the Demand requirement, the Ceiling Height score is 0; if it is equal to or up to 30% above the Demand requirement, it receives the full assigned weight; and if it is more than 30% above the Demand requirement, it receives 50% of the assigned weight.
+>
+> One clarification on the example: for a Demand Ceiling Height of 10 ft, a 30% upper variance gives an upper limit of 13 ft. So a Property Ceiling Height of 16 ft would be 60% above the Demand requirement. Should 16 ft therefore receive the 50% Ceiling Height score, or is a different variance calculation intended?
+
+###### S12 — Frontage (Business comment_1) · thread AAACFwUNZlY · open
+
+**Keydemand Developer · 2026-09-16 (comment):**
+> The required frontage will be matched against the property frontage:
+>
+> If the property frontage is equal to or greater than the required frontage, the match score will be 1 (100%).
+> If the property frontage is less than the required frontage, it will result in a negative variance based on the difference.
+
+**Sithara Jerry · 2026-08-18 (reply):**
+> My understanding is that the V2 Frontage logic will differ from the approved V1 logic. In V1, only an exact Frontage match receives a match score of 1, while a non-exact or missing Property Frontage receives 0.5. Based on your comment, in V2, when the Property Frontage is equal to or greater than the Demand's required Frontage, the match score will be 1 (100%).
+>
+> Two clarifications are still pending:
+>
+> 1. When the Property Frontage is below the Demand requirement, how should the negative variance be converted into the Frontage match score? For example, if the Demand requires 20 ft and the Property has 15 ft, what match score should apply?
+>
+> 2. In the approved V1 logic, missing Property Frontage receives a match score of 0.5 when the Demand specifies Frontage. Should the same missing-value score continue in V2, or should a different score apply?
+
+###### S13 — Store Type (Business comment_1) · thread AAACFwUNZlU · open
+
+**Keydemand Developer · 2026-08-18 (comment):**
+> Do not factor the listing during our V1 relevancy.
+> During our V2 the data sets will be manually changed while uploading the data.
+> The dependency between the storetype and and floor remains unchanged.
+
+**Sithara Jerry · 2026-08-18 (reply):**
+> Understood that the Store Type–Floor dependency from V1 will continue unchanged in V2.
+>
+> I need two clarifications on the other points:
+>
+> 1. For Store Type relevance scoring, should the existing V1 single-value exact-match rule continue in V2? That is, if Demand Store Type and Property Store Type are the same, it is a match; otherwise, it is a non-match.
+>
+> 2. Regarding V1 Store Type values such as Independent Building, Mixed Use, Kiosks, and Store-in-store, my understanding is that these values will not require separate mapping within the relevance logic because the data will be manually updated to the appropriate V2 Store Type during upload. Is that correct?
+
+###### S14 — Cooking Type / Gas Connection (Business comment_1) · thread AAACFwUNZlQ · open
+
+**Keydemand Developer · 2026-08-19 (comment):**
+> Fuel Type Matching Logic
+> Demand side: User can select Electric, Gas, or Any.
+> Property side: Property can have Electric or Gas.
+>
+> Matching logic: Matching should be based on the option selected by the user on the demand side.
+>
+> Examples:
+>
+> Demand: Electric → Property: Electric = Match \| Gas = No Match
+> Demand: Gas → Property: Gas = Match \| Electric = No Match
+> Demand: Any → Property: Electric or Gas = Match
+
+**Sithara Jerry · 2026-08-19 (reply):**
+> Understood the Demand–Property Fuel/Cooking Type matching: Electric matches Electric, Gas matches Gas, and Any matches either Electric or Gas.
+>
+> I have three confirmations:
+>
+> 1. My understanding is that this direct Demand–Property Fuel/Cooking Type matching will replace the approved V1 logic that depended on Property Gas Connection availability. Is that correct?
+>
+> 2. The latest PR currently uses the Demand value Either, while your matching rule uses Any. Should Either and Any be treated as the same business value, and which value should be standardized in V2?
+>
+> 3. The latest PR defines Cooking Type as single-select on both Demand and Property, while the current V2 cookingTypes field is list-based and some reviewed records contain multiple values. Should V2 be aligned to the latest single-select requirement?
+
+###### S15 — Non-Veg Served (Business comment_1) · thread AAACFwUNZlI · open
+
+**Keydemand Developer · 2026-08-19 (comment):**
+> Apart from what we had added already another point of to add would be
+> If Non-Veg is allowed at the property, it can match Veg, Non-Veg, or Any demand.
+> If Non-Veg is not allowed, it cannot match a Non-Veg demand, but can match Veg or Any demand.
+
+**Sithara Jerry · 2026-08-19 (reply):**
+> Understood the matching logic you described: if Non-Veg is allowed at the Property, it can match a Veg, Non-Veg, or Any Demand; if Non-Veg is not allowed, it cannot match a Non-Veg Demand but can match a Veg or Any Demand.
+>
+> One clarification on the Demand side: the latest PR currently defines Non-Veg Served as Yes/No, and V2 stores it as Boolean True/False. However, the matching logic above refers to three Demand options — Veg, Non-Veg, and Any. How should these three options be represented using the current Yes/No field? For example, if Yes represents Non-Veg and No represents Veg, how should Any be represented?
+>
+> Also, when the Demand requires Non-Veg but the Property nonVegAllowed value is missing, should the field be treated as not specified/unavailable and excluded from relevance scoring, or should it be treated as Non-Veg not allowed with a match score of 0?
+
+###### S16 — Number of Seats (Business comment_1) · thread AAACFwUNZlE · open
+
+**Keydemand Developer · 2026-08-19 (comment):**
+> Managed space is on the project basis, we can discuss on this
+
+**Sithara Jerry · 2026-08-19 (reply):**
+> Sure, we can discuss this separately since Managed Space is project-based.
+>
+> For that discussion, the main points I need to finalize are:
+>
+> 1. which Demand field should be used for relevance — numberOfSeatsMin or numberOfSeatsBucket;
+> 2. which Property/Project seat value should be used — numberOfSeats, formats.availableSeats, or formats.totalSeats;
+> 3. If the formats array is used for relevance, confirm whether availableSeats or totalSeats should be compared with the Demand. If multiple seat formats are available for the same Managed Space Centre, confirm how the appropriate format should be selected for matching the Demand's seat requirement.
+> For example, if a Demand requires 25 seats and a Managed Space Centre has multiple formats with 6, 25, and 50 available seats, should the 25-seat format be selected for relevance evaluation, or should another rule be used to select the applicable format?
+
+###### T2 — Asset Class (Business comment_2) · thread AAACF9egEBo · open
+
+**Keydemand Developer · 2026-09-16 (comment):**
+> There would be matching across retail and f&b or F&B with retail and not Office and Retail or Office and Managed Offices.
+>
+> In this the match would be on the basis of location, city, area and other criterias that are mandatory match.
+
+**Sithara Jerry · 2026-08-26 (reply):**
+> I have updated the latest clarification in the tracker and added the remaining business clarification points under discussion, mainly to finalize the V2 Asset Class match-score interpretation and the handling of the Retail ↔ F&B cross-match scenario.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> 1. Retail or F&B if they match to a demand or a property the scoring wont change and will be 1
+> 2.It should be matched on the basis of mandatory criteira also taking store type option.
+> 3.Asset Class Match Score = 1
+> City Match Score = 1
+> Location Match Score = 1
+> Carpet Area Match Score = 1
+
+**Sithara Jerry · 2026-09-16 (reply):**
+> Retail ↔ F&B Asset Class Match Score = 1 in both directions. I have one small implementation clarification regarding the applicable relevance fields and their Match Scores; I’ll add it to the tracker for confirmation.
+
+###### T3 — Transaction Type (Business comment_2) · thread AAACF9egEBs · open
+
+**Keydemand Developer · 2026-08-26 (comment):**
+> Yes the exact match would be there as transaction type. If Demand is Buy then property should be Sale and if Demand is Lease, property should be lease. It shouldn’t match the cross outcome
+
+**Sithara Jerry · 2026-08-26 (reply):**
+> Noted. I have updated the tracker accordingly
+
+###### T4 — City (Business comment_2) · thread AAACF9egEBw · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> Yes that is the correct outcome where, PAN India is only a subscription based outcome and not an exact outcome. The matching should work on the basis of city, location and not on the basis of PAN India.
+
+**Sithara Jerry · 2026-08-26 (reply):**
+> Noted. I have updated the tracker accordingly:
+
+**Keydemand Developer · 2026-09-11 (reply):**
+> Managed space wont have  "Buy" option for now. For future references, we can make the necessary changes.
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Okay
+
+###### T5 — Location (Business comment_2) · thread AAACGH3jeKA · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> The match would be on the basis of location, micro location, area. In this when the demand side input a location which includes a micro location and area the score will eventually be equal to 1 as its an exact match to the property and while building the logic if there is a nearby area within a 5km radius and a property is available it will showcase as a 0.8.
+> If its different city then the mach score is 0 and ideally property shouldnt be a match. This would work for primary location and other interested location too.
+>
+> same Micro-location → match score = 1
+> different Micro-location but same Area → match score = 1
+> different Area but same City → match score = 5km raidus logic would be applicable here > 1km - 0.8, 2km - 0.7, 3km - 0.6, 4km -0.5, 5km 0.3
+> different City → match score = 0 (should not match or showcase)
+
+**Sithara Jerry · 2026-08-27 (reply):**
+> I have updated the Discussion Decision / Notes with the clarified Location hierarchy and Match Score Interpretation, and added the remaining clarification points there for your review.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> Okay witht the below
+> ≤1 km → 0.8
+>
+> 1 km to ≤2 km → 0.7
+> 2 km to ≤3 km → 0.6
+> 3 km to ≤4 km → 0.5
+> 4 km to ≤5 km → 0.3
+>
+> >5 km within the same City → 0
+>
+> Need to understand what you have mentioned about the other interested location variance?
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Regarding Other Interested Location, I meant the case where Primary Location and the Other Interested Locations give different Location Match Scores. Since OIL is being merged with Location and follows the same Location scoring logic, I wanted to confirm which score should be used as the final Location Match Score.
+>
+> Example: Primary Location = 0.5, OIL 1 = 1, OIL 2 = 0.7.
+> My understanding is to use the highest score, 1, as the final Location Match Score. Please confirm if this is correct.
+
+###### T6 — Possession (Business comment_2) · thread AAACGH3jeKE · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> okay with the below
+>
+> Property available at the same time or earlier than the Demand requirement → 1
+> Property available one bucket later → 0.8
+> Property available two buckets later → 0.5
+> Property available more than two buckets later → 0
+>
+> Also when the demand side if mentioned within 9 months and the property is immediate, within 3, 6, 9 months then it will be = 1 and the after 9 months will be 0.8
+>
+> The demand and property will always provide the posession date as its a compulsory field while filling the demand and property
+
+**Sithara Jerry · 2026-08-27 (reply):**
+> Himanshu, thanks. I have updated the Discussion Decision / Notes based on this confirmation and added the remaining two clarification points there.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> Not to have posession as a compulsory fields, its an optional field for Retail, F&B and Offices.
+>
+> The % is reduced to 5% across all asset class
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Noted — Possession will be Optional for relevance for Retail, F&B, and Office, with 5% weight, while it remains compulsory during Demand and Property creation.
+>
+> For Managed Space, Possession will continue as a Mandatory relevance field as per the current Managed Space relevance configuration.
+
+###### T7 — Other Interested Location (Business comment_2) · thread AAACF9egEB0 · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> Yes the other interested location will be merged with the primary location as it doesn’t have any negative outcomes and also if the % variance is greater of the other location than the primary location then we are showcasing it on top
+
+**Sithara Jerry · 2026-08-27 (reply):**
+> Thanks, Himanshu. Understood. I’ve updated the Discussion Decision / Notes to reflect that Other Interested Location will be merged with Primary Location and will follow the same Location matching logic. I’ve added one clarification there regarding how the higher result between Primary and Other Interested Location should be selected for showcasing/ranking.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> Didn’t understand your concept in this, need to discuss on call
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Noted, Himanshu. We can discuss and clarify the Other Interested Location handling on the call.
+
+###### T8 — Carpet Area (Business comment_2) · thread AAACF9egEB4 · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> Yes it will be changed on the basis of table that is provided
+> Would be similar for office, retail and F&B
+> If within the % variance given = 1 and outside the % variance = 0
+> The band will be 500 or less than that in the first band
+
+**Sithara Jerry · 2026-08-27 (reply):**
+> Thanks Himanshu, I have updated the clarification based on this.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> For properties it will be single numberic carpet area and for projects it could be range.
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Noted — Property Carpet Area will be a single numeric value, while Project Carpet Area may be represented as a range. I’ll update the tracker accordingly.
+
+###### T9 — Fitouts (Business comment_2) · thread AAACF9egEB8 · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> Office - The new categories should be used (furnished, unfurnished & Developer/Landlord to do fitout) do not use anything from V1.
+>
+> Incase of selection of weightage
+>
+> Demand - Furnished \| Property Furnished = 1
+> Demand - Furnished \| Property Unfurnished = 0
+> Demand - Furnished \| Property Developer/Landlord to do fitout = 1
+>
+> Demand - Unfurnished \| Property Furnished = 0
+> Demand - Unfurnished \| Property Unfurnished = 1
+> Demand - Unfurnished \| Property Developer/Landlord to do fitout = 1
+>
+> For Retail & FnB its Fitout Required Yes/No
+> Demand Yes \| Property Yes = 1
+> Demand Yes \| Property No = 0
+> Demand No \| Property Yes = 0
+> Demand No \| Property No = 1
+>
+> If fitouts are not selected or provied by demand or property side, it will not hamper the relevancy scoring.
+>
+> In both the cases this would eventually reduce the % from the total points towards this matching. So this should affect the total relevancy score and not affect the complete matching.
+
+**Sithara Jerry · 2026-08-27 (reply):**
+> I have updated the Discussion Decision / Notes with the confirmed Office, Retail, and F&B Fitouts logic.
+> I have added one remaining clarification there regarding the Match Score treatment when Fitouts is not provided on either the Demand or Property side.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> If the fitout is present in the demand side then it has to be calculated, if it’s a miss in the property then a relvancy dip can be seen.
+> If there isnt any fitout selected from demand then to not calculate the fitout score.
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Noted — if Demand Fitouts is not selected, Fitouts will not be calculated; if Demand Fitouts is provided, it will be calculated, and a missing Property Fitouts value will result in a relevance dip. I’ve added a clarification point to confirm the Match Score for that missing-Property case.
+
+###### T10 — Floor (Business comment_2) · thread AAACGH3jeJ8 · open
+
+**Keydemand Developer · 2026-08-31 (comment):**
+> For Demand Floor = Ground + Store Type = High Street
+>
+> Property Ground → 1
+> Property Upper Ground → 1
+> All other Property Floors → 0
+>
+> For Demand Floor = Ground + Store Type = Mall
+>
+> Property Basement → 0
+> Property Ground → 1
+> Upper Ground, 1st Floor, 2nd Floor, 3rd Floor, and Above 3rd Floor → 1
+>
+> The V1 outcomes wont be there anymore its only Mall and Highstreet
+
+**Sithara Jerry · 2026-08-31 (reply):**
+> Thanks Himanshu, understood. I’ll update the V2 Floor logic accordingly with the confirmed Mall and High Street outcomes.
+
+###### T11 — Ceiling Height (Business comment_2) · thread AAACF7qB7ng · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> The given logic is correct and should work as explained by you in the discussion notes. The lowe limit would work in a way where
+> If anything less than 14ft a 1ft variance is fine and would give a 0.8 score
+> If anything is equal to or less than 20ft and upto 15ft can be a variance of 2ft lower with a 0.8 score
+> 21 and above would be a variance of 3ft lower and score of 0.8
+>
+> Eg a demand required a ceiling height of 14ft and a property with 14 and above would work on the earlier logic given but in the case of lower, it will be okay with 13ft and give a score of 0.8
+>
+> Sending you a SS for the same as I cannot attach a SS here
+
+**Sithara Jerry · 2026-08-31 (reply):**
+> Thanks, I understood. I’ll update the Ceiling Height logic with the lower-side variance of 1 ft / 2 ft / 3 ft based on the Demand Ceiling Height, along with the previously discussed 30% upper variance.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> Yes the relevancy would be on the basis of the given outcome
+>
+> Demand Ceiling Height ≤14 ft → Supply up to 1 ft lower than Demand → 0.8
+> Demand Ceiling Height 15–20 ft → Supply up to 2 ft lower than Demand → 0.8
+> Demand Ceiling Height ≥21 ft → Supply up to 3 ft lower than Demand → 0.8
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Noted — the Ceiling Height lower-side variance and corresponding 0.8 Match Score are confirmed as proposed. I’ll update the tracker accordingly.
+
+###### T12 — Frontage (Business comment_2) · thread AAACF7qB7nc · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> The lower variance tolerance will be 15% = 0.8 score and lesser than 15% will be scored 0
+
+**Sithara Jerry · 2026-09-01 (reply):**
+> I’ll update the Frontage logic with the 15% lower-side tolerance and corresponding 0.8/0 scoring.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> Yes this is how it should work
+> - Supply Frontage ≥ Demand requirement → 1
+> - Supply Frontage up to 15% below Demand requirement → 0.8
+> - Supply Frontage more than 15% below Demand requirement → 0
+>
+> Also, if there is a demand with the frontage requirement and if the field in property side is missing then to reduce the score to 0 as its missing component in the requirement.
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Noted — the Frontage 1 / 0.8 / 0 scoring is confirmed, and if Demand Frontage is specified but Property Frontage is missing, the Match Score will be 0.
+
+###### T13 — Store Type (Business comment_2) · thread AAACF7qB7nY · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> Yes that is correct
+>
+> Demand Store Type = Property Store Type → match score 1
+> Demand Store Type ≠ Property Store Type → match score 0
+> Demand Store Type not specified → It will be specified from Demand side as well as its one of the confirmed input field
+>
+> The V1 data set will be changed based on the V2 fields only. So your mentioned fields as per V1 will no longer be there
+
+**Sithara Jerry · 2026-09-01 (reply):**
+> Understood. I’ll update the Store Type logic with exact 1/0 matching and retain the Store Type–Floor dependency. I’ll also remove the legacy V1 Store Type mapping clarification, since the data will be aligned to the V2 fields during upload.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> Yes for the below
+> As per the latest PR, Demand Store Type supports Highstreet, Mall, and Any, while Supply Store Type supports Highstreet and Mall. Therefore:
+>
+> - Demand = Any + Supply = Highstreet → Match Score = 1
+> - Demand = Any + Supply = Mall → Match Score = 1
+>
+> Please confirm this interpretation.
+>
+> Store Type remains Optional (O) with 5% weight as per the latest live relevance sheet. Himanshu's confirmation that Store Type will be specified on the Demand side is understood as an input/data-entry requirement and does not by itself change its relevance classification from Optional to Mandatory.
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Noted — Demand Store Type = Any will match both Highstreet and Mall with a score of 1. Store Type remains Optional with 5% relevance weight. I asked this because you mentioned Store Type will always be provided while creating the Demand; I wanted to confirm that this data-entry requirement does not change Store Type from Optional to Mandatory in the relevance calculation.
+
+###### T14 — Cooking Type / Gas Connection (Business comment_2) · thread AAACF6VeoDs · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> Use the updated one, they are all updated on the PR sheet, will also update on the relevancy sheet.
+> Electric → Electric = 1
+> Electric → Gas = 1 (This changes as the demand would be okay with gas as electic would also be there hence 1)
+> Gas → Gas = 1
+> Gas → Electric = 0
+> Any/Either → Electric or Gas = 1
+
+**Sithara Jerry · 2026-09-07 (reply):**
+> Thanks, noted. I’ll use the updated PR logic, including Electric → Gas = 1 and Either as the standardized Demand value. I’ve also aligned with Sathish on the V2 backend representation.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> If the demand side has mentioned the requirement for cooking type and the supply doesnt have the cooking type then there would be a match score reduction.
+>
+> Please stick to these rules below.
+>
+> Use the updated one, they are all updated on the PR sheet, will also update on the relevancy sheet.
+> Electric → Electric = 1
+> Electric → Gas = 1 (This changes as the demand would be okay with gas as electic would also be there hence 1)
+> Gas → Gas = 1
+> Gas → Electric = 0
+> Any/Either → Electric or Gas = 1
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Noted — I’ll follow the updated Cooking Type rules in the PR sheet. For the missing Supply Cooking Type case, I’ve added a clarification to confirm the exact reduced Match Score to be applied.
+
+###### T15 — Non-Veg Served (Business comment_2) · thread AAACF6VeoDw · open
+
+**Keydemand Developer · 2026-09-07 (comment):**
+> The match score seems correct, incase if the property doesn’t mention the cooking type it will still be a match as a property to the demand if it matches other critera. With a % variance of 0.8 and not 1 or 0
+
+**Sithara Jerry · 2026-09-07 (reply):**
+> Noted. I’ll use 0.8 when Demand Non-Veg Served is specified but Property Non-Veg Allowed is not provided, instead of treating it as 1 or 0.
+
+###### T16 — Number of Seats (Business comment_2) · thread AAACF6VeoD0 · open
+
+**Keydemand Developer · 2026-09-17 (comment):**
+> In the managed spaces it would be minim and maximum on the property side where 0 is minimum and the maximum would be number of seats entered by the property/project owner. If the requirement is within the min & max then it should be a match to the project & property
+
+**Sithara Jerry · 2026-09-09 (reply):**
+> Understood — for Managed Space, the Supply/Project seat range will be 0 to the maximum Number of Seats entered by the Property/Project owner, and if the Demand requirement falls within this range, it will be considered a match.
+
+**Keydemand Developer · 2026-09-16 (reply):**
+> Demand side the minimum is 20 seats
+> Supply side there isnt any lower or higher number. Ideally supply will never be 0
+
+**Sithara Jerry · 2026-09-17 (reply):**
+> Noted — Demand has a minimum input of 20 seats, while Supply has a single Number of Seats value with no lower/upper range. I’ll update the tracker accordingly.
 
 #### Business rules extracted
 - **BR-REL-163** — Asset Class and Managed Space data: the V2 backend stores `assetClass` as a scalar string on both `v2_demands` and `v2_properties` (values retail, office, f-and-b, managed-space), fully populated; the wrapper reads it directly instead of the V1 Property Type lookup (V1 `Flex Space`). The reviewed data held 34 Managed Space Demands and 18 Managed Space Supplies, all with transactionType lease. Sathish (Sep 22, 2026): the Managed Space name variants (Managed Space, Flex Space, Managed Office, Managed Offices, Managed Office Space) are not separate Asset Classes or separate ML features. _(§ tracker row 2 / V2 schema, Discussion Decision)_
-- **BR-REL-164** — Retail ↔ F&B cross-match implementation (Sep 22, 2026): an explicit cross-match rule is needed because the V1 Retail engine uses strict Asset Class equality. Each applicable field uses its own finalized V2 Match Score including partial scores (not every field must be 1). Sathish identified no extra backend dependency. The logic is used for Stage-1 labelled-data generation and ML training. _(§ tracker row 2 / Discussion Decision, ML / Implementation Impact)_
+- **BR-REL-164** — Retail ↔ F&B cross-match implementation (Sep 22, 2026): an explicit cross-match rule is needed because the V1 Retail engine uses strict Asset Class equality. Each applicable field uses its own finalized V2 Match Score including partial scores (not every field must be 1). Sathish identified no extra backend dependency. The logic is used for Stage-1 labelled-data generation and ML training. Cross-match weightage was set on Nov 20, 2026: see BR-REL-185. _(§ tracker row 2 / Discussion Decision, ML / Implementation Impact)_
 - **BR-REL-165** — Transaction Type implementation: the wrapper uses the backend value directly (backend keeps "Buy" for purchase, also on the Supply side; "Sale" is UI wording); no Buy ↔ Sale normalization in the MongoDB wrapper. The equivalence Demand Buy ↔ Supply Sale = full match stays documented as business logic. _(§ tracker row 3 / Discussion Decision)_
 - **BR-REL-166** — City implementation: the wrapper reads the V2 `city` field directly on Demand and Property (V1 derived it from `location`). No special PAN_INDIA match logic; PAN_INDIA / India values seen in some earlier V2 records were early/test data. _(§ tracker row 4 / Required MongoDB Wrapper Change, Discussion Decision)_
 - **BR-REL-167** — Location and OIL data wiring: V2 `locality` = Primary Location (V1 `microLocation.description`), Demand `otherInterestedLocations[]` = array of {city, locality} objects (PR: searchable multi-select, up to 3). Property has no OIL field. Backend keeps both separate; the wrapper exposes [Primary, OIL1, OIL2, ...] and the relevance engine scores each and takes max(score) as the one Location Match Score. _(§ tracker rows 5 and 7 / V2 schema, Discussion Decision)_
 - **BR-REL-168** — Ranking: Properties are ranked by the final relevance percentage, irrespective of whether the Location match came from Primary Location or Other Interested Location. If several Properties have the same final relevance percentage, the most recently uploaded Property ranks first. (Himanshu) _(§ tracker row 5 / Discussion Decision)_
 - **BR-REL-169** — Location distance status: Sathish (Sep 22, 2026) advised against implementing the kilometre-based Match Score because it needs real-time distance/API calls per Demand–Supply pair, although technically possible; at the Sep 22 client call Karthik agreed to review and no revised Location Match Score was finalized. On Nov 3, 2026 Sathish proposed that Backend does eligibility filtering, Location comparisons and distance calculation (see BR-REL-162); the Backend-to-ML input structure and wrapper integration are to be decided after the V2 field-readiness analysis, and Sathish will confirm the technical approach before Business sign-off. Business-side the distance bands (BR-REL-147) stand with no business clarification pending. _(§ tracker row 5 / Discussion Decision)_
-- **BR-REL-170** — Possession implementation: backend field `propertyAvailableFrom` stays on both Demand and Supply ("Possession" is business/UI wording; no rename, no extra wrapper change). Possession is compulsory when creating Demand and Property, so no missing-value Match Score rule is required for the current implementation. Retail weight is 5% (the tracker records the V1 weight as 10%). Managed Space keeps Possession as Mandatory. _(§ tracker row 6 / Discussion Decision, Business Clarification)_
-- **BR-REL-171** — Carpet Area inputs: Property Carpet Area is a single numeric value (`carpetArea`); a range is only for Project Carpet Area, which belongs to the separate Demand–Project scope. The refreshed Dev DB showed Demand carpetArea = carpetAreaRange.min = carpetAreaRange.max in every populated record, so no real Demand ranges exist. V2 scoring is binary 1/0 over the variance bands (BR-REL-149), replacing the approved V1 logic of 1 inside the range, 0.8 within ±10%, 0 outside. _(§ tracker row 8 / Discussion Decision)_
+- **BR-REL-170** — Possession implementation: backend field `propertyAvailableFrom` stays on both Demand and Supply ("Possession" is business/UI wording; no rename, no extra wrapper change). Possession is compulsory when creating Demand and Property, so no missing-value Match Score rule is required for the current implementation. Retail weight is 5% (the tracker records the V1 weight as 10%). Managed Space keeps Possession as Mandatory. Nov 18, 2026: a record with a missing compulsory Possession value does not proceed to relevance matching (BR-REL-183). _(§ tracker row 6 / Discussion Decision, Business Clarification)_
+- **BR-REL-171** — Carpet Area inputs: Property Carpet Area is a single numeric value (`carpetArea`); a range is only for Project Carpet Area, which belongs to the separate Demand–Project scope. The refreshed Dev DB showed Demand carpetArea = carpetAreaRange.min = carpetAreaRange.max in every populated record, so no real Demand ranges exist. V2 scoring is binary 1/0 over the variance bands (BR-REL-149), replacing the approved V1 logic of 1 inside the range, 0.8 within ±10%, 0 outside. The V2 relevance implementation can use Demand carpetArea as the primary Demand Carpet Area input (Sathish), since the Demand-side carpetArea, carpetAreaRange.min and carpetAreaRange.max values are equivalent in the reviewed V2 data; matches BR-REL-150. (updated 2026-11-11: old → the V2 schema cell gave only the storage fields; new → it also records Sathish's confirmation that carpetArea is the primary Demand input) _(§ tracker row 8 / Discussion Decision; Actual V2 Schema Representation)_
 - **BR-REL-172** — Fitouts missing-value handling (Sep 18, 2026): Demand Fitouts missing → Fitouts excluded from the calculation; Retail/F&B Demand provided + Property missing → excluded (not 0 or partial); Office Property Fitouts is compulsory so that case is not expected. Retail/F&B Demand "No" means the Demand requires a Supply without Fitouts. Final implementation depends on the V2 backend representation: categorical `fitOutStatus` (populated 43 of 92 Demands, 84 of 127 Properties) versus Boolean `fitoutsRequired` / `fitoutsAvailable` (sparse). Sathish stressed Fitouts is an Optional field. _(§ tracker row 9 / Discussion Decision)_
 - **BR-REL-173** — Floor and Store Type: the V2 Floor logic uses only Mall and High Street Store Types; the V1 Store Type outcome combinations are not carried into V2 or into Stage-1 labelled-data generation (supersedes the earlier "V1 Store Type outcomes continue" understanding). Backend fields: Demand `floorPreference`, Supply `floor`; no further Floor backend clarification needed; Floor gives one Floor Match Score. Floor is populated for 69 of 92 Demands and 54 of 127 Properties. _(§ tracker row 10 / Discussion Decision)_
 - **BR-REL-174** — Ceiling Height implementation: fields Demand `ceilingHeightMinFt`, Supply `ceilingHeightFt` (integers); Match Scores 1 / 0.8 / 0.5 / 0. The rule supersedes the V1 logic (1 / 0.8 / 0), the April 23 proposal (1 / 0.9 / 0 with +30%) and an interim 0 / 1 / 0.5 reading. Example: Demand 10 ft → full-match limit 13 ft; Supply 16 ft → 0.5. The V1 Boolean `ceilingHeightRequired` has no role in the logic. _(§ tracker row 11 / Discussion Decision, Technical Clarification)_
@@ -19930,7 +21089,2746 @@ Notes on transcription: the sheet has one tab with 20 populated columns (A to T)
 - Question 28 (unusually high Ceiling Height values) and the technical questions on whether `ceilingHeightRequired`, `frontageRequired` and `buildingStructureRequired` have any relevance role have no recorded answer in the Notes column. Question 9 (`possessionFromRequired` not in V2) is answered only indirectly (Possession is Optional for relevance but compulsory for data entry).
 - Floor row: the V2 Demand `floorPreference` values 1_to_5 / 5_to_10 belong to Office, which has no Floor relevance field; Office Properties have no populated floor values.
 - Store Type (Retail 5% Optional vs F&B Mandatory 9.375%) was corrected in the live sheet on 05 Nov 2026; the older Relevancy Logics.xlsx still lists F&B Store type as Optional (see Conflicts).
-- The tracker has no entry for Demand–Project relevance and no row for Price; the business-comment columns S and T are empty.
+- The tracker has no entry for Demand–Project relevance and no row for Price; the business-comment columns S and T have empty cell values (their content is in 29 Drive comment threads). (updated 2026-11-15: old → "the business-comment columns S and T are empty"; new → the comment threads are now transcribed)
+- The Drive comment threads (Aug 6 – Sep 17, 2026) are earlier than the Sep 22 confirmations and are all still marked open. Some values in them are superseded by later rows/decisions: S7 "The Possession relevancy will be assigned a fixed weight of 10%" (later 5% Optional for Retail, F&B and Office per the T6 reply of 2026-09-16; Managed Space stays Mandatory); T15 "With a % variance of 0.8" when the property does not mention cooking type, and T9/T14 "relvancy dip" / "match score reduction" when supply Fitouts or Cooking Type is missing (the Business Approval sheet excludes these fields instead, see Conflicts); T16 Managed Space seats as a min–max range on the property side (the sheet uses Supply numberOfSeats ≥ Demand, BR-REL-160).
+
+---
+### V2 – Demand-Project Relevance Logic v1.0  [AUTHORITATIVE]
+**Source:** Google Sheet · ID `11PjNDgPoN59LPt2jiGRw31xTzz6NAs7wwEKSzESRqoU` · owner sithara.j@futuristglobal.com · created 2026-11-26, modified 2026-12-03 · tabs read: Retail/F&B/Office _  Project Relevancy, Managed space_Project Relevancy (2 of 2; 10 columns A to J each) · cell comments read: 4 threads, 12 posts (Himanshu Bhiwandkar and Sithara Jerry, all dated 2026-12-03) · read coverage: 100% of cell text and comments · added 2026-12-04 (xlsx export of the 2026-12-03 revision)
+
+**Status note:** This is the field-level V2 spec for Demand ↔ Project relevance, in the same Drive folder and by the same owner as the *Business Approval* sheet (which covers Demand ↔ Property and says project relevancy is out of its scope). Tab 1 covers Retail, F&B and Office Demands; tab 2 covers Managed Space. It starts from the wording of the "Project Relvancy" tab of *Relevancy Logics.xlsx* (the "Business Comments" column repeats it) and adds weights, Match Score rules, examples, the business confirmations of 26 November and 3 December 2026 and observations from V2 production data (268 Projects, 942 Demands). It is treated as AUTHORITATIVE and newer than that tab. It is a working sheet: several points are marked pending and the 3 December comment threads are not closed.
+
+Notes on transcription: one `#####` block per sheet row. The table gives the Demand field, M/O, Weight, Effective Weight and Project Field cells; the other five columns follow word for word under their header names. Weight cells hold numbers formatted as percentages (1 → 100%, 0.95 → 95%, 0.05 → 5%); "(merged above)" marks a Weight cell merged with the first row's. Row 8 of tab 1 has text only in "Pending Clarification". Cell comments are listed at the end of each tab with author and date.
+
+#### Content
+
+##### Tab 1 — Retail/F&B/Office _  Project Relevancy
+
+Title row (A1): RETAIL / F&B/ Office Relevancy
+
+Column headers (row 2): Demand fields \| M/O \| Weight (%) \| Effective Weight (%) \| Project Field \| Business Comments \| Match Score Interpretation \| Examples \| Pending Clarification \| V2 Production Data Observations
+
+###### Asset Class
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| Asset Class | M | 100% | 100/5 = 20% | Asset Class |
+
+**Business Comments:**
+
+The asset class will automatically match from the backend and it should equal to what the demand is put and will have a weightage of 1 or 0. Also to consider that the asset class could be all three for a single project or even it could be multiple asset class under one project.  
+
+In this there could be a probability that the asset class can be multiple in that case the project match could come for all the asset classes for their relevancy  
+
+**Match Score Interpretation:**
+
+A Project may contain a single Asset Class or multiple Asset Classes (Retail, F&B, Office and Managed Space).  
+
+For Retail, F&B and Office Demands:  
+
+- Demand Asset Class is present among the Project Asset Classes → Match Score = 1.  
+- Demand Asset Class is not present among the Project Asset Classes → Match Score = 0, subject to Business-approved cross-Asset-Class matching exceptions.  
+
+\*\*Retail ↔ F&B Cross-Asset-Class Matching — Business Confirmed (3 December 2026):\*\*  
+
+- Retail Demand + Project containing F&B → Match Score = 1.  
+- F&B Demand + Project containing Retail → Match Score = 1.  
+
+The same scoring principles apply to both single-asset and multi-asset Projects.  
+
+Managed Space-specific matching rules are addressed separately in the Managed Space Project Relevancy tab.  
+
+**Examples:**
+
+\*\*Single-Asset-Class Projects:\*\*  
+
+1. Retail Demand + Retail Project → Match Score = 1  
+2. F&B Demand + F&B Project → Match Score = 1  
+3. Office Demand + Office Project → Match Score = 1  
+4. Retail Demand + Office Project → Match Score = 0  
+5. F&B Demand + Office Project → Match Score = 0  
+6. Office Demand + Retail Project → Match Score = 0  
+7. Office Demand + F&B Project → Match Score = 0  
+
+\*\*Multi-Asset-Class Projects:\*\*  
+
+8. Retail Demand + (Retail + F&B) Project → Match Score = 1  
+9. Retail Demand + (Retail + Office) Project → Match Score = 1  
+10. Retail Demand + (Retail + F&B + Office) Project → Match Score = 1  
+11. F&B Demand + (Retail + F&B) Project → Match Score = 1  
+12. F&B Demand + (F&B + Office) Project → Match Score = 1  
+13. F&B Demand + (Retail + F&B + Office) Project → Match Score = 1  
+14. Office Demand + (Retail + F&B) Project → Match Score = 0  
+15. Office Demand + (Retail + Office) Project → Match Score = 1  
+16. Office Demand + (F&B + Office) Project → Match Score = 1  
+17. Office Demand + (Retail + F&B + Office) Project → Match Score = 1  
+
+Multi-Asset-Class Projects including Managed Space :  
+
+18. Retail Demand + (Retail + F&B + Office + Managed Space) Project → Match Score = 1  
+19. F&B Demand + (Retail + F&B + Office + Managed Space) Project → Match Score = 1  
+20. Office Demand + (Retail + F&B + Office + Managed Space) Project → Match Score = 1  
+
+\*\*Retail ↔ F&B Cross-Asset-Class Matching — Business Confirmed (3 December 2026):\*\*  
+
+21. Retail Demand + F&B Project → Match Score = 1  
+22. F&B Demand + Retail Project → Match Score = 1  
+23. Retail Demand + (F&B + Office) Project → Match Score = 1  
+24. F&B Demand + (Retail + Office) Project → Match Score = 1  
+25. Retail Demand + (F&B + Managed Space) Project → Match Score = 1  
+26. F&B Demand + (Retail + Managed Space) Project → Match Score = 1  
+27. Retail Demand + (F&B + Office + Managed Space) Project → Match Score = 1  
+28. F&B Demand + (Retail + Office + Managed Space) Project → Match Score = 1  
+
+\*\*Note — Pending Business Clarification (3 December 2026):\*\*  
+
+The applicability of Examples 18–20 and 25–28 is subject to further Business clarification following Himanshu's latest comment: "Managed space projects wont be included with Retail and F&B or vice versa."  
+
+Three Projects in the examined V2 production data contain all four Asset Classes — Retail, F&B, Office and Managed Space.  
+
+Clarification is pending on whether Managed Space is treated as a separate Project category and cannot be combined with Retail or F&B during Project creation.  
+
+The existing examples and Match Scores are retained until this restriction is clarified.  
+
+**Pending Clarification:**
+
+\*\*Business Clarification — Resolved (3 December 2026):\*\*  
+
+Business has confirmed that the existing Retail ↔ F&B cross-Asset-Class matching rule used in Demand–Property relevance also applies to Demand–Project relevance, including single-asset and multi-asset Projects.  
+
+**V2 Production Data Observations:**
+
+Of the 268 examined Projects, 171 contain Retail, F&B or Office Asset Classes.  
+
+Observed Asset Class combinations:  
+- Office only: 139  
+- Retail + F&B + Office: 26  
+- Retail + F&B: 3  
+- Retail + F&B + Office + Managed Space: 3  
+
+No Retail-only or F&B-only Projects were observed in the examined dataset.  
+
+###### Transaction Type
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| Transaction Type | M | (merged above) | 100/5 = 20% | Transaction Type |
+
+**Business Comments:**
+
+Transaction type will always be equal to the property. Similarly 1 or 0 weightage  
+
+**Match Score Interpretation:**
+
+1 → Purchase transaction on Demand corresponds to purchase transaction on Project  
+1 → Demand Lease corresponds to Project Lease  
+0 → Purchase transaction on Demand with Project Lease  
+0 → Demand Lease with purchase transaction on Project  
+
+\*\*PR representation:\*\*  
+Demand Buy ↔ Project Sale = 1  
+
+\*\*V2 Production Data Representation:\*\*  
+The examined V2 production data uses `buy` and `lease` for both Demand and Project. Therefore, relevance processing can use the existing Transaction Type representation directly. Sale represents the equivalent business/UI terminology for the Project-side purchase transaction.  
+
+**Examples:**
+
+Example 1:  
+Demand: Buy  
+Project: Sale  
+→ Match Score = 1  
+
+Example 2:  
+Demand: Lease  
+Project: Lease  
+→ Match Score = 1  
+
+Example 3:  
+Demand: Buy  
+Project: Lease  
+→ Match Score = 0  
+
+Example 4:  
+Demand: Lease  
+Project: Sale  
+→ Match Score = 0  
+
+\*\*Technical Note:\*\* The examples above represent the business/UI terminology. In the examined V2 production data, purchase transactions are stored as `buy` on both Demand and Project. No Buy ↔ Sale conversion is required solely to reconcile this terminology difference.  
+
+**Pending Clarification:**
+
+None  
+
+**V2 Production Data Observations:**
+
+Demand side:  
+- Total Demands examined: 942  
+- Lease: 941 (99.89%)  
+- Buy: 1 (0.11%)  
+- Transaction Type is stored as a string.  
+- No missing or unexpected Transaction Type values were observed.  
+
+Project side:  
+- Projects containing Retail, F&B or Office: 171  
+- Lease: 167 (97.66%)  
+- Buy: 4 (2.34%)  
+- Transaction Type is stored as a string.  
+- No missing or unexpected Transaction Type values were observed.  
+
+###### City
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| City | M | (merged above) | 100/5 = 20% | City |
+
+**Business Comments:**
+
+It should match the exact location of the given requirement  
+
+**Match Score Interpretation:**
+
+1 → Demand City exactly matches Project City  
+0 → Demand City does not match Project City  
+
+PAN_INDIA is not evaluated as a City and does not receive a City Match Score; the actual Demand and Project City should be used for matching.  
+
+**Examples:**
+
+Example 1:  
+Demand: Bangalore  
+Project: Bangalore  
+→ Match Score = 1  
+
+Example 2:  
+Demand: Bangalore  
+Project: Hyderabad  
+→ Match Score = 0  
+
+Example 3:  
+Demand: Mumbai  
+Project: Navi Mumbai  
+→ Match Score = 0  
+
+\*\*V2 PAN_INDIA Handling\*\*  
+
+Example 4 – PAN_INDIA:  
+Demand selection includes: PAN_INDIA  
+Actual Demand City: Bengaluru  
+Project City: Bengaluru  
+→ City matching should use Bengaluru, not PAN_INDIA  
+→ Match Score = 1  
+
+**Pending Clarification:**
+
+None  
+
+**V2 Production Data Observations:**
+
+\*\*Demand:\*\*  
+
+- `city` is available in 942/942 (100%) Demand records as a string.  
+- Retail: 899 Demands across 137 distinct Cities.  
+- F&B: 39 Demands across 2 distinct Cities.  
+- Office: 4 Demands across 2 distinct Cities.  
+
+\*\*Project:\*\*  
+
+- `city` is available in 171/171 (100%) Projects as a non-empty string.  
+- No missing, null or blank City values identified.  
+
+   City distribution:  
+
+  - Bengaluru: 169 (98.83%)  
+  - Indore: 1 (0.58%)  
+  - Mumbai: 1 (0.58%)  
+
+Demand–Project City Coverage:  
+
+The 171 Projects containing Retail, F&B or Office are located in only three Cities: Bengaluru, Indore and Mumbai.  
+
+- Retail: 321 out of 899 Demands are in these three Cities. The other 578 Demands have no same-City Project in this group.  
+
+- F&B: 17 out of 39 Demands are in these three Cities. The other 22 Demands have no same-City Project in this group.  
+
+- Office: 3 out of 4 Demands are in these three Cities. The other 1 Demand has no same-City Project in this group.  
+
+This analysis considers only City matching. Asset Class and Transaction Type eligibility conditions have not yet been applied.  
+
+Demand and Project use the same MongoDB field (`city`) and string representation.  
+
+###### Location + OIL
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| Location + OIL | M | (merged above) | 100/5 = 20% | Location |
+
+**Business Comments:**
+
+It can be of an area and exact (i.e micro locality, area and city related outcomes)  
+
+Business clarification — 26 November 2026:  
+
+Other Interested Locations (OIL) are included for Retail, F&B and Office.  
+
+The existing Location scoring logic remains the same for the respective Asset Classes.  
+
+**Match Score Interpretation:**
+
+Business clarification: Area = Location/Locality.  
+
+Geographic hierarchy: City → Location/Locality → Micro-location.  
+
+Same Micro-location → 1  
+
+Different Micro-location but same Location/Locality → 1  
+
+Different Location/Locality but same City → air-distance-based Match Score:  
+
+- ≤ 1 km → 0.8  
+- \> 1 km to ≤ 2 km → 0.7  
+- \> 2 km to ≤ 3 km → 0.6  
+- \> 3 km to ≤ 4 km → 0.5  
+- \> 4 km to ≤ 5 km → 0.3  
+- \> 5 km → 0  
+
+Different City → 0; Project should not match/showcase for that location.  
+
+\*\*Primary Location + Other Interested Location (OIL):\*\*  
+
+- Project Location is evaluated against the Demand Primary Location and each Other Interested Location using the same Location Match Score logic.  
+- Primary Location and Other Interested Locations have equal priority.  
+- The highest Match Score obtained across Primary Location and all Other Interested Locations is used as the single final Location Match Score.  
+- OIL has no separate relevance weight.  
+
+**Examples:**
+
+\*\*Example 1 – Same Micro-location\*\*  
+
+Demand: DP Road, Kothrud, Pune  
+Project: DP Road, Kothrud, Pune  
+→ Match Score = 1  
+
+\*\*Example 2 – Different Micro-location, Same Area\*\*  
+
+Demand Micro-location: DP Road, Kothrud, Pune  
+Project Micro-location: Karve Road, Kothrud, Pune  
+Area: Kothrud  
+→ Match Score = 1  
+
+\*\*Example 3 – Different Area, Same City\*\*  
+
+Demand Location: Area A, Pune  
+Project Location: Area B, Pune  
+
+Illustrative air-distance scenarios:  
+
+\| Distance \| Match Score \|  
+\|---\|---:\|  
+\| 0.5 km \| 0.8 \|  
+\| 1 km \| 0.8 \|  
+\| 1.5 km \| 0.7 \|  
+\| 2 km \| 0.7 \|  
+\| 2.5 km \| 0.6 \|  
+\| 3 km \| 0.6 \|  
+\| 3.5 km \| 0.5 \|  
+\| 4 km \| 0.5 \|  
+\| 4.5 km \| 0.3 \|  
+\| 5 km \| 0.3 \|  
+\| 5.1 km \| 0 \|  
+
+\*\*Example 4 – Different City\*\*  
+
+Demand Location: Kothrud, Pune  
+Project Location: Andheri, Mumbai  
+→ Match Score = 0  
+
+\*\*Example 5 – Primary Location Only (No OIL)\*\*  
+
+Primary Location Match Score = 0.8  
+No Other Interested Locations specified  
+→ Final Location Match Score = 0.8  
+
+\*\*Example 6 – OIL gives the better match\*\*  
+
+Primary Location Match Score = 0.5  
+OIL Match Score = 1  
+→ Final Location Match Score = 1  
+
+\*\*Example 7 – Primary Location gives the better match\*\*  
+
+Primary Location Match Score = 1  
+OIL Match Score = 0.7  
+→ Final Location Match Score = 1  
+
+\*\*Example 8 – Multiple OILs\*\*  
+
+Primary Location Match Score = 0.5  
+OIL 1 Match Score = 0.7  
+OIL 2 Match Score = 1  
+→ Final Location Match Score = 1  
+
+\*\*Example 9 – Primary Location and OIL give equal scores\*\*  
+
+Primary Location Match Score = 0.8  
+OIL Match Score = 0.8  
+→ Final Location Match Score = 0.8  
+
+\*\*Example 10 – No matching Location\*\*  
+
+Primary Location Match Score = 0  
+OIL 1 Match Score = 0  
+OIL 2 Match Score = 0  
+→ Final Location Match Score = 0  
+
+**Pending Clarification:**
+
+\*\*Backend Clarifications:\*\*  
+
+\*\*1. Parent Locality Identification\*\*  
+
+Can Backend provide parent Locality information as a separate field in the updated Project data?  
+
+Alternatively, can Backend share the parent Locality identification method, including how records without Google Place IDs are handled, so that I can assess whether ML can implement the same method independently in Python?  
+
+Either approach is acceptable, provided consistency between Stage-1 labelled-data generation and production relevance scoring is maintained.  
+
+\*\*2. Missing Coordinates\*\*  
+
+Can Backend provide the missing coordinates for Demand Primary Locations and Other Interested Locations (OIL) in the updated data to enable Haversine-based air-distance calculations for Stage-1 labelled-data generation?  
+
+**V2 Production Data Observations:**
+
+\*\*Demand:\*\*  
+
+Based on the existing Demand-side analysis of 942 records:  
+
+- Primary Locality (`locality`): 942/942 (100%).  
+- Primary coordinates: 938/942 (99.58%).  
+- Google Place ID: 402/942 (42.68%).  
+- Non-empty Other Interested Locations (OIL): 22 Demands, containing 24 OIL entries.  
+- No coordinates identified in the examined OIL entries.  
+- No separate parent Locality or Micro-location field identified.  
+
+\*\*Project:\*\*  
+
+Projects containing Retail, F&B or Office: 171.  
+
+- `locality`: 171/171 (100%).  
+- `coordinates.lat` and `coordinates.lng`: 171/171 (100%), passing basic coordinate validation.  
+- `state`: 171/171 (100%).  
+- `googlePlaceId`: 73/171 (42.69%).  
+- `address`: 72/171 (42.11%).  
+- `pincode`: 85/171 (49.71%).  
+
+\*\*Locality Representation:\*\*  
+
+- Distinct Locality strings: 137.  
+- Without commas: 121/171 (70.76%).  
+- Containing commas: 50/171 (29.24%).  
+
+Examples of stored Locality values:  
+
+- Whitefield  
+- Brigade Rd  
+- BEML Layout, Brookefield  
+- ITPL Main Rd, Whitefield, Bengaluru, Karnataka  
+
+The `locality` field contains Locality names, road names and multiple geographical components.  
+
+No separate parent Locality or Micro-location field was identified.  
+
+\*\*Alignment with Location Relevance Logic:\*\*  
+
+- Reliable same-parent Locality identification requires Backend clarification.  
+- Project coordinates support air-distance calculations wherever corresponding Demand coordinates are available and usable.  
+- Missing Demand Primary and OIL coordinates remain an implementation dependency.  
+
+The examined mixed-use Projects contain a single set of Project-level Location fields. No separate Asset-Class-specific Location fields were identified.  
+
+###### Carpet Area
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| Carpet Area | M | (merged above) | 100/5 = 20% | Carpet area min - Carpet Area max |
+
+**Business Comments:**
+
+It should match with the carpet area if lesser than 10% varience on the lower and 20% on the above and it covered between the total carpet area of the project. Eg the project can have min and maximum range in the carpet area i.e 1000 sft to 20000 sft so in this case any requirement in between this can be a match for the requirements .  
+
+Whatever required range (size) comes under project range size  
+
+Latest Business Confirmation – November 26, 2026:  
+
+- Confirmed the range-overlap approach for Carpet Area matching.  
+- For multi-Asset-Class Projects, consider the overall Project Carpet Area range rather than separate Asset-Class-specific ranges.  
+
+**Match Score Interpretation:**
+
+Demand Carpet Area is evaluated against the overall Project Carpet Area min–max range.  
+
+\*\*Applicable variance:\*\*  
+
+Lower tolerance = 10%  
+Upper tolerance = 20%  
+
+Acceptable Demand Carpet Area range:  
+
+Lower Limit = Demand Carpet Area × 0.90  
+Upper Limit = Demand Carpet Area × 1.20  
+
+\*\*Match Score:\*\*  
+
+1 → The Project Carpet Area range overlaps fully or partially with the acceptable Demand Carpet Area range, including exact boundary matches.  
+
+0 → The Project Carpet Area range does not overlap with the acceptable Demand Carpet Area range.  
+
+\*\*Scoring Condition:\*\*  
+
+Match Score = 1 when both conditions are satisfied:  
+
+- Project Carpet Area Min ≤ Demand Upper Limit  
+- Project Carpet Area Max ≥ Demand Lower Limit  
+
+Otherwise, Match Score = 0 for valid Carpet Area inputs.  
+
+The same fixed variance applies to Retail, F&B and Office Project relevance, irrespective of the Demand Carpet Area size.  
+
+For multi-Asset-Class Projects, consider the overall Project Carpet Area range rather than separate Asset-Class-specific ranges.  
+
+The Demand-area-based variance bands used in Demand–Property relevance are not applicable to Demand–Project relevance.  
+
+**Examples:**
+
+Demand Carpet Area = 5,000 sq. ft.  
+
+Lower acceptable limit = 5,000 − 10% = 4,500 sq. ft.  
+Upper acceptable limit = 5,000 + 20% = 6,000 sq. ft.  
+
+Acceptable Demand Carpet Area range = 4,500–6,000 sq. ft.  
+
+\*\*Example 1 – Project range covers the entire acceptable Demand range\*\*  
+
+Project Carpet Area: 1,000–20,000 sq. ft.  
+Overlapping range: 4,500–6,000 sq. ft.  
+→ Match Score = 1  
+
+\*\*Example 2 – Project range lies entirely within the acceptable Demand range\*\*  
+
+Project Carpet Area: 4,800–5,500 sq. ft.  
+Overlapping range: 4,800–5,500 sq. ft.  
+→ Match Score = 1  
+
+\*\*Example 3 – Partial overlap on the lower side\*\*  
+
+Project Carpet Area: 3,000–4,800 sq. ft.  
+Overlapping range: 4,500–4,800 sq. ft.  
+→ Match Score = 1  
+
+\*\*Example 4 – Partial overlap on the upper side\*\*  
+
+Project Carpet Area: 5,800–8,000 sq. ft.  
+Overlapping range: 5,800–6,000 sq. ft.  
+→ Match Score = 1  
+
+\*\*Example 5 – Exact lower boundary match\*\*  
+
+Project Carpet Area: 3,000–4,500 sq. ft.  
+Project maximum equals Demand lower acceptable limit (4,500 sq. ft.).  
+→ Match Score = 1  
+
+\*\*Example 6 – Exact upper boundary match\*\*  
+
+Project Carpet Area: 6,000–8,000 sq. ft.  
+Project minimum equals Demand upper acceptable limit (6,000 sq. ft.).  
+→ Match Score = 1  
+
+\*\*Example 7 – Project range entirely below the acceptable Demand range\*\*  
+
+Project Carpet Area: 2,000–4,400 sq. ft.  
+Project maximum (4,400) is below Demand lower acceptable limit (4,500).  
+No overlap.  
+→ Match Score = 0  
+
+\*\*Example 8 – Project range entirely above the acceptable Demand range\*\*  
+
+Project Carpet Area: 6,100–8,000 sq. ft.  
+Project minimum (6,100) is above Demand upper acceptable limit (6,000).  
+No overlap.  
+→ Match Score = 0  
+
+\*\*Example 9 – Exact range match\*\*  
+
+Project Carpet Area: 4,500–6,000 sq. ft.  
+Project range exactly matches the acceptable Demand range.  
+→ Match Score = 1  
+
+**Pending Clarification:**
+
+Backend Clarification Required:  
+
+Do unitSizeRangeSqft.min and unitSizeRangeSqft.max represent the minimum and maximum Carpet Area of units within the Project? If not, which fields should be used for Carpet Area min–max matching?  
+
+**V2 Production Data Observations:**
+
+Total Projects inspected: 268.  
+
+Projects containing Retail, F&B or Office: 171.  
+
+\*\*Area-related field availability:\*\*  
+
+- `projectSizeSqft`: 171 records (integer).  
+- `totalBuiltUpAreaSqft`: 171 records (integer).  
+- `totalCarpetAreaSqft`: 72 records (integer).  
+- `unitSizeRangeSqft`: 150 records (nested object).  
+- `unitSizeRangeSqft.min`: 150 records (integer).  
+- `unitSizeRangeSqft.max`: 149 records (integer).  
+
+\*\*Alignment with Business-defined Relevance Logic:\*\*  
+
+- `projectSizeSqft`, `totalBuiltUpAreaSqft` and `totalCarpetAreaSqft` are single Project-level numeric values, not min–max ranges.  
+- `unitSizeRangeSqft` provides minimum and maximum unit area values.  
+- The examined mixed-use Project examples with unit size ranges contain one overall range rather than separate Asset-Class-specific ranges.  
+- Some Project records do not contain `unitSizeRangeSqft`.  
+- Backend confirmation is required to verify whether `unitSizeRangeSqft.min` and `unitSizeRangeSqft.max` represent Carpet Area.  
+
+###### (row 8, no Demand field)
+
+**Pending Clarification:**
+
+\*\*Business Clarification — Possession:\*\*  
+
+Possession is considered in Demand–Property relevance for Retail, F&B and Office, but is not included in their Demand–Project relevance framework.  
+
+Is this exclusion intentional, or should Possession also be considered for Retail, F&B and Office Project relevance?  
+
+###### Cell comments on this tab (threaded comments in the export, 10 posts)
+
+**Thread on H3** (Asset Class — Examples):
+
+- **Himanshu Bhiwandkar, 2026-12-03:** Managed space projects wont be included with Retail and F&B or vice versa
+- **Sithara Jerry, 2026-12-03 (reply):** Do you mean that Managed Space Projects are treated as a separate Project category and that Managed Space cannot be combined with Retail or F&B during Project creation?<br><br>In the V2 production data I analysed, three Projects contain all four Asset Classes — Retail, F&B, Office and Managed Space.<br><br>If such combinations are not permitted, we need to investigate these three existing Project records with Backend.
+- **Himanshu Bhiwandkar, 2026-12-03 (reply):** Such combination may not be possible cause Managed Space Centre should be treated seperately
+- **Sithara Jerry, 2026-12-03 (reply):** As I understand it, treating Managed Space Centres separately appears to be a new Business decision, since the existing V2 production data contains mixed-use Projects combining all four Asset Classes.<br><br>Based on this understanding, the permitted Project Asset Class combinations would be:<br><br>Single-Asset-Class Projects:<br><br>1. Retail<br>2. F&B<br>3. Office<br>4. Managed Space<br><br>Multi-Asset-Class Projects:<br>5. Retail + F&B<br>6. Retail + Office<br>7. F&B + Office<br>8. Retail + F&B + Office<br><br>Please confirm whether these are the only permitted combinations going forward, with Managed Space treated exclusively as a separate Project category.
+**Thread on I8** (no Demand field — Pending Clarification):
+
+- **Himanshu Bhiwandkar, 2026-12-03:** For demand side the possession input is very simple Immediate, within 3 months and so on. But from the project side its Available or a specific MM-YY so would it be okay for us to grab those and give a relevancy with a little bit of logic at the backend? If yes then we can include the possession in the relevancy.
+- **Sithara Jerry, 2026-12-03 (reply):** I completed an additional production data analysis to assess the feasibility of including Possession.<br><br>All 942 Demands have Possession values. All 171 Projects have Project Status (Ready to Move or Under Construction), and all 15 Under Construction Projects have Possession Dates.<br><br>The conversion is technically feasible using existing fields.<br><br>BUSINESS REQUIREMENTS:<br>• Confirm mapping Ready to Move to Immediate.<br>• Define how Possession should be scored when a Project is still marked as Under Construction, even though its expected Possession month is the current month or has already passed. Such Projects cannot automatically be treated as available for Immediate Possession.<br>• Confirm reuse of the existing Demand–Property Possession scoring logic, with Possession as Optional (5%) and the remaining five parameters at 19% each.<br><br>BACKEND REQUIREMENTS:<br>• Confirm whether Possession Date is a compulsory input for Under Construction Projects.<br>• Clarify how overdue Possession Dates and Project Status are maintained.<br>• Ensure consistent time-dependent conversion between Backend and ML.<br><br>ML DATA LIMITATION:<br>941 out of 942 Demands specify Immediate, and 156 out of 171 Projects are Ready to Move, indicating limited Possession diversity for ML training.<br><br>Considering these findings, I suggest retaining the existing five-parameter framework unless Possession adds meaningful value to Demand–Project relevance. If Business considers its inclusion necessary, we can proceed once the above requirements are addressed..
+- **Himanshu Bhiwandkar, 2026-12-03 (reply):** If this is feasible then we can add possession. with the similar logic of demand vs properties
+- **Sithara Jerry, 2026-12-03 (reply):** While the Possession conversion is technically feasible, it would be good to consider the Business and Backend requirements, along with the limited data diversity for ML training highlighted in my previous response.<br><br>Taking these aspects into account, please confirm the final Business decision on whether to include Possession in Demand–Project relevance.
+**Thread on I3** (Asset Class — Pending Clarification):
+
+- **Himanshu Bhiwandkar, 2026-12-03:** Yes retail will match with F&B and Vice versa in the case of project as well. It could also match with Offices too as while selecting the project it has option to select (Retail, F&B, Offices option as asset class) So it could match Retail, F&B, Office demands.<br><br>IF YOU NEED MORE CLARIFICATION ON THIS POINT THEN WE CAN GET ON A CALL
+- **Sithara Jerry, 2026-12-03 (reply):** Thanks for confirming. The existing Retail ↔ F&B cross-Asset-Class matching rule used in Demand–Property relevance will also be applied to Demand–Project relevance, including both single-asset and multi-asset Projects.<br><br>The mixed-use Project matching scenarios were already covered in the Match Score Interpretation and Examples (Columns G and H). Please refer to these and let me know if any changes are required.
+
+##### Tab 2 — Managed space_Project Relevancy
+
+Title row (A1): Managed Spaces DEMAND & Project RELEVANCY
+
+Column headers (row 2): Demand fields \| M/O \| Weight (%) \| Effective Weight (%) \| Project Field \| Business Comments \| Match Score Interpretation \| Examples \| Pending Clarification \| V2 Production Data Observations
+
+###### Asset Class
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| Asset Class | M | 95% | 95/5 = 19% | Asset Class |
+
+**Business Comments:**
+
+Should be matched with Managed Offices and Offices  
+
+**Match Score Interpretation:**
+
+1 → Managed Space Demand + Project containing Managed Space.  
+
+1 → Office Lease Demand + Project containing Managed Space.  
+
+0 → Retail Demand + Managed Space-only Project.  
+
+0 → F&B Demand + Managed Space-only Project.  
+
+0 → Managed Space Demand + Project containing only Retail and/or F&B.  
+
+\*\*Transaction Type Eligibility:\*\*  
+
+Office Buy Demands are not eligible for Managed Space relevance matching, as Managed Space supports only Lease transactions.  
+
+\*\*Reverse Cross-Asset-Class Matching — Pending Business Confirmation:\*\*  
+
+Managed Space Demand + Project containing Office but not Managed Space → Match Score = ?  
+
+This includes both Office-only and mixed-use Projects containing Office.  
+
+**Examples:**
+
+Example 1 – Direct Asset Class Match  
+
+Demand: Managed Space  
+Project: Managed Space only  
+→ Match Score = 1  
+
+Example 2 – Business-confirmed Cross-Asset-Class Match  
+
+Demand: Office (Lease)  
+Project: Managed Space only  
+→ Match Score = 1  
+
+Example 3 – Non-eligible Transaction Type  
+
+Demand: Office (Buy)  
+Project: Managed Space only  
+→ Not eligible for matching, as Managed Space supports only Lease transactions.  
+
+Example 4 – Asset Class Mismatch  
+
+Demand: Retail  
+Project: Managed Space only  
+→ Match Score = 0  
+
+Example 5 – Asset Class Mismatch  
+
+Demand: F&B  
+Project: Managed Space only  
+→ Match Score = 0  
+
+Example 6 – Multi-Asset-Class Project  
+
+Demand: Managed Space  
+Project: Retail + F&B + Office + Managed Space  
+→ Match Score = 1  
+
+Example 7 – Multi-Asset-Class Project  
+
+Demand: Office (Lease)  
+Project: Retail + F&B + Office + Managed Space  
+→ Match Score = 1  
+
+Example 8 – \*\*Reverse Cross-Asset-Class Matching — Pending Business Confirmation:\*\*  
+
+Managed Space Demand + Office-only Project → Match Score = ?  
+
+Managed Space Demand + (Office + Retail) Project → Match Score = ?  
+
+Managed Space Demand + (Office + F&B) Project → Match Score = ?  
+
+Managed Space Demand + (Office + Retail + F&B) Project → Match Score = ?  
+
+\*\*Note — Pending Business Clarification (3 December 2026):\*\*  
+
+The applicability of Examples 6 and 7 is subject to further Business clarification following Himanshu's latest comment: "Managed space projects wont be included with Retail and F&B or vice versa."  
+
+Three Projects in the examined V2 production data contain all four Asset Classes — Retail, F&B, Office and Managed Space.  
+
+Clarification is pending on whether Managed Space is treated as a separate Project category and cannot be combined with Retail or F&B during Project creation.  
+
+The existing examples and Match Scores are retained until this restriction is clarified.  
+
+**Pending Clarification:**
+
+Business Clarification 1 — Reverse Cross-Asset-Class Matching  
+
+Business has confirmed that Office Lease Demands can match Managed Space Projects. Should Managed Space Demands also be eligible to match Office-only Projects, or should they match only Projects containing Managed Space?  
+
+Business Clarification 2 — Applicable Relevance Framework  
+
+For Projects containing both Office and Managed Space, which relevance framework should be applied when matching Office Lease Demands?  
+
+Since Office Demands capture Carpet Area rather than Number of Seats, and Managed Space Demands capture Number of Seats, I propose applying the relevance framework based on the Demand Asset Class when the Project contains the corresponding Asset Class.  
+
+\*\*Proposed matching approach:\*\*  
+
+- Office Lease Demand → Office-only Project: Office relevance framework.  
+- Office Lease Demand → Mixed-use Project containing Office and Managed Space: Office relevance framework.  
+- Managed Space Demand → Mixed-use Project containing Managed Space: Managed Space relevance framework.  
+- Managed Space Demand → Managed Space-only Project: Managed Space relevance framework.  
+- Office Lease Demand → Managed Space-only Project: Requires separate Business clarification, as Office Demand does not capture Number of Seats.  
+
+This approach avoids introducing seat-based scoring for Office Demands when the Project already contains Office as an Asset Class.  
+
+What does Business think of this proposed approach? Are any changes recommended?  
+
+**V2 Production Data Observations:**
+
+Of the 268 examined Projects, 100 contain Managed Space.  
+
+Observed Asset Class combinations:  
+- Managed Space only: 97  
+- Retail + F&B + Office + Managed Space: 3  
+
+All 100 Projects containing Managed Space have Transaction Type lease.  
+
+###### Transaction Type
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| Transaction Type | M | (merged above) | 95/5 = 19% | Transaction Type |
+
+**Business Comments:**
+
+Will always be lease and matched with the lease office spaces requirement  
+
+**Match Score Interpretation:**
+
+1 → Demand Lease + Project Lease  
+
+0 → Demand Buy + Project Lease  
+
+Managed Space supports only Lease transactions. Therefore, Office Buy Demands are not eligible for Managed Space Project matching.  
+
+**Examples:**
+
+Example 1 – Managed Space Lease Demand  
+
+Demand: Managed Space (Lease)  
+Project: Managed Space (Lease)  
+→ Match Score = 1  
+
+Example 2 – Office Lease Demand  
+
+Demand: Office (Lease)  
+Project: Managed Space (Lease)  
+→ Match Score = 1  
+
+Example 3 – Office Buy Demand  
+
+Demand: Office (Buy)  
+Project: Managed Space (Lease)  
+→ Match Score = 0  
+
+**Pending Clarification:**
+
+None  
+
+**V2 Production Data Observations:**
+
+Demand side:  
+
+- Office Demands: 4  
+  - lease: 3 (75%)  
+  - buy: 1 (25%)  
+- Managed Space Demands: 0  
+- Managed Space Demand Transaction Type: N/A (no records available)  
+
+Project side:  
+
+- Managed Space-only Projects: 97  
+- Mixed-use Projects containing Managed Space: 3  
+- All 100 Projects containing Managed Space have Transaction Type lease (100%).  
+- Transaction Type is stored as a string.  
+- No buy or missing Transaction Type values were observed.  
+
+###### City
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| City | M | (merged above) | 95/5 = 19% | City |
+
+**Business Comments:**
+
+Should be exact match  
+
+**Match Score Interpretation:**
+
+1 → Demand City exactly matches Project City  
+
+0 → Demand City does not match Project City  
+
+PAN_INDIA is not evaluated as a City and does not receive a City Match Score; the actual Demand and Project City should be used for matching.  
+
+**Examples:**
+
+Example 1:  
+Demand: Bangalore  
+Project: Bangalore  
+→ Match Score = 1  
+
+Example 2:  
+Demand: Bangalore  
+Project: Hyderabad  
+→ Match Score = 0  
+
+Example 3:  
+Demand: Mumbai  
+Project: Navi Mumbai  
+→ Match Score = 0  
+
+\*\*V2 PAN_INDIA Handling\*\*  
+
+Example 4 – PAN_INDIA:  
+Demand selection includes: PAN_INDIA  
+Actual Demand City: Bengaluru  
+Project City: Bengaluru  
+→ City matching should use Bengaluru, not PAN_INDIA  
+→ Match Score = 1  
+
+**Pending Clarification:**
+
+None  
+
+**V2 Production Data Observations:**
+
+\*\*Demand:\*\*  
+
+- Managed Space Demands: 0. City verification — N/A.  
+- Office Lease Demands: 3/3 (100%) contain `city` as a string.  
+- Office Lease Demands span 2 distinct Cities.  
+
+\*\*Project:\*\*  
+
+- `city` is available in 100/100 (100%) Projects containing Managed Space as a non-empty string.  
+- All 100 Projects are located in Bengaluru.  
+- No missing, null or blank City values identified.  
+
+Demand–Project City Coverage:  
+
+All 100 Projects containing Managed Space are located in Bengaluru.  
+
+- Managed Space Demand: N/A, as no Managed Space Demand records are available.  
+
+- Office Lease Demand: 2 out of 3 Demands (66.67%) are located in Bengaluru. The remaining 1 Demand has no same-City Managed Space Project in the examined data.  
+
+This analysis considers only City matching. Other relevance parameters have not yet been evaluated.  
+
+Office Lease Demand and Project use the same MongoDB field (`city`) and string representation.  
+
+No City field representation or availability blocker identified. Project geographical coverage is restricted to Bengaluru in the examined records.  
+
+###### Location + OIL
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| Location + OIL | M | (merged above) | 95/5 = 19% | Location |
+
+**Business Comments:**
+
+Can follow the same location logic of office  
+
+Latest Business Confirmation – November 26, 2026:  
+
+The location logic remains same according to the asset classes.  
+Location + OIL applies to all four Asset Classes for Demand–Project relevance.  
+
+**Match Score Interpretation:**
+
+Business clarification: Area = Location/Locality.  
+
+Geographic hierarchy: City → Location/Locality → Micro-location.  
+
+Same Micro-location → 1  
+
+Different Micro-location but same Location/Locality → 1  
+
+Different Location/Locality but same City → air-distance-based Match Score:  
+
+- ≤ 1 km → 0.8  
+- \> 1 km to ≤ 2 km → 0.7  
+- \> 2 km to ≤ 3 km → 0.6  
+- \> 3 km to ≤ 4 km → 0.5  
+- \> 4 km to ≤ 5 km → 0.3  
+- \> 5 km → 0  
+Different City → 0  
+
+Primary Location + Other Interested Locations (OIL):  
+
+Project Location is evaluated against the Demand Primary Location and each OIL using the same Location Match Score logic.  
+
+Primary Location and OIL have equal priority.  
+
+The highest Match Score obtained across Primary Location and all OILs is used as the single final Location Match Score.  
+
+OIL has no separate relevance weight.  
+
+**Examples:**
+
+\*\*Example 1 – Same Micro-location\*\*  
+
+Demand: DP Road, Kothrud, Pune  
+Project: DP Road, Kothrud, Pune  
+→ Match Score = 1  
+
+\*\*Example 2 – Different Micro-location, Same Area\*\*  
+
+Demand Micro-location: DP Road, Kothrud, Pune  
+Project Micro-location: Karve Road, Kothrud, Pune  
+Area: Kothrud  
+→ Match Score = 1  
+
+\*\*Example 3 – Different Area, Same City\*\*  
+
+Demand Location: Area A, Pune  
+Project Location: Area B, Pune  
+
+Illustrative air-distance scenarios:  
+
+\| Distance \| Match Score \|  
+\|---\|---:\|  
+\| 0.5 km \| 0.8 \|  
+\| 1 km \| 0.8 \|  
+\| 1.5 km \| 0.7 \|  
+\| 2 km \| 0.7 \|  
+\| 2.5 km \| 0.6 \|  
+\| 3 km \| 0.6 \|  
+\| 3.5 km \| 0.5 \|  
+\| 4 km \| 0.5 \|  
+\| 4.5 km \| 0.3 \|  
+\| 5 km \| 0.3 \|  
+\| 5.1 km \| 0 \|  
+
+\*\*Example 4 – Different City\*\*  
+
+Demand Location: Kothrud, Pune  
+Project Location: Andheri, Mumbai  
+→ Match Score = 0  
+
+\*\*Example 5 – Primary Location Only (No OIL)\*\*  
+
+Primary Location Match Score = 0.8  
+No Other Interested Locations specified  
+→ Final Location Match Score = 0.8  
+
+\*\*Example 6 – OIL gives the better match\*\*  
+
+Primary Location Match Score = 0.5  
+OIL Match Score = 1  
+→ Final Location Match Score = 1  
+
+\*\*Example 7 – Primary Location gives the better match\*\*  
+
+Primary Location Match Score = 1  
+OIL Match Score = 0.7  
+→ Final Location Match Score = 1  
+
+\*\*Example 8 – Multiple OILs\*\*  
+
+Primary Location Match Score = 0.5  
+OIL 1 Match Score = 0.7  
+OIL 2 Match Score = 1  
+→ Final Location Match Score = 1  
+
+\*\*Example 9 – Primary Location and OIL give equal scores\*\*  
+
+Primary Location Match Score = 0.8  
+OIL Match Score = 0.8  
+→ Final Location Match Score = 0.8  
+
+\*\*Example 10 – No matching Location\*\*  
+
+Primary Location Match Score = 0  
+OIL 1 Match Score = 0  
+OIL 2 Match Score = 0  
+→ Final Location Match Score = 0  
+
+**Pending Clarification:**
+
+\*\*Backend Clarifications:\*\*  
+
+\*\*1. Parent Locality Identification\*\*  
+
+Can Backend provide parent Locality information as a separate field in the updated Project data?  
+
+Alternatively, can Backend share the parent Locality identification method, including how records without Google Place IDs are handled, so that I can assess whether ML can implement the same method independently in Python?  
+
+Either approach is acceptable, provided consistency between Stage-1 labelled-data generation and production relevance scoring is maintained.  
+
+\*\*2. Missing Coordinates\*\*  
+
+Can Backend provide the missing coordinates for Demand Primary Locations and Other Interested Locations (OIL) in the updated data to enable Haversine-based air-distance calculations for Stage-1 labelled-data generation?  
+
+**V2 Production Data Observations:**
+
+\*\*Demand:\*\*  
+
+- Managed Space Demands: 0. Location and OIL verification — N/A.  
+- Office Lease Demands: 3 records.  
+- Existing Demand-side Location and OIL observations are applicable to Office Demand matching. Separate Location field availability for these three Office Lease Demands has not been verified in this analysis.  
+
+\*\*Project:\*\*  
+
+Projects containing Managed Space: 100.  
+
+- `locality`: 100/100 (100%).  
+- `coordinates.lat` and `coordinates.lng`: 100/100 (100%), passing basic coordinate validation.  
+- `state`: 100/100 (100%).  
+- `googlePlaceId`: 54/100 (54%).  
+- `address`: 6/100 (6%).  
+- `pincode`: 11/100 (11%).  
+
+\*\*Locality Representation:\*\*  
+
+- Distinct Locality strings: 63.  
+- Without commas: 76/100 (76%).  
+- Containing commas: 24/100 (24%).  
+
+Examples of stored Locality values:  
+
+- Whitefield  
+- Koramangala  
+- Residency Road  
+- BEML Layout, Brookefield  
+
+The `locality` field contains Locality names, road names and multiple geographical components.  
+
+No separate parent Locality or Micro-location field was identified.  
+
+\*\*Alignment with Location Relevance Logic:\*\*  
+
+- Reliable same-parent Locality identification requires Backend clarification.  
+- Project coordinates support air-distance calculations wherever corresponding Demand coordinates are available and usable.  
+
+The examined mixed-use Projects contain a single set of Project-level Location fields. No separate Asset-Class-specific Location fields were identified.  
+
+###### Number of seats
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| Number of seats | M | (merged above) | 95/5 = 19% | Number of seats |
+
+**Business Comments:**
+
+Could be in range of what demand is needed, so if its matches the requirement, then the seat will be given as 1. If doesnt match or lower than required then 0.  
+Business clarification received on 26 November 2026 mail:  
+Project side number mentions the total seat capacity for that Managed space centre.  
+
+**Match Score Interpretation:**
+
+Managed Space Demand → Managed Space Project  
+
+1 → Project Total Number of Seats is greater than or equal to Demand Number of Seats.  
+0 → Project Total Number of Seats is less than Demand Number of Seats.  
+
+Office Lease Demand → Managed Space Project  
+
+Match Score interpretation pending Business clarification, as Office Demand does not capture Number of Seats according to the reviewed PR.  
+
+**Examples:**
+
+Example 1:  
+Managed Space Demand = 50 seats; Project = 100 seats → Match Score = 1.  
+
+Example 2:  
+Managed Space Demand = 50 seats; Project = 50 seats → Match Score = 1.  
+
+Example 3:  
+Managed Space Demand = 50 seats; Project = 49 seats → Match Score = 0.  
+
+Example 4:  
+Managed Space Demand = 50 seats; Project = 20 seats → Match Score = 0.  
+
+Example 5:  
+Office Lease Demand (Number of Seats not captured); Project = 100 seats → Match Score = Pending Business clarification.  
+
+**Pending Clarification:**
+
+\*\*Business Clarification:\*\*  
+
+How should the Number of Seats Match Score and its corresponding weight be handled when matching Office Lease Demands with Managed Space Projects, given that Office Demand does not capture Number of Seats?  
+
+\*\*Backend Clarifications:\*\*  
+
+1. Does `numberOfSeats` represent the total seat capacity of the Managed Space Centre?  
+
+2. How is the total seat capacity captured for mixed-use Projects containing Managed Space? No seat-related or capacity-related field was identified at any nesting level in the three examined mixed-use Project records.  
+
+**V2 Production Data Observations:**
+
+\*\*Demand:\*\*  
+
+- Office Demands: 4 (3 Lease, 1 Buy). No seat-related field identified in any of the four records.  
+- Managed Space Demands: 0. Number of Seats verification — N/A.  
+
+\*\*Project:\*\*  
+
+- Managed Space-only Projects: 97/97 (100%) contain positive integer values in `numberOfSeats`, ranging from 10 to 9,000.  
+- Mixed-use Projects containing Managed Space: 0/3 (0%). No seat-related or capacity-related field identified at any nesting level, including potential Managed Space-specific nested structures.  
+- Overall availability: 97/100 (97%) Projects containing Managed Space have positive integer `numberOfSeats` values.  
+
+###### Possession Needed
+| Demand field | M/O | Weight (%) | Effective Weight (%) | Project Field |
+|---|---|---|---|---|
+| Possession Needed | M | 5% | 5% | Property Available from |
+
+**Business Comments:**
+
+Both has same field outcomes, just the naming is different.  
+
+**Match Score Interpretation:**
+
+\*\*Proposed approach — Reuse the existing Demand–Property Possession scoring logic:\*\*  
+
+1 → Project Possession is in the same bucket as Demand Possession Needed or an earlier bucket.  
+
+0.8 → Project Possession is one bucket later than Demand Possession Needed.  
+
+0.5 → Project Possession is two buckets later than Demand Possession Needed.  
+
+0 → Project Possession is more than two buckets later than Demand Possession Needed.  
+
+Possession bucket order:  
+
+Immediate → Within 3 months → Within 6 months → Within 9 months → After 9 months.  
+
+Subject to Business confirmation.  
+
+**Examples:**
+
+Example 1:  
+Demand: Immediate  
+Project: Immediate  
+→ Match Score = 1  
+
+Example 2:  
+Demand: Within 3 months  
+Project: Immediate  
+→ Match Score = 1  
+
+Example 3:  
+Demand: Immediate  
+Project: Within 3 months  
+→ Match Score = 0.8  
+
+Example 4:  
+Demand: Immediate  
+Project: Within 6 months  
+→ Match Score = 0.5  
+
+Example 5:  
+Demand: Immediate  
+Project: Within 9 months  
+→ Match Score = 0  
+
+Example 6:  
+Demand: Within 9 months  
+Project: Immediate / Within 3 months / Within 6 months / Within 9 months  
+→ Match Score = 1  
+
+Example 7:  
+Demand: Within 9 months  
+Project: After 9 months  
+→ Match Score = 0.8  
+
+Note: These examples illustrate the complete proposed Possession scoring logic. Currently, only Immediate and Within 3 months are specified in the Managed Space Operator Project PR and observed in the examined Managed Space-only Project records.  
+
+**Pending Clarification:**
+
+ \*\*Business Clarification with Proposed Approach:\*\*  
+
+Can we apply the existing Demand–Property Possession scoring logic to Demand–Managed Space Project relevance?  
+
+\*\*Backend Clarification:\*\*  
+
+How is Possession captured for mixed-use Projects containing Managed Space? Neither `propertyAvailableFrom` nor `possessionDate` was identified in the three examined mixed-use Project records.  
+
+**V2 Production Data Observations:**
+
+\*\*Demand:\*\*  
+
+Office Demands: 4/4 (100%) contain `propertyAvailableFrom` as a non-empty string.  
+
+- `immediate`: 3  
+- `within_3_months`: 1  
+
+Office Lease Demands: 3/3 (100%).  
+
+- `immediate`: 2  
+- `within_3_months`: 1  
+
+Managed Space Demands: 0. Possession field verification — N/A.  
+
+\*\*Project:\*\*  
+
+Managed Space-only Projects: 97/97 (100%) contain both `propertyAvailableFrom` (string) and `possessionDate` (datetime).  
+
+`propertyAvailableFrom` value distribution:  
+
+- `immediate`: 90  
+- `within_3_months`: 7  
+
+Mixed-use Projects containing Managed Space: Neither Possession field was identified in any of the three examined records.  
+
+Overall availability of the identified Possession fields: 97/100 (97%) Projects containing Managed Space.  
+
+###### Cell comments on this tab (threaded comments in the export, 2 posts)
+
+**Thread on I3** (Asset Class — Pending Clarification):
+
+- **Himanshu Bhiwandkar, 2026-12-03:** How will the conversion work with demand in sft and seats? If the user put demand as office and selected also interested in managed spaces then we can show. But would want to understand how the above outcome would take place.
+- **Sithara Jerry, 2026-12-03 (reply):** The Carpet Area-to-Seats conversion is precisely the concern highlighted in my fifth point, which requires Business clarification.<br><br>I suggest either capturing the required Number of Seats when Office users indicate interest in Managed Space or excluding the Seats parameter from scoring and normalizing the remaining weights.<br><br>Please confirm which approach Business prefers.<br><br>Please also confirm the remaining points under Business Clarifications 1 and 2, as these are required to finalize the matching logic.
+
+#### Business rules extracted
+- **BR-REL-193** — Demand–Project relevance for Retail, F&B and Office Demands uses five Mandatory fields — Asset Class, Transaction Type, City, Location + OIL and Carpet Area — that share 100% equally (100/5 = 20% each). There are no Optional fields in this framework. _(§ tab 1, columns B–D)_
+- **BR-REL-194** — Project Asset Class match (Retail, F&B, Office Demands): a Project may contain a single Asset Class or multiple Asset Classes (Retail, F&B, Office and Managed Space). Demand Asset Class is present among the Project Asset Classes → Match Score = 1; not present → Match Score = 0, subject to Business-approved cross-Asset-Class matching exceptions. Office Demand + (Retail + F&B) Project → 0; Retail or F&B Demand + Office Project → 0. _(§ tab 1, Asset Class, Match Score Interpretation and Examples 1–17)_
+- **BR-REL-195** — Retail ↔ F&B cross-Asset-Class matching also applies to Demand–Project relevance (Business confirmed, 3 December 2026): Retail Demand + Project containing F&B → Match Score = 1; F&B Demand + Project containing Retail → Match Score = 1. The same scoring principles apply to both single-asset and multi-asset Projects. _(§ tab 1, Asset Class, Match Score Interpretation, Examples 21–28, Pending Clarification; comment thread I3)_
+- **BR-REL-196** — Managed Space in mixed-use Projects is pending (3 December 2026): Himanshu commented "Managed space projects wont be included with Retail and F&B or vice versa" and "Managed Space Centre should be treated seperately". Three Projects in the examined V2 production data contain all four Asset Classes. Until Business confirms whether Managed Space is a separate Project category, the existing examples and Match Scores are retained (tab 1 Examples 18–20 and 25–28; tab 2 Examples 6 and 7). Sithara's proposed permitted combinations (single: Retail, F&B, Office, Managed Space; multi: Retail + F&B, Retail + Office, F&B + Office, Retail + F&B + Office) await confirmation. _(§ tab 1, Asset Class, Examples note; tab 2, Asset Class, Examples note; comment thread H3)_
+- **BR-REL-197** — Project Transaction Type: purchase on Demand ↔ purchase on Project = 1; Demand Lease ↔ Project Lease = 1; purchase on Demand with Project Lease = 0; Demand Lease with purchase on Project = 0. PR representation: Demand Buy ↔ Project Sale = 1. The examined V2 production data stores `buy` and `lease` on both Demand and Project, so no Buy ↔ Sale conversion is required; "Sale" is the business/UI wording. _(§ tab 1, Transaction Type)_
+- **BR-REL-198** — Project City: Demand City exactly matches Project City → 1; otherwise 0 (Mumbai vs Navi Mumbai → 0). PAN_INDIA is not evaluated as a City and does not receive a City Match Score; the actual Demand and Project City are used. _(§ tab 1 and tab 2, City)_
+- **BR-REL-199** — Project Location score (all four Asset Classes; Business confirmation of 26 November 2026: the Location logic stays the same per Asset Class and Location + OIL applies to all four): Area = Location/Locality; hierarchy City → Location/Locality → Micro-location. Same Micro-location → 1; different Micro-location but same Location/Locality → 1; different Location/Locality but same City → air-distance-based score: ≤ 1 km → 0.8; > 1 km to ≤ 2 km → 0.7; > 2 km to ≤ 3 km → 0.6; > 3 km to ≤ 4 km → 0.5; > 4 km to ≤ 5 km → 0.3; > 5 km → 0. Different City → 0 and the Project should not match/showcase for that location. _(§ tab 1 and tab 2, Location + OIL, Business Comments and Match Score Interpretation)_
+- **BR-REL-200** — Project Location with Other Interested Locations: the Project Location is evaluated against the Demand Primary Location and each OIL using the same Location Match Score logic; Primary Location and OIL have equal priority; the highest Match Score across them is the single final Location Match Score; OIL has no separate relevance weight. _(§ tab 1 and tab 2, Location + OIL, Match Score Interpretation, Examples 5–10)_
+- **BR-REL-201** — Project Carpet Area (Retail, F&B, Office): Demand Carpet Area is evaluated against the overall Project Carpet Area min–max range with a fixed tolerance: Lower Limit = Demand Carpet Area × 0.90, Upper Limit = Demand Carpet Area × 1.20. Match Score = 1 when Project Carpet Area Min ≤ Demand Upper Limit and Project Carpet Area Max ≥ Demand Lower Limit (full or partial overlap, including exact boundary matches); otherwise 0 for valid inputs. The same fixed variance applies irrespective of the Demand Carpet Area size; the Demand-area-based variance bands of Demand–Property relevance are not applicable. For multi-Asset-Class Projects the overall Project range is used, not Asset-Class-specific ranges (range-overlap approach confirmed by Business, November 26, 2026). _(§ tab 1, Carpet Area)_
+- **BR-REL-202** — Possession is not part of Retail, F&B and Office Demand–Project relevance in this version. On 3 December 2026 Himanshu said it can be added "with the similar logic of demand vs properties" if feasible; Sithara found the conversion technically feasible but asked Business for the final decision, listing what is needed first (confirm Ready to Move → Immediate; scoring for Under Construction Projects whose Possession month has passed; reuse of the Demand–Property Possession scoring with Possession Optional at 5% and the other five parameters at 19% each; Backend confirmation that Possession Date is compulsory for Under Construction Projects). Not decided. _(§ tab 1, row 8, Pending Clarification; comment thread I8)_
+- **BR-REL-203** — Managed Space Demand–Project framework: Asset Class, Transaction Type, City, Location + OIL and Number of seats share 95% equally (95/5 = 19% each); Possession Needed carries 5% (its M/O cell reads "M"). _(§ tab 2, columns B–D)_
+- **BR-REL-204** — Managed Space Project Asset Class: Managed Space Demand + Project containing Managed Space → 1; Office Lease Demand + Project containing Managed Space → 1; Retail Demand or F&B Demand + Managed Space-only Project → 0; Managed Space Demand + Project containing only Retail and/or F&B → 0. Office Buy Demands are not eligible for Managed Space relevance matching, as Managed Space supports only Lease transactions. Managed Space Demand + Project containing Office but not Managed Space is pending Business confirmation. _(§ tab 2, Asset Class, Match Score Interpretation and Examples)_
+- **BR-REL-205** — Managed Space Project Transaction Type: Demand Lease + Project Lease → 1; Demand Buy + Project Lease → 0. _(§ tab 2, Transaction Type)_
+- **BR-REL-206** — Managed Space Number of seats: Project Total Number of Seats ≥ Demand Number of Seats → 1; less → 0. The Project-side number is the total seat capacity of that Managed Space centre (Business clarification, 26 November 2026 mail). For an Office Lease Demand against a Managed Space Project the score and weight are pending, because Office Demand does not capture Number of Seats. _(§ tab 2, Number of seats)_
+- **BR-REL-207** — Managed Space Project Possession (proposed, subject to Business confirmation): reuse the Demand–Property logic — Project Possession in the same or an earlier bucket than Demand Possession Needed → 1; one bucket later → 0.8; two buckets later → 0.5; more than two buckets later → 0. Bucket order: Immediate → Within 3 months → Within 6 months → Within 9 months → After 9 months. _(§ tab 2, Possession Needed)_
+- **BR-REL-208** — Which framework applies when a Project has both Office and Managed Space (proposed by Sithara, pending Business): Office Lease Demand → Office-only Project or mixed-use Project containing Office and Managed Space: Office relevance framework; Managed Space Demand → Managed Space-only or mixed-use Project containing Managed Space: Managed Space relevance framework; Office Lease Demand → Managed Space-only Project: needs separate Business clarification. Himanshu (3 December 2026): if the user put the demand as office and also selected interest in managed spaces, then it can be shown; how square feet convert to seats is not settled. _(§ tab 2, Asset Class, Pending Clarification; comment thread I3)_
+
+#### Open questions / ambiguities in this doc
+- Managed Space as a separate Project category: not confirmed (BR-REL-196). Three production Projects hold all four Asset Classes.
+- Possession for Retail, F&B and Office Project relevance: asked, not decided (BR-REL-202). If added, the 20% weights would change to 19% × 5 + 5%.
+- Managed Space Demand against a Project that has Office but no Managed Space: Match Score "?" (BR-REL-204).
+- Office Lease Demand against a Managed Space Project: the Number of seats score and weight are undefined; Sithara suggests either capturing seats when an Office user shows interest in Managed Space, or leaving Seats out and normalising the other weights (BR-REL-206, 208).
+- Managed Space Possession logic is "Subject to Business confirmation" (BR-REL-207). Its M/O cell says "M" although its weight is the 5% the Property sheets give to Optional fields.
+- Backend questions still open: whether `unitSizeRangeSqft.min` / `.max` are the Carpet Area range (150 of 171 Projects have the field); a parent-Locality field or method; missing coordinates for Demand Primary Locations and OIL; whether `numberOfSeats` is the centre's total capacity; how seats and Possession are stored for mixed-use Projects that contain Managed Space (not found in the three examined records).
+- Data limits noted in the sheet: no Managed Space Demand exists in the examined data (0 records); only 4 Office Demands; Projects with Retail, F&B or Office are in three Cities only (Bengaluru 169, Indore 1, Mumbai 1).
+
+---
+### KeyDemand V2 ML – Field-wise Backend & Business Clarification Register— all 15 relevance fields  [AUTHORITATIVE]
+**Source:** Google Doc · ID `1YY52EeUbJVdLT-uo_bAbVq5glJwCZcTBBdpZbfOC5TY` · owner sithara.j@futuristglobal.com · created 2026-11-17, modified 2026-11-24 · sections read: all (15 field sections and the closing "PROJECT" section) · comments read: 25 (Keydemand Developer and Sithara Jerry, 2026-11-19 and 2026-11-20) · 1 image not readable · read coverage: 100% of text · added 2026-12-04 (docx export)
+
+**Status note:** This is the question-and-answer log behind the 17–20 Nov 2026 additions to the *Business Approval* sheet and the tracker. For each of the 15 relevance fields it lists the questions put to Backend and Business, Sathish's answers (17 Nov), Himanshu's answers (18–20 Nov) and a one-line data summary per asset class. Its last section records the first Business answers on Demand–Project relevance (20 Nov), which the *V2 – Demand-Project Relevance Logic v1.0* sheet then develops. It is AUTHORITATIVE for the wording of those answers; the scores themselves are in the two sheets. Comments posted as "Keydemand Developer" are addressed as Himanshu in the replies.
+
+Notes on transcription: headings and lists follow the document. `[c0]` … `[c24]` mark where a comment is anchored; the comments are listed at the end. The "Business update – November 20, 2026" paragraph is repeated in the document under Floor, Frontage and Store Type and is kept each time. Answers typed straight after a question in the last section ("Five fileds", "Separate ones", "yes,yes", "see below") are kept as written.
+
+#### Content
+
+##### Field-wise clarification register — all 15 relevance fields
+
+###### 1. Asset Class
+
+Applies to: Retail, Office, F&B, Managed Space.  
+Backend  
+- Question: Confirm that eligibility filtering preserves permitted Retail ↔ F&B cross-matches instead of excluding all different-asset-class pairs.
+- Question: for Stage-1 labelled-data generation, will Backend identify eligible Demand–Property pairs based on Asset Class, including permitted Retail–F&B cross-matches, and provide those pairs to ML?
+
+Backend — Sathish (November 17)  
+- Answer: Backend will filter candidate pairs by Asset Class before passing them to ML.
+- Answer: Permitted Retail ↔ F&B cross-matching must be preserved.
+- Sathish suggested exploring one model per Asset Class for both Property and Project relevance.
+
+Business  
+- Question: Confirm the weights of the eight common fields for Retail Demand → F&B Property and F&B Demand → Retail Property, separately. [c0][c1][c2][c3]
+
+Business clarification – November 20, 2026 (Himanshu):  
+For Retail ↔ F&B cross-matching, confirmed equal weightage across the applicable relevance fields, calculated as 100% divided by the total number of applicable fields.  
+
+Asset-wise: Retail has 899 Demands and 406 Properties; Office 4 and 53; F&B 39 and 0; Managed Space 0 and 3. Only F&B Demand → Retail Property has both sides available for current cross-asset investigation.  
+
+###### 2. Transaction Type
+
+Applies to: All four asset classes.  
+Backend  
+- Question: Can you confirm whether Backend will filter Demand–Property pairs based on matching Transaction Types (lease–lease or buy–buy) before passing them to ML?
+
+Backend — Sathish(November 17)  
+- Answer: Backend will filter candidates by Transaction Type before ML scoring.
+
+Business: No new scoring question identified.  
+Asset-wise: Retail has 899 Lease Demands; Office has 3 Lease and 1 Buy Demand; F&B has 39 Lease Demands; Managed Space has no Demands and 3 Lease Properties. Buy-scenario coverage is limited.  
+
+###### 3. City
+
+Applies to: All four asset classes.  
+Backend  
+- Question:  for Stage-1 labelled-data generation, will Backend identify same-city Demand–Property pairs, exclude different-city pairs, and provide the filtered pairs to ML?”
+
+Backend — Sathish(November 17)  
+- Answer:Backend will filter candidate pairs by City before ML scoring.
+
+Business: None required.  
+Asset-wise: City is populated for every available Demand and Property. Actual same-city pair coverage still needs checking; F&B same-class and Managed Space pair coverage are N/A with the current records.  
+
+###### 4. Primary Location
+
+Applies to: All four asset classes.  
+Backend  
+- Question: How will Backend identify the same parent Locality, even when stored locality strings differ?
+
+For example:  
+- Demand: Indiranagar
+- Property: 100 Feet Road, Indiranagar
+- Calculated air distance: 1.5 km
+
+If both belong to the same parent Locality (Indiranagar), the correct Match Score is 1. However, if ML receives only the distance and treats them as different Localities, it may assign 0.7 based on the 1–2 km distance band.  
+- Question:  How will Backend provide applicable air distances and comparison results for Stage-1?
+- Question:  What status will be returned when a distance cannot be calculated?
+- Question:  Confirm alignment of pre-ML filtering with the proposed 5 km Location scoring range rather than an older 3 km restriction.
+
+Backend — Sathish(November 17)  
+- Answer: Backend can provide locality comparison information, same-parent-locality indicators and air distances.
+- Answer: The exact input structure will be discussed separately.
+
+Business: No new Location scoring question identified.  
+Business — November 18: Confirmed  
+- Answer: Himanshu confirmed that V2 ML Location scoring should retain the 5 km range.
+
+Asset-wise: Retail has 4 Demands and 8 Properties missing coordinates; Office has 8 Properties missing coordinates; F&B Demands and Managed Space Properties have coordinates, but their opposite same-class sides are unavailable. Missing coordinates do not automatically mean an ineligible pair.  
+
+###### 5. Other Interested Locations (OIL)
+
+Applies to: All four asset classes where Demand records exist.  
+Backend  
+- Question:  OIL coordinates:The OIL entries in the V2 production data do not contain coordinates. How will Backend identify their locations and calculate the air distance to each Property?
+- Question: Multiple locations: When a Demand has a Primary Location and multiple OIL entries, will Backend compare each location with the Property and send all the comparison results to ML so that ML can select the highest Location Match Score?
+- Question: Missing distances: If Backend cannot calculate the distance for a Primary Location or OIL entry, what information or missing-distance status will it send to ML?”
+
+Backend — Sathish(November 17)  
+- Answer: ML could calculate air distances from coordinates when available.
+- Answer: Sathish offered to populate missing OIL coordinates if requested.
+- Answer: Backend could provide distances if ML cannot calculate them independently.
+- Answer: He suggested calculating distances from available coordinates without Google APIs, if possible.
+
+Business: No additional question identified  
+Asset-wise: Retail: 21 Demands with nonempty OIL; Office: 1; F&B: 0; Managed Space: N/A. Empty OIL lists are not automatically data errors.  
+Proposed Backend-to-ML Input Structure (For Technical Discussion Only)  
+
+```
+# Example structure for technical discussion
+location_input = {
+    "same_city": True,
+
+    "primary_location": {
+        "same_parent_locality": False,
+        "distance_km": 2.4,
+        "distance_status": "available"
+    },
+
+    "other_interested_locations": [
+        {
+            "same_parent_locality": True,
+            "distance_km": 1.2,
+            "distance_status": "available"
+        },
+        {
+            "same_parent_locality": False,
+            "distance_km": None,
+            "distance_status": "missing"
+        }
+    ]
+}
+```
+
+This is an illustrative structure.  
+6. Possession  
+Applies to: All four asset classes.  
+Backend  
+- Question: will Backend pass the Demand and Property propertyAvailableFrom values to ML as stored in MongoDB?”
+- 2. ML — Proposed Implementation
+
+Question: If Backend passes the original Demand and Property propertyAvailableFrom category values, ML can use a Python dictionary to compare their positions and apply the proposed V2 Business Possession scoring rules.  
+Example — Python category comparison:  
+
+```
+possession_order =
+{
+"immediate": 0,
+"within_3_months": 1,
+"within_6_months": 2,
+"within_9_months": 3,
+"after_9_months": 4
+}
+demand = "within_3_months"
+property_value = "immediate"
+difference = (possession_order[property_value] -possession_order[demand])
+# difference = -1:
+# Property is available one category earlier than Demand
+```
+
+- Note: The calculated difference is used to determine the Possession Match Score according to the proposed V2 Business scoring rules
+
+Possession — Additional check (only if needed)  
+If future data contains missing propertyAvailableFrom values, first confirm with Backend whether such records are allowed. If they are allowed and the proposed V2 rules do not define their treatment, seek Business clarification.  
+Backend — Sathish(November 17)  
+- Answer: ML can convert stored Possession categories in its mapping layer.
+- Answer: Missing-value scoring should be clarified with Business.
+
+Current Business clarification: None required.  
+Business — November 18: Confirmed  
+- Answer : Himanshu stated that compulsory input  fields must be completed before submission or publication. Possession  compulsory input  field for property.   If a mandatory Possession value is missing, the record should not proceed to relevance matching. If such a record is published because of a technical error, it should not receive relevance.
+
+Asset-wise: All available records contain valid categories. Retail and F&B Demands are entirely Immediate; Office has very few Demands; Managed Space has no Demands. The main current concern is data diversity, not field conversion.  
+
+###### 7. Carpet Area
+
+Applies to: Retail, Office, F&B and Retail–F&B cross-matching. Managed Space: N/A.  
+Backend  
+- Question: Confirm whether a fallback is required if Demand carpetArea is missing.
+- Question: If required, confirm the exact fallback field and order. carpetAreaRange.min was suggested, not finalized.
+- Question: Confirm how missing compulsory Property carpetArea would be handled.
+
+Backend — Sathish(November 17)  
+- Answer: Confirmed the measurement is square feet.
+- Answer: A Demand fallback using carpetAreaRange.min was suggested but not finalized.
+- Answer: Missing Property Carpet Area treatment should be clarified with Business.
+
+Business  
+- If a Property with missing Carpet Area can reach scoring, what Match Score or treatment applies?  
+Business — November 18: Confirmed  
+- Answer: Himanshu stated that Property Carpet Area is a compulsory input field. A Property should not be published without it.  If a Property lacking compulsory Carpet Area is published because of a technical error, it should not match.
+
+Asset-wise: Retail and Office have valid values on both sides; F&B has valid Demand values but no F&B Properties. No missing Carpet Area was found in applicable records, so this is a hypothetical handling question rather than a current data blocker.  
+
+###### 8. Fit-outs
+
+Applies to: Retail, Office, F&B. Managed Space: N/A. Excluded from Retail–F&B cross-matching.  
+Backend  
+- Question: Retail/F&B: Will Backend pass missing Fitouts values separately from False? This matters because the proposed V2 rules treat missing Fitouts differently from an explicit False.
+
+Backend — Sathish  
+- Answer: Acknowledged missing data and limited diversity.
+- Answer: Missing values must remain distinguishable from explicit False.
+
+Business  
+- No new clarification required based on the observed production data.  
+Business — November 18  
+- Answer: Himanshu confirmed that Fit-outs is optional.
+- Answer: Missing optional Fit-outs information will not independently prevent the overall relevance calculation under the applicable rules.
+- Answer: He suggested that KeyDemand's internal team could populate genuine Fit-outs information for Property listings where available.(for diversity)
+
+Asset-wise: Retail has substantial missing Demand Fit-outs (861/899) and 88 missing Property values; Office has 1 missing Demand value but all 53 Properties populated; F&B has 17 missing Demand values and no Properties. The documented exclusion rules cover the observed Retail/F&B missing scenarios.  
+
+###### 9. Floor
+
+Applies to: Retail and F&B, including cross-matching. Office and Managed Space: N/A.  
+Backend  
+- Question: Confirm handling of the 12 Retail Property Floor values outside the documented selection categories: 4th_floor, 5th_floor, above_5th_floor and lower_ground.
+- Question: Confirm handling of two Retail Demands containing both High Street and Mall Store Types.
+- Question: Confirm whether the exceptional records should be flagged, corrected or excluded from Stage-1.
+- Question: Confirm whether Backend or the ML wrapper performs Floor-related conversions.
+
+Backend — Sathish  
+- Answer: Unexpected Floor values may originate from migrated V1 records.
+- Answer: Sathish suggested mapping usable values or excluding exceptional records, subject to confirmation.
+
+Business — November 18  
+Answer: Himanshu requested the affected Property IDs for these unexpected values:  
+
+```
+4th_floor
+5th_floor
+above_5th_floor
+lower_ground
+```
+
+He agreed that these records could be excluded from matching pending correction and said the team would review and rectify them.  
+Mapping upper floors to Above 3rd Floor was discussed as an alternative, but no final mapping policy was selected. Lower Ground mapping also remains undecided.  
+Business  
+- Question:  When Demand Floor = Ground and Demand Store Type = Any, which Floor rule applies?[c4][c5][c6]
+
+\*Business clarification – November 20, 2026 (Himanshu):\*  
+When Demand Store Type = Any, the Store Type-dependent Floor rules do not apply.  
+- Demand Floor = Ground: Property Ground scores 1; all other Property floors score 0.  
+- Demand Floor = Any: All available Property floors score 1.  
+Business  
+- Question: What is the treatment if Property Floor is missing?[c7][c8][c9][c10][c11]
+
+\*Business clarification – November 19, 2026 (Himanshu):\*  
+Floor is a compulsory input for Retail and F&B  Properties. For Office, Floor is not a relevance-scoring field, so missing Floor values do not affect Office relevance scoring.  
+
+Asset-wise: Retail has the exceptional values and one missing Property Floor. All 39 F&B Demands specify Ground, with no F&B Properties.  
+\*Business update – November 20, 2026 (Himanshu):\*  
+- \*Floor:\* Fourth/Fifth Floor values were mapped to Above Third Floor, and Lower Ground was mapped to Ground.  
+- \*Frontage:\* The record containing the 500 ft frontage value was deleted.  
+- \*Store Type:\* Himanshu confirmed that the affected Demand had only High Street selected, although the earlier data extract showed both High Street and Mall. He advised obtaining a fresh production data extract from Sathish, which should reflect only High Street.  
+The updated values will be verified against the latest V2 production data. If the Store Type discrepancy persists, it will be reported to Himanshu.  
+
+###### 10. Ceiling Height
+
+Applies to: Retail and F&B, including cross-matching. Office and Managed Space: N/A.  
+Backend  
+- Question: Confirm that values are consistently stored in feet and decimals are preserved.
+
+Backend — Sathish  
+- Answer :Suggested checking the V2 form to confirm the measurement unit. Decimal scoring and missing-value treatment remain Business questions.
+
+Business —  
+- Question: Which lower-tolerance band applies to decimal Demand values such as 14.5 ft and 20.5 ft?
+
+Business Decision (November 18)  
+Answer : Himanshu confirmed that decimal Ceiling Height values should be rounded to the nearest whole foot:  
+- Decimal part below .5 → round down.
+- Decimal part .5 and above → round up.
+
+For example:  
+
+| Original value | Converted value |
+|---|---|
+| 14.4 ft | 14 ft |
+| 14.5 ft | 15 ft |
+| 20.4 ft | 20 ft |
+| 20.5 ft | 21 ft |
+| 20.6 ft | 21 ft[c12][c13] |
+
+Business  
+- Question:  If Demand specifies Ceiling Height but Property Ceiling Height is missing, what treatment applies?
+
+Answer: Ceiling Height is a compulsory  input for both Demand and Property.  
+Asset-wise: Retail has 201 missing Demand values; F&B has 1; all 406 Retail Properties have values. There is no current Property-side missing example.  
+- Answer: Himanshu also stated that Ceiling Height is compulsory  input  on both sides and said the team had updated historical records with missing heights.
+
+###### 11. Frontage
+
+Applies to: Retail and F&B same-class scoring. Excluded from Retail–F&B cross-matching. Office and Managed Space: N/A.  
+Backend —  
+- Question: Verify the unusually high 500 ft Retail Property Frontage value against its source.
+- Question: Confirm that Demand and Property values are consistently measured in feet.
+
+Backend — Sathish  
+- Answer: Suggested retaining available data, including the 500 ft value, rather than automatically excluding outliers.
+
+Business — November 18  
+- Answer: Himanshu requested the Property ID containing the 500 ft Frontage value. He could not confirm whether it was valid without reviewing the actual record.
+
+Business: No new scoring question identified.  
+Asset-wise: Retail Demand maximum is 30 ft; F&B Demand maximum is 20 ft; Retail Property maximum is 500 ft. The eight decimal Retail Property values are all 15.6 ft and passed numeric checks.  
+\*Business update – November 20, 2026 (Himanshu):\*  
+- \*Floor:\* Fourth/Fifth Floor values were mapped to Above Third Floor, and Lower Ground was mapped to Ground.  
+- \*Frontage:\* The record containing the 500 ft frontage value was deleted.  
+- \*Store Type:\* Himanshu confirmed that the affected Demand had only High Street selected, although the earlier data extract showed both High Street and Mall. He advised obtaining a fresh production data extract from Sathish, which should reflect only High Street.  
+
+The updated values will be verified against the latest V2 production data. If the Store Type discrepancy persists, it will be reported to Himanshu.  
+
+###### 12. Store Type
+
+Applies to: Retail, F&B and their cross-matching. Office and Managed Space: N/A.  
+Backend  
+- Question: MongoDB stores storeType as an array, even when only one option is selected, such as ['high_street']. Will Backend convert these one-value arrays into single values before passing them to ML, or should the ML wrapper handle this conversion?”
+- Question: Two Retail Demand records contain both high_street and mall in storeType, although Store Type is expected to be single-select. How should these records be handled for Stage-1 labelled-data generation, considering that Floor scoring also depends on Demand Store Type?
+
+Backend — Sathish  
+- Answer: The ML wrapper can handle array-to-scalar conversion.
+- Answer: Sathish suggested retaining both High Street and Mall in the two multi-value Demand records.
+
+Business — November 18  
+- Answer: Himanshu requested the two Retail Demand IDs containing both high_street and mall, so the team could review and rectify them. He did not approve a new scoring rule for multi-value Store Type.[c14][c15][c16][c17][c18][c19]
+
+\*Business update – November 20, 2026 (Himanshu):\*  
+- \*Floor:\* Fourth/Fifth Floor values were mapped to Above Third Floor, and Lower Ground was mapped to Ground.  
+- \*Frontage:\* The record containing the 500 ft frontage value was deleted.  
+- \*Store Type:\* Himanshu confirmed that the affected Demand had only High Street selected, although the earlier data extract showed both High Street and Mall. He advised obtaining a fresh production data extract from Sathish, which should reflect only High Street.  
+
+The updated values will be verified against the latest V2 production data. If the Store Type discrepancy persists, it will be reported to Himanshu.  
+
+Business  
+- Question: If Demand specifies Store Type but Property Store Type is missing, what treatment applies? [c20][c21]
+
+Business clarification – November 19, 2026 (Himanshu):  
+Store Type is a compulsory input for both Demand and Property,  
+Asset-wise: Retail has 2 multi-value Demands; F&B Demands are single-value; Retail Properties are single-value but only 5 are Mall. F&B Properties: N/A.  
+
+###### 13. Cooking Type / Gas Connection
+
+Applies to: F&B same-class scoring. Retail, Office, Managed Space and Retail–F&B cross-matching: N/A.  
+Backend  
+- Question: Confirm the intended Property-side Cooking Type field and representation when F&B Properties become available.
+- Question: does cookingTypes: [] mean the user has not selected any Cooking Type?”
+- Question: When Cooking Type values become available, should Backend convert a single-value list into a string before passing it to ML, or should I handle this in the MongoDB-to-ML wrapper?
+- Question:If a record contains multiple selections or an unexpected value, how should we handle it before relevance scoring?
+
+Backend — Sathish  
+- Answer: Suggested missing values may be associated with migrated records; fresh V2 data should be checked.
+
+Business — Not required unless Backend identifies a different meaning for the empty list or the proposed rules do not cover it.  
+Business — November 18  
+- Answer: Himanshu confirmed that Cooking Type is optional and said the empty values may be because users have not provided the information.
+
+Asset-wise: All 39 F&B Demands have cookingTypes: []; there are no F&B Properties. The additional Retail Property check found cookingTypes absent in all 406 records, but this does not establish a Retail scoring requirement.  
+
+###### 14. Non-Veg Served / Allowed
+
+Applies to: F&B same-class scoring. Retail, Office, Managed Space and Retail–F&B cross-matching: N/A.  
+Backend  
+- Question: the expected MongoDB fields are nonVegServed for F&B Demand and nonVegAllowed for F&B Property, but these fields could not be verified in the examined production data. Can you confirm the actual MongoDB field names used for both?
+
+Backend — Sathish  
+- Answer: Suggested checking migrated versus fresh V2 records and obtaining the missing information.
+
+Business — November 18  
+- Answer: Himanshu confirmed that Non-Veg information is optional and acknowledged the missing data.
+
+Business: No new question needed for the documented optional-field rules unless Backend identifies a different data representation or an uncovered scoring scenario.  
+Asset-wise: The expected field is absent in all 39 F&B Demands; there are no F&B Properties. nonVegAllowed is also absent in all 406 Retail Properties. No real Non-Veg comparisons can currently be verified.  
+
+###### 15. Number of Seats
+
+Applies to: Managed Space only. Retail, Office and F&B: N/A.  
+Backend  
+- Question: For Managed Space, which MongoDB fields contain the Demand minimum seat requirement and the Property total number of seats? The expected Property field numberOfSeats was not found in any of the three existing Managed Space Properties
+- Question: Confirm whether the minimum 20-seat form validation is enforced during Demand creation.
+- Question: Confirm how missing mandatory seat counts are handled before scoring.
+
+Backend — Sathish  
+- Answer: Suggested keeping the 20-seat validation in ML as well as Backend, to accommodate future changes.
+
+Business  
+- Question: If a Managed Space Property without a seat count can reach scoring, should the score be 0 or should another treatment apply?
+
+Business — November 18: Confirmed  
+- Answer: Himanshu clarified that Managed Space Demands are intended to match Managed Space Projects, not Managed Space Properties.
+- Answer: He also confirmed the minimum 20-seat input requirement. Himanshu and Pradeepa stated that Backend already handles this validation.
+
+Asset-wise: Managed Space has 0 Demands and 3 Properties. All three lack the expected scoring field, so real Stage-1 pair generation and Stage-2 training are blocked in the recorded snapshot.  
+Backend — Sathish  
+- Answer: Insufficient data: Sathish  said the team may need to proceed with available data initially and retrain later as more data accumulates.
+- Answer: Limited diversity:  Sathish  recognized that even populated fields may not contain enough different values for training.
+- Answer: Future behavioural data: Sathish  expects ML to become more useful as historical usage and behavioural data become available.
+- Answer: Rule changes: Sathish recommended keeping changeable business rules outside the trained model where practical, so that every rule change does not require retraining.
+
+###### PROJECT : V2 ML – Common Model Feasibility for Demand–Property and Demand–Project Relevance
+
+Business  
+During yesterday's technical discussion, Sathish suggested exploring one ML model per Asset Class for both Demand–Property and Demand–Project relevance.  
+[Image]  
+If the scoring fields, weights and rules are the same, a common model may be feasible. If they differ, we would need to assess whether one model can support both scoring approaches, considering input availability, labelled-data coverage and validation.  
+I compared the two relevance documents and identified a few differences that require Business clarification.  
+Points for discussion and decision:  
+- Question: Relevance fields: The Project sheet lists five fields, while Property relevance includes additional Asset Class-specific fields. Should Projects use only these five fields or the same applicable fields as Properties?Five fileds
+- Question: Weights and final score: Project weights are blank. Should Projects use the same Asset Class-specific weights and final-score calculation as Properties, or separate ones?Separate ones
+- Question: Location/OIL: The Project sheet excludes OIL. Should Projects consider only Primary Location? Should the same locality and distance-based scoring rules apply?yes,yes
+- Question: Carpet Area: The Project sheet uses a minimum–maximum unit-size range with 10% lower and 20% upper tolerance. How should this tolerance be calculated, and what scores should apply for matches within the range, within tolerance and outside tolerance?see below
+- Question:Mixed-use Projects: For Projects containing multiple Asset Classes, please confirm that Carpet Area matching should use the unit-size range applicable to the Demand's Asset Class. For example, if a customer requires a 1,500 sq. ft. Retail shop in a Project containing Retail and Office spaces, the comparison should use the Retail unit-size range, not the Project's overall unit-size range. Is this the intended Business rule?[c22][c23][c24]see below
+
+\*Business clarification – November 20, 2026 (Himanshu):\*  
+
+Confirmed that Demand–Project relevance uses five fields  
+For mixed-use Projects, Carpet Area matching considers the Project's overall minimum–maximum area range, rather than separate asset-class-specific areas.  
+Himanshu also confirmed that the Carpet Area matching logic differs from Demand–Property because Projects use minimum and maximum area values.  
+These clarifications will help finalize the Demand–Project relevance requirements and allow us to assess the appropriate ML model approach.  
+
+**Comments in the document (25):**
+
+- **[c4] Keydemand Developer, 2026-11-19:** Here no store or floor logic would be applied, it would be normal matching as per the requirement and both storetype would  be in relevancy
+- **[c5] Sithara Jerry, 2026-11-19:** My suggested interpretation is that Demand Store Type = Any accepts both Highstreet and Mall Properties, while Floor scoring follows the rule applicable to the Property’s Store Type. For example: - \*\*Demand:\*\* Floor = Ground, Store Type = Any - \*\*Property:\*\* Floor = 1st Floor, Store Type = Mall In this case: - \*\*Store Type score = 1\*\*, because Any accepts Mall. - \*\*Floor score:\*\* Apply the existing Mall Floor scoring rule to compare Demand Ground with Property 1st Floor. This seems consistent with the existing scoring rules. Please check and confirm whether this is the intended Business logic.
+- **[c6] Keydemand Developer, 2026-11-19:** In case of "Any" do not apply the floor score logic.
+- **[c7] Keydemand Developer, 2026-11-19:** Floor is a mandatory option from the property end in retail, for offices its not a mandatory outcome in property
+- **[c8] Sithara Jerry, 2026-11-19:** Thanks, Himanshu. Understood that Floor is a compulsory input for Retail Properties. For Office, Floor is not a relevance-scoring field, so missing Floor values do not affect Office relevance scoring.
+- **[c9] Sithara Jerry, 2026-11-19:** "Question: When Demand Floor = Ground and Demand Store Type = Any, which Floor rule applies? Pls check this Should we apply the Floor rule based on the Property’s Store Type—Highstreet or Mall? For example: Demand: Floor = Ground, Store Type = Any Property 1: Floor = Ground, Store Type = Highstreet Property 2: Floor = 1st Floor, Store Type = Mall Should Property 1 follow the Highstreet Floor scoring rule and Property 2 follow the Mall Floor scoring rule? When Demand Floor = Ground and Store Type = Any, I suggest applying the Floor scoring rule based on the Property’s Store Type (Highstreet or Mall). Please confirm if this is correct.
+- **[c10] Keydemand Developer, 2026-11-19:** In this case we do not apply the Store and Floor logic.
+- **[c11] Sithara Jerry, 2026-11-20:** \*\*Business clarification – November 20, 2026 (Himanshu):\*\* When Demand Store Type = Any, the Store Type-dependent Floor rules do not apply. - Demand Floor = Ground: Property Ground scores 1; all other Property floors score 0. - Demand Floor = Any: All available Property floors score 1.
+- **[c22] Keydemand Developer, 2026-11-19:** Added ther project outcomes in this sheet. Also shared comments. <https://propvantageproptech-my.sharepoint.com/:x:/g/personal/himanshu_keydemand_in/IQDE7QLIF9t0QbaVoDwjX8p7AXLB4L9aP7ZZYpWUnQ7QijQ?e=obTQZ0> https://propvantageproptech-my.sharepoint.com/:x:/g/personal/himanshu_keydemand_in/IQDE7QLIF9t0QbaVoDwjX8p7AXLB4L9aP7ZZYpWUnQ7QijQ?e=obTQZ0
+- **[c23] Sithara Jerry, 2026-11-19:** Thanks, Himanshu, for sharing the Project relevance sheet. Based on the Project relevance sheet you shared now and the “KeyDemand V2 Relevance Logic – Business Approval” document submitted for final Business sign-off for Property relevance, the scoring fields and weights differ. Since customer behaviour data is not available for ML training, we are using Business-defined relevance scoring rules to generate labelled data in Stage-1 and train ML models in Stage-2. Based on this: 1. \*\*Stage-1 – Labelled-Data Generation:\*\* Project and Property scoring logic should be handled separately to generate labels using their respective Business-defined rules. 2. \*\*Stage-2 – ML Training:\*\* I propose initially assessing separate models for Project and Property relevance. Whether a common model is suitable can be evaluated later based on input compatibility, labelled-data coverage, data diversity and validation results. This is a preliminary ML approach, not a final model architecture decision. \*\*One pending Business clarification regarding mixed-use Projects:\*\* If a Project contains both Retail and Office units, and the Demand is for a 1,500 sq. ft. Retail shop, should Carpet Area matching use only the Retail unit-size range within that Project, rather than the overall Project unit-size range?
+- **[c24] Sithara Jerry, 2026-11-20:** \*\*Business clarification – November 20, 2026 (Himanshu):\*\* Confirmed that Demand–Project relevance uses five fields For mixed-use Projects, Carpet Area matching considers the Project's overall minimum–maximum area range, rather than separate asset-class-specific areas. Himanshu also confirmed that the Carpet Area matching logic differs from Demand–Property because Projects use minimum and maximum area values.
+- **[c0] Keydemand Developer, 2026-11-19:** Yes - In retail the store type is non-mandatory. So keeping it as an optional outcome while evaluating.
+- **[c1] Sithara Jerry, 2026-11-19:** Himanshu, That was not my question. I asked about Retail ↔ F&B cross-match weights. The eight relevance fields of Retail ↔ F&B care Asset Class, Transaction Type, City, Location + OIL, Carpet Area, Floor, Ceiling Height and Store Type. The existing same-asset-class weights differ: Retail: Seven mandatory fields share 80% equally—approximately 11.43% each. Store Type is optional with 5% weight. F&B: Eight mandatory fields, including Store Type, share 75% equally—9.375% each. Please confirm the weight for each of the eight cross-match fields for both Retail Demand → F&B Property and F&B Demand → Retail Property.
+- **[c2] Keydemand Developer, 2026-11-19:** Okay, fine with the weightage
+- **[c3] Sithara Jerry, 2026-11-20:** Business clarification – November 20, 2026 (Himanshu): For Retail ↔ F&B cross-matching, confirmed equal weightage across the applicable relevance fields, calculated as 100% divided by the total number of applicable fields.
+- **[c12] Keydemand Developer, 2026-11-19:** Confirmed
+- **[c13] Sithara Jerry, 2026-11-19:** Thanks for confirming. My doubt was specifically about values ending in .5, such as 14.5 ft—whether they should be rounded down to 14 ft or up to 15 ft. This is now clear.
+- **[c20] Keydemand Developer, 2026-11-19:** Its a mandatory outcome for demand and property, use case may have (Any) from demand side which can match property with Highstreet and Mall.
+- **[c21] Sithara Jerry, 2026-11-19:** Understood that Store Type is a compulsory input for both Demand and Property,
+- **[c14] Keydemand Developer, 2026-11-19:** Demand can have both as an option which indicates (Any) so if user has posted they are fine with Highstreet or Mall they can choose Any. In this scenario both the store type in the property field will be valid for the demand and scores would be given accordingly
+- **[c15] Sithara Jerry, 2026-11-19:** Thanks, Himanshu. My question was specifically about the two existing Retail Demand records where Store Type contains both `high_street` and `mall`, although the V2 Demand form is single-select (Highstreet, Mall or Any). For V2 scoring, should we treat these existing multi-value records as `Any`, so that both Highstreet and Mall Properties receive a Store Type score of 1?
+- **[c16] Keydemand Developer, 2026-11-19:** Do share the demand id for these demands, we will check and make the necessary changes.
+- **[c17] Sithara Jerry, 2026-11-19:** sure.
+- **[c18] Sithara Jerry, 2026-11-19:** Could you please clarify how the identified records were handled in tomorrow's discussion? Were the values corrected, the records removed, or any other changes made? This will help me verify the updated production data and ensure the correct records and values are used for Stage-1 labelled-data generation.
+- **[c19] Sithara Jerry, 2026-11-20:** \*\*Business update – November 20, 2026 (Himanshu):\*\* - \*\*Floor:\*\* Fourth/Fifth Floor values were mapped to Above Third Floor, and Lower Ground was mapped to Ground. - \*\*Frontage:\*\* The record containing the 500 ft frontage value was deleted. - \*\*Store Type:\*\* Himanshu confirmed that the affected Demand had only High Street selected, although the earlier data extract showed both High Street and Mall. He advised obtaining a fresh production data extract from Sathish, which should reflect only High Street. The updated values will be verified against the latest V2 production data. If the Store Type discrepancy persists, it will be reported to Himanshu.
+
+#### Business rules extracted
+- **BR-REL-209** — Floor by asset class (Himanshu, November 19, 2026): Floor is a compulsory input for Retail and F&B Properties. For Office, Floor is not a relevance-scoring field, so missing Floor values do not affect Office relevance scoring. _(§ 9. Floor; comments c7, c8)_
+- **BR-REL-210** — Compulsory input fields must be completed before submission or publication (Himanshu, November 18, 2026). If a compulsory value is missing, the record should not proceed to relevance matching; if such a record is published because of a technical error, it should not receive relevance. Stated for Possession and for Property Carpet Area. _(§ 6. Possession; § 7. Carpet Area)_
+- **BR-REL-211** — Store Type "Any": the V2 Demand form is single-select (Highstreet, Mall or Any). "Any" means the user is fine with Highstreet or Mall, so a Property with either Store Type is valid for that Demand and is scored accordingly; with "Any", the Store Type-dependent Floor logic is not applied (see BR-REL-187). No new scoring rule was approved for existing records that hold both high_street and mall; those records are to be reviewed and corrected in the data. In Retail, Store Type stays non-mandatory (Optional) for the weights. _(§ 12. Store Type; § 9. Floor; comments c0, c4, c6, c10, c14–c16, c20)_
+- **BR-REL-212** — Field applicability as listed in the register: Asset Class, Transaction Type, City, Primary Location, OIL and Possession apply to all four asset classes; Carpet Area to Retail, Office, F&B and Retail–F&B cross-matching (Managed Space N/A); Fit-outs to Retail, Office and F&B (excluded from Retail–F&B cross-matching); Floor and Ceiling Height to Retail and F&B including cross-matching; Frontage to Retail and F&B same-class scoring only; Store Type to Retail, F&B and their cross-matching; Cooking Type and Non-Veg to F&B same-class scoring only; Number of Seats to Managed Space only. _(§ "Applies to" line of each field section)_
+- **BR-REL-213** — ML approach (preliminary, not a final architecture decision): because customer behaviour data is not available, Business-defined relevance scoring rules are used to generate labelled data in Stage-1 and ML models are trained in Stage-2. Project and Property scoring are handled separately in Stage-1, and separate models are assessed first in Stage-2. Sathish suggested exploring one model per Asset Class for both Property and Project relevance, starting with the available data and retraining later, and keeping changeable business rules outside the trained model where practical so that a rule change does not need retraining. _(§ 1. Asset Class; § 15. Number of Seats, Backend answers; § PROJECT; comment c23)_
+- **BR-REL-214** — Demand–Project relevance, first Business answers (Himanshu, November 20, 2026): Projects use five relevance fields, with weights and final-score calculation separate from Properties. For mixed-use Projects, Carpet Area matching considers the Project's overall minimum–maximum area range, not separate asset-class-specific areas; the Carpet Area logic differs from Demand–Property because Projects use minimum and maximum area values. (The Location/OIL answer here is "yes,yes"; the 26 November confirmation that OIL is included is in BR-REL-199.) _(§ PROJECT; comments c22–c24)_
+- **BR-REL-215** — Fit-outs data: Himanshu suggested (November 18, 2026) that KeyDemand's internal team could populate genuine Fit-outs information for Property listings where available, to improve data diversity. _(§ 8. Fit-outs)_
+
+#### Open questions / ambiguities in this doc
+- Floor mapping: on 18 Nov "no final mapping policy was selected" for 4th_floor, 5th_floor, above_5th_floor and lower_ground; the 20 Nov update says the values were mapped in the data (Fourth/Fifth → Above Third Floor, Lower Ground → Ground). above_5th_floor is not named in the update.
+- Comment c0 answers a different question (it says Store Type is non-mandatory in Retail); the cross-match weight question was settled only by "Okay, fine with the weightage" (c2) and the 20 Nov clarification.
+- The "PROJECT" section's Location/OIL answer "yes,yes" would mean Projects consider only the Primary Location; the later Demand–Project sheet includes OIL (26 Nov).
+- Data limits: Managed Space has 0 Demands and 3 Properties without the expected seat field, so Stage-1 pair generation and Stage-2 training are blocked for it; F&B has 39 Demands and 0 Properties.
+
+---
+### KeyDemand V2 ML – Production Data-Readiness Analysis (Discussion Reference)  [AUTHORITATIVE]
+**Source:** Google Doc · ID `1QVEXd4Tb0zjFM1HCJJ9tHOSAjIo1FYSAiKiWKNRiMNs` · owner sithara.j@futuristglobal.com · created and modified 2026-11-18 · sections read: all (schema cross-check, 15 field sections, Demand–Project questions, data-availability discussion) · comments: none · charts and screenshots are images and are marked `[Image]` · read coverage: 100% of text · added 2026-12-04 (docx export)
+
+**Status note:** This is the analysis of V2 production data (942 Demands, 462 Properties) that was used as the discussion reference for the 17–18 Nov 2026 calls. For each relevance field it gives the MongoDB field, how many records have it, the observed values, the proposed scoring as understood at that date and the questions for Backend and Business. The answers to those questions are in the *Clarification Register* and the *Business Approval* sheet, which win where they differ. It is AUTHORITATIVE for the data facts and field mappings as of 2026-11-18; counts will change with the refreshed production data.
+
+Notes on transcription: headings, lists and tables follow the document. The "V2 PRODUCTION SCHEMA CROSS-CHECK" printout is kept as a code block.
+
+#### Content
+
+Field-by-field V2 production-data readiness across Retail, Office, F&B and Managed Space  
+
+###### [Image]
+
+###### [Image]
+
+Retail has the largest Demand and Property coverage. Other asset classes have limited or one-sided availability.  
+
+Verification: Is MongoDB field mappings documented in the PR-to-V2 Relevance Implementation Trackers available in the latest V2 production Demand and Property collections?  
+
+```
+V2 PRODUCTION SCHEMA CROSS-CHECK
+
+Demand records: 942
+Property records: 462
+
+PARAMETER: Asset Class
+----------------------------------------------------------------------
+Demand | assetClass | FOUND | 942/942 (100.00%) | Types: ['str']
+Property | assetClass | FOUND | 462/462 (100.00%) | Types: ['str']
+
+PARAMETER: Transaction Type
+----------------------------------------------------------------------
+Demand | transactionType | FOUND | 942/942 (100.00%) | Types: ['str']
+Property | transactionType | FOUND | 462/462 (100.00%) | Types: ['str']
+
+PARAMETER: City
+----------------------------------------------------------------------
+Demand | city | FOUND | 942/942 (100.00%) | Types: ['str']
+Property | city | FOUND | 462/462 (100.00%) | Types: ['str']
+
+PARAMETER: Primary Location
+----------------------------------------------------------------------
+Demand | locality | FOUND | 942/942 (100.00%) | Types: ['str']
+Property | locality | FOUND | 462/462 (100.00%) | Types: ['str']
+
+PARAMETER: Other Interested Locations
+----------------------------------------------------------------------
+Demand | otherInterestedLocations | FOUND | 942/942 (100.00%) | Types: ['list']
+Property: No corresponding field specified
+
+PARAMETER: Possession
+----------------------------------------------------------------------
+Demand | propertyAvailableFrom | FOUND | 942/942 (100.00%) | Types: ['str']
+Property | propertyAvailableFrom | FOUND | 462/462 (100.00%) | Types: ['str']
+
+PARAMETER: Carpet Area
+----------------------------------------------------------------------
+Demand | carpetArea | FOUND | 942/942 (100.00%) | Types: ['int']
+Property | carpetArea | FOUND | 459/462 (99.35%) | Types: ['int']
+
+PARAMETER: Fitouts
+----------------------------------------------------------------------
+Demand | fitOutStatus | FOUND | 3/942 (0.32%) | Types: ['str']
+Demand | fitoutsRequired | FOUND | 60/942 (6.37%) | Types: ['bool']
+Property | fitOutStatus | FOUND | 53/462 (11.47%) | Types: ['str']
+Property | fitoutsAvailable | FOUND | 318/462 (68.83%) | Types: ['bool']
+
+PARAMETER: Floor
+----------------------------------------------------------------------
+Demand | floorPreference | FOUND | 938/942 (99.58%) | Types: ['str']
+Property | floor | FOUND | 405/462 (87.66%) | Types: ['str']
+
+PARAMETER: Ceiling Height
+----------------------------------------------------------------------
+Demand | ceilingHeightMinFt | FOUND | 736/942 (78.13%) | Types: ['float', 'int']
+Property | ceilingHeightFt | FOUND | 406/462 (87.88%) | Types: ['float', 'int']
+
+PARAMETER: Frontage
+----------------------------------------------------------------------
+Demand | frontageMinFt | FOUND | 805/942 (85.46%) | Types: ['int']
+Property | frontageFt | FOUND | 406/462 (87.88%) | Types: ['float', 'int']
+
+PARAMETER: Store Type
+----------------------------------------------------------------------
+Demand | storeTypes | FOUND | 938/942 (99.58%) | Types: ['list']
+Property | storeType | FOUND | 406/462 (87.88%) | Types: ['list']
+
+PARAMETER: Cooking Type / Gas Connection
+----------------------------------------------------------------------
+Demand | cookingTypes | FOUND | 39/942 (4.14%) | Types: ['list']
+Demand | gasLineRequired | NOT FOUND | 0/942 (0.00%) | Types: []
+Property | cookingTypes | NOT FOUND | 0/462 (0.00%) | Types: []
+
+PARAMETER: Non-Veg Served
+----------------------------------------------------------------------
+Demand | nonVegServed | NOT FOUND | 0/942 (0.00%) | Types: []
+Property | nonVegAllowed | NOT FOUND | 0/462 (0.00%) | Types: []
+
+PARAMETER: Number of Seats
+----------------------------------------------------------------------
+Demand | numberOfSeatsMin | NOT FOUND | 0/942 (0.00%) | Types: []
+Demand | numberOfSeatsBucket | NOT FOUND | 0/942 (0.00%) | Types: []
+Property | numberOfSeats | NOT FOUND | 0/462 (0.00%) | Types: []
+Property | formats.availableSeats | NOT FOUND | 0/462 (0.00%) | Types: []
+Property | formats.totalSeats | FOUND | 3/462 (0.65%) | Types: ['int']
+```
+
+MongoDB representation  
+
+| Relevance field | Demand input | Property input |
+|---|---|---|
+| Asset Class | assetClass | assetClass |
+| Transaction Type | transactionType | transactionType |
+| City | city | city |
+| Location | locality, coordinates | locality, coordinates |
+| Other Interested Locations | otherInterestedLocations | N/A |
+| Possession | propertyAvailableFrom | propertyAvailableFrom |
+| Carpet Area | carpetArea | carpetArea |
+| Retail/F&B Fit-outs | fitoutsRequired | fitoutsAvailable |
+| Office Fit-outs | fitOutStatus | fitOutStatus |
+| Floor | floorPreference | floor |
+| Ceiling Height | ceilingHeightMinFt | ceilingHeightFt |
+| Frontage | frontageMinFt | frontageFt |
+| Store Type | storeTypes | storeType |
+| Cooking Type | cookingTypes | Unverified(0 F&B Properties) |
+| Non-Veg Served | Unconfirmed(39 Demands exist, but expected field not found) | Unverified(0 F&B Properties) |
+| Number of Seats | Unverified(0 Managed Demands) | Unconfirmed(3 Properties exist, but expected scoring field not found) |
+
+Demand records: 942  
+Property records: 462  
+
+##### Asset Class
+
+| Item | Verified finding |
+|---|---|
+| Demand field | assetClass |
+| Property field | assetClass |
+| Data type | String |
+| Availability | 942/942(100%) Demands, 462/462(100%) Properties |
+| Missing/null | None observed |
+| Stored values | retail, f-and-b, office, managed-space |
+
+[Image]  
+Retail has the largest Demand and Property coverage. Other asset classes have limited or one-sided availability.  
+
+Retail–F&B Cross-Asset Matching Considerations  
+
+###### current verified record availability:
+
+| Asset Class | Demand | Property |
+|---|---|---|
+| Retail | 899 | 406 |
+| F&B | 39 | 0 |
+
+- Therefore, the current dataset contains records for evaluating potential F&B Demand → Retail Property combinations.
+- Retail Demand → F&B Property combinations cannot currently be evaluated using same-class F&B Property records because no F&B Properties are available.
+
+Business clarification on asset class:((already emailed))  
+1. Retail ↔ F&B cross-match weights  
+The eight relevance fields are Asset Class, Transaction Type, City, Location + OIL, Carpet Area, Floor, Ceiling Height and Store Type.  
+The existing same-asset-class weights differ:  
+- Retail: Seven mandatory fields share 80% equally—approximately 11.43% each. Store Type is optional with 5% weight.
+- F&B: Eight mandatory fields, including Store Type, share 75% equally—9.375% each.
+
+Please confirm the weight for each of the eight cross-match fields for both Retail Demand → F&B Property and F&B Demand → Retail Property.  
+
+##### Asset Class — Stage-1 and Stage-2 Implications
+
+| Assessment | Finding |
+|---|---|
+| Stage-1 | assetClass is available for all Demand and Property records. During pair-level eligibility checks, the permitted Retail–F&B cross-matching directions must be considered, rather than excluding pairs solely because their Asset Classes differ. |
+| Stage-2 concern | We have not yet calculated how many eligible and usable Demand–Property pairs exist for each asset class. |
+
+We know the Asset Classes, but we do not yet know how many valid pairs are available for training in Retail, Office, F&B and Managed Space.  
+
+###### Transaction Type
+
+###### [Image][Image]
+
+[Image]  
+
+Findings  
+- transactionType is present as a string in all 942 Demand and 462 Property records, with no missing or null values.
+- Only two values were observed: lease and buy.
+- ‘Lease’ dominates the dataset (99.89% of Demands and 97.62% of Properties).
+- ‘Buy’ transactions have very limited coverage, particularly on the Demand side.
+
+Asset-Class-Wise Findings  
+- Retail: All 899 Demands are Lease. Of 406 Properties, 398 are Lease and 8 are Buy.
+- Office: Of 4 Demands, 3 are Lease and 1 is Buy. Of 53 Properties, 50 are Lease and 3 are Buy.
+- F&B: All 39 Demands are Lease. No F&B Properties are available.
+- Managed Space: No Demands are available. All 3 Properties are Lease.
+- No unexpected or missing Transaction Type values were observed in any asset class with available records.
+
+Business: No new scoring question identified.  
+
+###### 3. Stage-1 and Stage-2 Implications
+
+| Field | Stage-1 assessment | Stage-2 concern |
+|---|---|---|
+|  |  |  |
+| Transaction Type | transactionType is populated and consistently represented as lease or buy. Pair-level transaction compatibility must follow the confirmed Backend eligibility rules. | Lease dominates the dataset. Only 1 Buy Demand (Office) and 11 Buy Properties (8 Retail, 3 Office) are available, limiting Buy-scenario diversity for ML training and validation. |
+
+###### City and Location/OIL
+
+###### Recorded production-data findings
+
+| Field | Demand | Property |
+|---|---|---|
+| city | 942/942 | 462/462 |
+| locality | 942/942 | 462/462 |
+| Primary coordinates | 938/942 | 446/462 |
+| OIL array | 942/942 | N/A |
+| Populated OIL | 22 Demands, 24 entries | N/A |
+
+```
+City
+```
+
+- city is present as a string in all 942 Demand and 462 Property records, with no missing, null or blank values.
+- Demand records cover a wider range of cities than Property records.
+- Mumbai has the highest Demand count (261), while Chennai has the highest Property count (138).
+
+Location  
+- locality is present as a string in all 942 Demand and 462 Property records, with no missing, null or empty values.
+- Sample values show different levels of detail, ranging from locality names to longer address descriptions.
+- Direct string comparison may not reliably identify records belonging to the same locality when their stored values differ.
+
+Illustrative Example:  
+- Demand locality: Indiranagar
+
+```
+Property locality: 100 Feet Rd, 1st Stage, Indiranagar, Bengaluru, Karnataka
+```
+
+Both values may refer to the same broader locality, but their strings are different.  
+OIL  
+- otherInterestedLocations is present as an array in all 942 Demand records, with no missing or null values.
+- 920 Demands (97.66%) have empty OIL arrays; 22 Demands (2.34%) contain at least one OIL entry.
+  - The V2 OIL field is structurally available, but populated OIL data is limited
+- There are 24 OIL entries in total: 20 Demands contain one entry, and 2 Demands contain two entries.
+- All 24 entries contain city and locality as strings.
+- placeId is available in 11 of 24 entries; no coordinate fields were observed within the entries.
+
+OIL Usage by Asset Class  
+[Image]  
+Only 22 of 942 Demands (2.34%) contain nonempty OIL arrays  
+- Retail: 21 of 899 Demand
+- Office: 1 of 4 Demands
+- F&B: All 39 Demands have empty OIL arrays.
+- \*\*Managed Space:\*\* No Demand records are available, so OIL usage is N/A.
+
+###### Geographic Data and Coordinate Readiness
+
+###### Findings — Geographic Field Discovery
+
+- \*\*Primary Location Coordinates:\*\* `coordinates.lat` and `coordinates.lng` are present as floats in 938 Demands (99.58%) and 446 Properties (96.54%).
+- \*\*Google Place ID:\*\* `googlePlaceId` is present as a string in 402 Demands (42.68%) and 392 Properties (84.85%).
+- \*\*Other Interested Locations (OIL):\*\* All 942 Demands contain the `otherInterestedLocations` array, but only 22 Demands have populated entries (24 entries in total). All 24 entries contain `city` and `locality`; 11 contain `placeId`. No coordinate fields were identified within OIL entries.
+- - \*\*Additional Geographic Fields:\*\* `pincode` is present in 17 Demands and 451 Properties. `mapLink` is present in 15 Properties.
+
+[Image]  
+- Retail: 4 of 899 Demands and 8 of 406 Properties have missing/null Primary Location coordinates.
+- Office: All 4 Demands have valid coordinates, while 8 of 53 Properties have missing/null coordinates.
+- F&B: All 39 Demands have valid coordinates. Property-side assessment is N/A because no F&B Properties exist.
+- Managed Space: All 3 Properties have valid coordinates. Demand-side assessment is N/A because no Managed Space Demands exist.
+- No invalid coordinate values were detected in records with available coordinates under the basic numeric and range checks.
+- All available primary coordinates passed the notebook's basic numeric and geographic-range checks.
+- However, these checks do not prove that coordinates correspond to the correct City or Locality.
+- v2_geographic was empty and v2_cities contained 166 records.
+
+Business clarification on Location  
+Backend filtering – 3 km versus 5 km: Can we align Backend's pre-ML filtering with the September 18 Business-approved Location logic so that valid matches are not excluded by the existing 3 km restriction?  
+
+###### 2. Location — Stage-1 and Stage-2 Implications
+
+Keep one consolidated table, combining the useful details from both screenshots.  
+
+| Asset class | Stage-1 labelled-data requirements | Stage-2 ML concern |
+|---|---|---|
+| Retail | Obtain parent-Locality comparison results and applicable air distances from Backend for eligible Demand–Property pairs, including Primary Location and OIL. | Eligible pair coverage and Location-score diversity not yet verified |
+| Office | Obtain the same Location comparison results from Backend; only 4 Demands recorded. | Very limited Demand diversity |
+| F&B | Obtain Location comparison results from Backend for eligible Retail–F&B cross-match pairs, including Primary Location and OIL. | Cross-match pair coverage and geographic score diversity unknown |
+| Managed Space | No real Demand–Centre pairs currently available; Backend Location inputs cannot yet be assessed using real pairs. | No real pairs for training or validation |
+
+##### Possession
+
+###### 1. Verified production findings
+
+| Item | Demand | Property |
+|---|---|---|
+| MongoDB field | propertyAvailableFrom | propertyAvailableFrom |
+| Data type | String | String |
+| Populated records | 942/942(100%) | 462/462(100%) |
+| Missing, null or blank | 0 | 0 |
+| Unexpected categories | 0 | 0 |
+
+The stored values are categorical, not calendar dates.  
+
+The five observed categories are:  
+
+| Order | MongoDB value | Demand count | Property count |
+|---|---|---|---|
+| 1 | immediate | 941 | 319 |
+| 2 | within_3_months | 1 | 57 |
+| 3 | within_6_months | 0 | 32 |
+| 4 | within_9_months | 0 | 14 |
+| 5 | after_9_months | 0 | 40 |
+
+Important: Demand Possession has very little diversity. Almost every Demand requires immediate possession.  
+
+[Image]  
+[Image]  
+The important finding is that 941 of 942 Demands (99.89%) require immediate possession. This creates limited Demand-side variation for future ML training.  
+
+##### Business clarification on Possession
+
+Compulsory input and missing-value handling  
+The V2 Business Approval workbook identifies Possession as a compulsory input during both Demand and Property creation. The recorded production data contains valid Possession categories for all 942 Demands and 462 Properties.  
+The compulsory input is expected to be validated during application data capture. ML will use the received values to apply the proposed V2 scoring rules.  
+If a missing or unsupported value reaches ML, it should be identified rather than assigned an assumed Match Score. Any required scoring treatment can be clarified with Backend and Business.-SCORE?  
+
+###### 5. Stage-1 and Stage-2 implications
+
+| Asset class | Stage-1 Possession assessment | Stage-2 limitation |
+|---|---|---|
+| Retail | Values usable for proposed scoring | All 899 Demands are immediate;Limited Demand-side variation |
+| Office | Values usable for proposed scoring | Only 4 Demands; Very small Demand dataset |
+| F&B | Demand values usable; no F&B Properties | All 39 Demands are immediate; No F&B Properties; limited variation; cross-match coverage untested |
+| Managed Space | Field usable on 3 Properties; no Demand records | No Managed Space Demands |
+
+Possession mapping is verified, but the actual distribution of Possession match scores across eligible pairs has not been calculated.  
+
+##### Carpet Area
+
+###### 1. Verified MongoDB mapping
+
+| Item | Demand | Property |
+|---|---|---|
+| Primary field | carpetArea | carpetArea |
+| Data type | Integer | Integer |
+| Valid values | 942/942 | 459/459 applicable |
+| Missing/null/invalid | 0 | 0 |
+| Alternative field | carpetAreaRange.min/max | builtUpArea |
+
+- Carpet Area applies to Retail, Office and F&B, including permitted Retail–F&B cross-matching. It is N/A for Managed Space.
+- The notebook confirms that all 942 Demands satisfy: carpetArea = carpetAreaRange.min = carpetAreaRange.max
+- This establishes the observed single-value representation, not a general fallback rule.
+- carpetArea is available and contains valid positive numeric values for all applicable records.
+
+| Asset class | Demand | Property |
+|---|---|---|
+| Retail | 899/899 | 406/406 |
+| Office | 4/4 | 53/53 |
+| F&B | 39/39 | N/A — no F&B Properties |
+| Managed Space | N/A | N/A |
+
+For all 942 Demands, the notebook found:  
+
+```
+carpetArea = carpetAreaRange.min = carpetAreaRange.max
+```
+
+This means the examined Demand records contain single-value requirements, even though range fields are also stored.  
+
+Business Clarification — Carpet Area (Not yet emailed)  
+For Carpet Area, Sathish suggested using carpetAreaRange.min as a fallback if Demand carpetArea is missing. In the latest production-data analysis, all applicable Demand and Property records have valid carpetArea values. However, if Property carpetArea is missing, how should we handle the Match Score?  
+5. Stage-1 and Stage-2 implications  
+
+| Asset class | Stage-1 Carpet Area | Stage-2 consideration |
+|---|---|---|
+| Retail | Field and scoring inputs available | Check eligible-pair score distribution |
+| Office | Field available | Only 4 Demands; limited variation |
+| F&B | Demand field available:Retail cross-matching needs pair verification | Check eligible F&B–Retail Property pairs |
+| Managed Space | N/A | Not a scoring parameter |
+
+Field availability does not establish sufficient eligible pairs or label diversity for training.  
+
+##### Fit-outs
+
+###### 1. Verified MongoDB field mapping
+
+The notebook confirms two different Fit-outs representations.  
+
+| Asset class | Demand field | Property field |
+|---|---|---|
+| Retail | fitoutsRequired (Boolean) | fitoutsAvailable (Boolean) |
+| F&B | fitoutsRequired (Boolean) | N/A — no F&B Properties |
+| Office | fitOutStatus (String) | fitOutStatus (String) |
+| Managed Space | N/A | N/A |
+
+###### 2. Field availability and observed values
+
+Demand records  
+
+| Asset class | Available | Missing | Observed values |
+|---|---|---|---|
+| Retail | 38/899 (4.23%) | 861 | False: 38 |
+| F&B | 22/39 (56.41%) | 17 | True: 22 |
+| Office | 3/4 (75%) | 1 | furnished: 1, unfurnished: 2 |
+| Managed Space | N/A | N/A | N/A |
+
+Property records  
+
+| Asset class | Available | Missing | Observed values |
+|---|---|---|---|
+| Retail | 318/406 (78.33%) | 88 | False: 269, True: 49 |
+| F&B | N/A | N/A | No records |
+| Office | 53/53 (100%) | 0 | furnished: 25, unfurnished: 28 |
+| Managed Space | N/A | N/A | N/A |
+
+All populated values have the expected data types. No populated values were null or blank.  
+
+Observed values:  
+- Demand: furnished (1), unfurnished (2).
+- Property: furnished (25), unfurnished (28).
+- Developer/Landlord to do Fitout: not observed.
+
+##### Missing value scenario
+
+| Missing-value scenario | Retail | Office |
+|---|---|---|
+| Demand Fitouts missing | Exclude Fitouts from relevance calculation | Exclude Fitouts from relevance calculation |
+| Property Fitouts missing | Exclude Fitouts from relevance calculation, even if Demand provided a value | Property Fitouts is expected to be compulsory. No separate Match Score has been confirmed for a missing value |
+| Both Demand and Property missing | Exclude Fitouts | Exclude Fitouts, because Demand is missing |
+
+###### 6. Stage-1 and Stage-2 implications
+
+| Asset class | Stage-1 assessment | Stage-2 concern |
+|---|---|---|
+| Retail | Rules usable for populated pairs; many missing Demand values | Only 38 Demands specify Fit-outs, all False |
+| Office | Observed categories usable; one Demand missing | Only 3 populated Demands; Developer/Landlord category unobserved |
+| F&B | Demand representation usable; no dedicated F&B Properties | All 22 populated Demands are True; cross-match excludes Fit-outs |
+| Managed Space | N/A | N/A |
+
+We still need to assess eligible-pair coverage and whether the generated Fit-outs scores contain enough variation for Stage-2 training.  
+
+##### Floor
+
+###### 1. Verified MongoDB mapping
+
+| Asset class | Record | MongoDB field | Availability |
+|---|---|---|---|
+| Retail | Demand | floorPreference | 899/899 (100%) |
+| F&B | Demand | floorPreference | 39/39 (100%) |
+| Retail | Property | floor | 405/406 (99.75%) |
+| F&B | Property | — | N/A |
+| Office | Demand/Property | — | N/A |
+| Managed Space | Demand/Property | — | N/A |
+
+All populated Floor values are strings. One Retail Property is missing floor.  
+
+###### 2. Observed Floor Values
+
+Table 1 — Demand Floor Preferences  
+
+| Asset class | Ground | Any | Total Demands |
+|---|---|---|---|
+| Retail | 809 (90.0%) | 90 (10.0%) | 899 |
+| F&B | 39 (100%) | 0 (0%) | 39 |
+| Total | 848 | 90 | 938 |
+
+Table 2 — Retail Property Floor Values  
+
+| Stored value | Count |
+|---|---|
+| ground | 276 |
+| 1st_floor | 76 |
+| 2nd_floor | 16 |
+| upper_ground | 13 |
+| 3rd_floor | 11 |
+| 4th_floor | 6 |
+| above_5th_floor | 3 |
+| 5th_floor | 2 |
+| lower_ground | 1 |
+| above_3rd_floor | 1 |
+| Missing | 1 |
+| Total | 406 |
+
+Finding: The recorded Retail Property data contains more specific Floor values than the proposed Business scoring categories. Some stored values will need mapping clarification before applying Floor Match Scores.  
+[Image]  
+[Image]  
+
+###### 3. Floor Depends on Store Type
+
+Floor is a mandatory relevance field for Retail and F&B. Its Match Score depends on the Demand's Floor preference and Store Type.  
+
+| Record | MongoDB field | Stored representation |
+|---|---|---|
+| Retail/F&B Demand | floorPreference | String |
+| Retail/F&B Demand | storeTypes | List |
+| Retail Property | floor | String |
+| Retail Property | storeType | List |
+
+Recorded finding: Two Retail Demands contain both high_street and mall in their Store Type lists. All other observed Store Type lists contain one value. The proposed V2 rules use a single Store Type when determining the applicable Floor rule. Handling these two multi-value records requires clarification.  
+
+###### Floor — Business Clarification Questions
+
+1. Floor scoring when Demand Floor = Ground and Store Type = Any (Already emailed to Business)  
+Should we apply the Floor rule based on the Property's Store Type—High Street or Mall?  
+For example, if the Property is in a Mall on the 1st Floor, should the Floor Match Score be 1 under the Mall rule?  
+2. Floor — Missing Property Value(Not emailed)  
+The recorded V2 production data contains one Retail Property with a missing Floor value.  
+Question: If Property Floor is missing, should the Floor Match Score be 0, or should another rule apply?  
+
+3. Multiple Store Types in Retail Demand  
+The saved outputs identify two Retail Demands containing both high_street and mall. All other observed Store Type lists contain one value.  
+Since the proposed Floor scoring rules depend on the Demand's Store Type, how should Floor matching be handled when a Demand contains both High Street and Mall? As only two records are affected, can these be excluded from Stage-1 labelled-data generation?  
+4 .The recorded Retail Property data contains Floor values such as 4th_floor, 5th_floor, above_5th_floor and lower_ground.  
+These values do not directly correspond to all the Floor categories listed in the proposed V2 Business rules.  
+Question: How should these stored Property Floor values be mapped to the proposed V2 Floor scoring categories?  
+
+1. Property Floors above the 3rd Floor  
+The production data contains 4th_floor, 5th_floor and above_5th_floor.  
+Question: Can these values be grouped under the proposed V2 category Above 3rd Floor?  
+2. Property lower_ground  
+One Retail Property contains lower_ground.  
+Question: Should this be treated as Ground, Basement or a separate Floor category?  
+3. Multiple Demand Store Types  
+Two Retail Demands contain both high_street and mall. Since Floor scoring depends on Demand Store Type, selecting one automatically could affect the Match Score.  
+Question: Can we exclude these two Demands from Stage-1 labelled-data generation?  
+
+###### Stage-1 and Stage-2 implications
+
+| Asset class | Stage-1 assessment | Stage-2 limitation |
+|---|---|---|
+| Retail | Most Floor inputs usable; exceptional categories need handling | Actual score diversity across eligible pairs untested |
+| F&B | Demand values available; Retail cross-matching requires verification | No dedicated F&B Properties; all Demands specify Ground |
+| Office | N/A | N/A |
+| Managed Space | N/A | N/A |
+
+##### Ceiling Height
+
+###### 1. Verified production-data findings
+
+| Asset class | MongoDB field | Valid values | Missing |
+|---|---|---|---|
+| Retail Demand | ceilingHeightMinFt | 698/899 (77.64%) | 201 |
+| F&B Demand | ceilingHeightMinFt | 38/39 (97.44%) | 1 |
+| Retail Property | ceilingHeightFt | 406/406 (100%) | 0 |
+| F&B Property | — | N/A | No records |
+| Office | — | N/A | Not applicable |
+| Managed Space | — | N/A | Not applicable |
+
+The populated values are valid positive integers or decimals. No null, blank, zero, negative or non-finite values were found.  
+The field names indicate feet, but actual unit consistency has not been independently verified.  
+[Image]  
+
+[Image]  
+- The main observation is that 540 of 698 Retail Demands with valid heights specify 10 ft. F&B Demand heights are limited to 10 ft and 11 ft.
+- Retail Property values are more diverse, ranging from 7.9 ft to 26 ft.
+
+###### Proposed Ceiling Height Scoring
+
+| Property Ceiling Height compared with Demand | Match Score |
+|---|---|
+| Below Demand, within permitted lower tolerance | 0.8 |
+| Equal to Demand or up to 30% higher | 1.0 |
+| More than 30% higher | 0.5 |
+| Below permitted lower tolerance | 0.0 |
+
+Lower tolerance depends on Demand Ceiling Height:  
+
+| Demand Ceiling Height | Lower Tolerance |
+|---|---|
+| Up to 14 ft | 1 ft |
+| 15–20 ft | 2 ft |
+| 21 ft and above | 3 ft |
+
+Example — Demand requires 10 ft  
+
+| Property Ceiling Height | Match Score | Explanation |
+|---|---|---|
+| 8.5 ft | 0.0 | More than 1 ft below Demand |
+| 9.5 ft | 0.8 | Within 1 ft lower tolerance |
+| 12 ft | 1.0 | 20% higher than Demand |
+| 14 ft | 0.5 | 40% higher than Demand |
+
+###### Business Clarification — Ceiling Height (Already emailed)
+
+The proposed V2 lower-tolerance table defines Demand Ceiling Height bands of up to 14 ft, 15–20 ft and 21 ft or above.  
+Question: How should decimal Demand Ceiling Heights between 14 and 15 ft and between 20 and 21 ft be classified?  
+Examples:  
+- Demand = 14.5 ft: Should the lower tolerance be 1 ft or 2 ft?
+- Demand = 20.5 ft: Should the lower tolerance be 2 ft or 3 ft?
+
+###### Business Clarification —( Not yet emailed)-Missing-Value Handling
+
+Recorded V2 production data:  
+- Retail Demand: 201 of 899 missing Ceiling Height.
+- F&B Demand: 1 of 39 missing Ceiling Height.
+- Retail Property: 0 of 406 missing Ceiling Height.
+- F&B Property: N/A — no records available.
+
+Question for Business: If Demand specifies Ceiling Height but Property Ceiling Height is missing, what Match Score should be assigned?  
+
+###### Ceiling Height — Stage-1 and Stage-2 Feasibility
+
+| Asset class | Stage-1 Labelled-Data Generation | Stage-2 ML Training |
+|---|---|---|
+| Retail | 698/899 Demands have Ceiling Height values. The remaining 201 have missing values and require appropriate exclusion and normalization handling. All 406 Properties have values. | Eligible Demand–Property pair coverage and Ceiling Height score diversity need verification. |
+| F&B | 38/39 Demands have Ceiling Height values. No F&B Properties exist; eligible Retail–F&B cross-matches need assessment. | Training feasibility depends on eligible cross-match pairs and sufficient Ceiling Height variation. |
+| Office | N/A — Ceiling Height is not a relevance field. | N/A |
+| Managed Space | N/A — Ceiling Height is not a relevance field. | N/A |
+
+##### Frontage
+
+###### 1. Verified production-data findings
+
+| Asset class | MongoDB field | Valid values | Missing |
+|---|---|---|---|
+| Retail Demand | frontageMinFt | 767/899 (85.32%) | 132 |
+| F&B Demand | frontageMinFt | 38/39 (97.44%) | 1 |
+| Retail Property | frontageFt | 406/406 (100%) | 0 |
+| F&B Property | — | N/A | No records |
+| Office | — | N/A | Not applicable |
+| Managed Space | — | N/A | Not applicable |
+
+- All populated values passed the initial positive-numeric checks.
+- Demand values are integers. Retail Property values include integers and decimals.
+- Frontage is an optional relevance field for Retail and F&B same-class matching. It is excluded from Retail–F&B cross-matching under the proposed common-field approach.
+- Office and Managed Space: N/A.
+
+[Image]  
+
+[Image]  
+
+[Image]  
+
+###### 2. Frontage distribution
+
+| Dataset | Minimum | Median | Maximum |
+|---|---|---|---|
+| Retail Demand | 12 ft | 15 ft | 30 ft |
+| F&B Demand | 16 ft | 16 ft | 20 ft |
+| Retail Property | 10 ft | 35 ft | 500 ft |
+
+###### The 500 ft Property Frontage value
+
+The notebook records the following Retail Property distribution:  
+Median  
+
+##### 35 ft
+
+95th percentile  
+
+##### 90 ft
+
+Maximum  
+
+##### 500 ft
+
+Only one of the 406 Retail Properties has Frontage above 200 ft. Its recorded value is 500 ft.  
+Interpretation: The 500 ft value is technically valid but unusually high. We should flag it for source-data verification, not automatically remove or cap it.  
+For the proposed binary scoring rule, a high Property Frontage will generally satisfy the observed Demand requirements. Nevertheless, its physical accuracy remains unverified.  
+Frontage — Data Verification  
+One Retail Property has a recorded Frontage of 500 ft, which is unusually high compared with the other Properties.  
+Question for Backend/Business: Can we verify whether the recorded 500 ft Frontage value is correct?  
+
+###### Frontage — Missing-value handling
+
+| Situation | V2 Business decision |
+|---|---|
+| Demand Frontage missing | Exclude Frontage from relevance scoring and normalize the applicable weights |
+| Demand specified, Property Frontage missing | Match Score = 0 |
+| Both missing | Exclude Frontage because Demand did not specify it |
+
+###### Frontage — Numeric Conversion Requirements
+
+| Requirement | Finding |  |
+|---|---|---|
+| Demand MongoDB field | frontageMinFt |  |
+| Property MongoDB field | frontageFt |  |
+| Unit indicated by field names | Feet |  |
+| Demand values | Integers |  |
+| Property values | Integers and floating-point numbers |  |
+| Numeric validity | All populated values are positive and numerically valid |  |
+| Decimal handling | Preserve decimal precision |  |
+| Numeric conversion | Not required for the observed values |  |
+
+Example: If Demand requires 15 ft and Property has 15.5 ft, the Frontage Match Score is 1.0, because Property meets the minimum requirement.  
+Note: The field names indicate feet, but actual measurement-unit consistency has not been independently verified.  
+
+- The field-readiness analysis identified eight Retail Property Frontage values stored as floats.
+  - Eight Retail Property records contain frontageFt stored as a float.
+  - All eight values are 15.6 feet.
+  - All eight values are finite and positive.
+  - The observed count matches the earlier field-readiness analysis.
+  - No invalid float values were identified.
+
+###### Frontage — Stage-1 and Stage-2 Implications
+
+| Asset class | Stage-1 Labelled-Data Generation | Stage-2 ML Training |
+|---|---|---|
+| Retail | 767/899 Demands specify Frontage; 132 do not. All 406 Properties have valid values. Apply the proposed optional-field exclusion rule for unspecified Demands. | Demand Frontage values are concentrated around 12, 15 and 16 ft. Eligible pair coverage and Frontage Match Score diversity still need checking. |
+| F&B | 38/39 Demands specify Frontage. No F&B Properties exist, and Frontage is excluded from Retail–F&B cross-match scoring. | No applicable Frontage training pairs currently available. |
+| Office | N/A — Frontage is not a relevance field. | N/A |
+| Managed Space | N/A — Frontage is not a relevance field. | N/A |
+
+##### Store Type
+
+###### 1. Recorded MongoDB findings
+
+| Asset class | MongoDB field | Valid non-empty lists | Multiple values |
+|---|---|---|---|
+| Retail Demand | storeTypes | 899/899 | 2 |
+| F&B Demand | storeTypes | 39/39 | 0 |
+| Retail Property | storeType | 406/406 | 0 |
+| F&B Property | — | N/A | N/A |
+| Office | — | N/A | N/A |
+| Managed Space | — | N/A | N/A |
+
+The saved verification output confirms:  
+- No missing fields, nulls or empty lists.
+- No unexpected values, invalid element types or duplicates.
+- All observed fields are lists of strings.
+- Two Retail Demands contain ['high_street', 'mall'].
+- The recorded values are lists, including the Property field storeType, despite its singular name.
+
+Store Type — Business  Clarification  
+- The latest V2 requirements specify single-select Store Type, although MongoDB stores it as a list. The Business Approval workbook notes that a one-value list can be converted into a single value by the existing wrapper approach.
+
+However, two Retail Demands contain ['high_street', 'mall'].  
+Question: (Since Floor scoring depends on Store Type), can we exclude these two exceptional Demands from Stage-1 labelled-data generation ?  
+
+- Store Type is identified as a compulsory input, and all 406 recorded Retail Properties have Store Type values.
+
+Question: If Demand specifies Store Type but Property Store Type is missing, what Match Score should be assigned?  
+
+2. Observed Store Type distribution  
+
+| Stored selection | Retail Demand | F&B Demand | Retail Property |
+|---|---|---|---|
+| High Street only | 806 | 38 | 401 |
+| Mall only | 88 | 0 | 5 |
+| Any only | 3 | 1 | 0 |
+| High Street + Mall | 2 | 0 | 0 |
+
+.  
+[Image]  
+
+[Image]  
+
+[Image]  
+
+Important finding: Only five Retail Properties have Store Type mall. This limits the observed Property-side category diversity.  
+Store Type is available in all examined records, but the distributions are strongly concentrated in High Street. This is important for Stage-2 ML training because Store Type diversity is limited, particularly for F&B Demand and Retail Property.  
+
+| Dataset | Total | Main finding |
+|---|---|---|
+| Retail Demand | 899 | 806 High Street, 88 Mall, 3 Any, 2 with both High Street and Mall |
+| F&B Demand | 39 | 38 High Street, 1 Any |
+| Retail Property | 406 | 401 High Street, 5 Mall |
+| F&B Property | 0 | N/A — no records |
+
+There is also very little Mall Property data: only 5 of 406 Retail Properties. This may limit Stage-2 training diversity.  
+
+###### 3. Proposed Business rules
+
+Store Type has different relevance roles:  
+
+| Matching scenario | Treatment |
+|---|---|
+| Retail → Retail | Optional field, 5% weight |
+| F&B → F&B | Mandatory field, 9.375% weight |
+| Retail ↔ F&B | Included in common cross-match fields; final weight treatment pending |
+| Office / Managed Space | N/A |
+
+Store Type also affects Floor scoring. Therefore, Store Type conversion cannot be reviewed independently of Floor.  
+
+###### Stage-1 and Stage-2 implications
+
+| Asset class | Stage-1 assessment | Stage-2 concern |
+|---|---|---|
+| Retail | Single-value lists usable; two multi-value Demands need resolution | Strong High Street concentration; limited Mall Properties |
+| F&B | Demand values usable for preliminary input preparation; cross-match rules and weights pending | Only 39 Demands, mostly High Street |
+| Office | N/A | N/A |
+| Managed Space | N/A | N/A |
+
+Field completeness does not establish eligible-pair coverage or model-training readiness.  
+
+##### Cooking Type / Gas Connection
+
+Main finding: The recorded production data does not currently provide usable Cooking Type values for F&B relevance scoring, even though the Demand field exists.  
+This is an important distinction between field availability and scoring readiness.  
+
+###### Verified production-data findings
+
+| Verification | F&B Demand | F&B Property |
+|---|---|---|
+| Total records | 39 | 0 |
+| Field | cookingTypes | Not verified |
+| Field present | 39/39 (100%) | N/A |
+| Populated values | 0/39 (0%) | N/A |
+| Empty lists | 39/39 (100%) | N/A |
+| Missing/null fields | 0 | N/A |
+
+Important finding: All 39 F&B Demands contain:  
+
+```
+"cookingTypes": []
+```
+
+The field exists, but none of the Demands has a usable Cooking Type selection.  
+Conclusion: Although cookingTypes exists in all 39 F&B Demands, none contains a usable Cooking Type selection.  
+
+###### 2. Cooking Type versus Gas Connection
+
+These must not be treated as interchangeable fields.  
+
+| Field | Current interpretation |
+|---|---|
+| cookingTypes | Observed V2 F&B Demand field |
+| gasLineRequired | Historical field reference |
+| Property-side Cooking Type | Not confirmed in the recorded production data |
+
+###### 5. Missing-value handling
+
+The proposed Business rules specify:  
+- Demand Cooking Type unspecified → exclude the field from scoring.
+- Property Cooking Type unspecified → exclude the field from scoring.
+- Both specified → apply the compatibility table.
+
+Excluded does not mean score 0.  
+When Cooking Type is excluded, its weight is excluded from the applicable scoring weights, and the remaining weights are normalized. The exact V2 calculation will be finalized as part of the common scoring implementation.  
+
+###### Cooking Type — Data-Readiness Implications
+
+| Assessment | Recorded finding |
+|---|---|
+| Demand MongoDB field | cookingTypes identified in all 39 F&B Demands |
+| Demand data format | List |
+| Populated Demand values | 0/39 — all lists are empty |
+| Electric/Gas/Either values | None observed; conversion cannot be verified |
+| F&B Property data | N/A — no F&B Properties recorded |
+| Real Cooking Type score validation | Not possible with the recorded data |
+| Retail–F&B cross-matching | Cooking Type is excluded from the proposed common scoring fields |
+
+No F&B Properties are available in the recorded production data. Therefore, the Property-side MongoDB field, data format and values cannot currently be verified.  
+Stage-1: The proposed Cooking Type scoring rules can be documented, but there are no populated Demand values or F&B Properties to test real Cooking Type comparisons.  
+Stage-2: No real Cooking Type training examples are available in the recorded snapshot. Its scoring behaviour cannot currently be learned or independently validated from real pairs.  
+This is a Cooking Type-specific limitation, not a conclusion about overall F&B readiness.  
+
+###### Cooking Type — Stage-1 and Stage-2 Feasibility
+
+| Asset class | Stage-1 Labelled-Data Generation | Stage-2 ML Training |
+|---|---|---|
+| F&B | All 39 Demands have empty cookingTypes lists, and no F&B Properties are available. Cooking Type can be excluded under the proposed optional-field rule, allowing other applicable fields to be scored. | No real Cooking Type comparisons or score variation are available for training or validation. |
+| Retail | Cooking Type is not used in Retail scoring or Retail–F&B cross-matching. | N/A — Cooking Type is not a cross-match feature. |
+| Office | N/A — Cooking Type is not applicable. | N/A |
+| Managed Space | N/A — Cooking Type is not applicable. | N/A |
+
+Conclusion: Missing Cooking Type values do not independently block F&B Stage-1 labelled-data generation because the proposed rules allow this optional field to be excluded and the remaining applicable weights normalized.  
+However, Cooking Type cannot currently contribute real training examples to Stage-2. Overall F&B readiness must still be assessed using the other relevance fields, eligible pair availability and unresolved cross-match weights.  
+
+```
+- `cookingTypes` is absent from all 406 Retail Property records. No stored lists, including empty lists (`[]`), were found.
+```
+
+  
+
+##### Non-Veg Served / Non-Veg Allowed
+
+Main finding: did not identify a usable Non-Veg field mapping in the recorded V2 production data.  
+This field is optional for F&B (5% weight) and is excluded from Retail–F&B cross-matching.  
+
+###### Verified production-data findings
+
+| Verification | F&B Demand | F&B Property |
+|---|---|---|
+| Records examined | 39 | 0 |
+| Historical MongoDB field | nonVegServed | nonVegAllowed |
+| Field found | 0/39 | N/A |
+| Confirmed alternative field | None | N/A |
+| Boolean values available | None | N/A |
+
+- Searched Non-Veg-related field names, including nested fields. No matching fields were discovered in 39 F&B Demands or 406 Retail Properties.
+- Examined all 72 distinct field paths found in F&B Demands. No confirmed alternative representation was identified.
+
+Important: This is not simply a missing-value issue. The expected Non-Veg field itself was not found in the examined Demand records.  
+
+###### 2. Proposed Business scoring rules
+
+| Demand: Non-Veg Served | Property: Non-Veg Allowed | Match score |
+|---|---|---|
+| Yes | Yes | 1 |
+| Yes | No | 0 |
+| No | Yes | 1 |
+| No | No | 1 |
+| Yes or No | Missing/not provided | 0.8 |
+| Missing/not provided | Any | Exclude field |
+
+Notice the important distinction: a missing Property value receives 0.8 when the Demand has specified Yes or No, whereas a missing Demand value excludes the parameter.  
+
+###### Non-Veg — Stage-1 and Stage-2 Implications
+
+| Asset class | Stage-1 Labelled-Data Generation | Stage-2 ML Training |
+|---|---|---|
+| F&B | Expected Non-Veg fields were not found in the recorded data. The proposed optional-field exclusion rule can be documented, but actual Non-Veg comparisons cannot be validated. | No confirmed Non-Veg values or real match-score variation are available for training or validation. |
+| Retail–F&B cross-match | Non-Veg is excluded from the proposed common scoring fields. | N/A — Non-Veg is not a cross-match feature. |
+| Retail same-class | N/A | N/A |
+| Office | N/A | N/A |
+| Managed Space | N/A | N/A |
+
+Conclusion: The absence of confirmed Non-Veg values does not independently block all F&B Stage-1 labelled-data generation, provided the proposed optional-field exclusion rule applies.  
+However, the Demand-side field mapping still requires clarification, and no F&B Properties are available to validate same-class comparisons. Stage-2 cannot currently learn or validate Non-Veg scoring from real data.  
+Overall F&B readiness must be assessed separately, considering the other relevance fields, eligible pair coverage and unresolved Retail–F&B cross-match weights.  
+
+##### Managed Space: Number of Seats
+
+###### 1. Recorded MongoDB findings
+
+| Verification | Managed Demand | Managed Property |
+|---|---|---|
+| Records examined | 0 | 3 |
+| Historical field | numberOfSeatsMin | numberOfSeats |
+| Field availability | N/A — no records | 0/3 |
+| Alternative seat-related field | Not verifiable | formats[].totalSeats |
+| Alternative field presence | N/A | 3/3 |
+| Approved scoring input confirmed | No | No |
+
+- numberOfSeatsBucket cannot be verified because there are no Managed Space Demands.
+- formats[].pricePerSeat exists in all three Properties.
+- The alternative field-path analysis discovered 93 distinct Property field paths.
+- No confirmed Property-side Number of Seats relevance field was identified.
+
+###### 3. Conversion and mapping requirements
+
+| Requirement | Finding | Status |
+|---|---|---|
+| Demand minimum seats | Historical numberOfSeatsMin | Cannot verify: no Demands |
+| Demand seat bucket | Historical numberOfSeatsBucket | Meaning and mapping unverified |
+| Property total seats | Historical numberOfSeats | Absent in all 3 Properties |
+| formats[].totalSeats | Nested seat-capacity information | Not approved as scoring input |
+| Numeric conversion | Compare minimum seats against total seats | Cannot validate with current data |
+| Multiple formats | No approved aggregation rule | Do not calculate one |
+
+technical clarification says that formats.\* fields should not be used for Number of Seats relevance.  
+
+Business clarification — Missing Property seats  
+For Managed Space, if Demand specifies the minimum Number of Seats but the Property seat count is missing, should the Number of Seats Match Score be 0, or should another rule apply?  
+
+###### 5. Stage-1 and Stage-2 implications
+
+| Assessment | Current finding |
+|---|---|
+| Stage-1 scoring-rule preparation | The proposed Number of Seats rule can be documented. |
+| Stage-1 real labelled-data generation | Not feasible — no Managed Space Demands are available, and all 3 Properties lack the expected numberOfSeats field. |
+| Stage-2 real-data ML training | Not feasible — no real Demand–Property pairs with usable seat counts. |
+| Real scoring validation | Not possible with the recorded production data. |
+
+Conclusion: The proposed Number of Seats rule can be documented, but real Stage-1 labelled-data generation and Stage-2 training are not currently feasible for Managed Space.  
+
+PROJECT : V2 ML – Common Model Feasibility for Demand–Property and Demand–Project Relevance  
+During yesterday's technical discussion, Sathish suggested exploring one ML model per Asset Class for both Demand–Property and Demand–Project relevance.  
+[Image]  
+If the scoring fields, weights and rules are the same, a common model may be feasible. If they differ, we would need to assess whether one model can support both scoring approaches, considering input availability, labelled-data coverage and validation.  
+I compared the two relevance documents and identified a few differences that require Business clarification.  
+Points for discussion and decision:  
+- Relevance fields: The Project sheet lists five fields, while Property relevance includes additional Asset Class-specific fields. Should Projects use only these five fields or the same applicable fields as Properties?
+- Weights and final score: Project weights are blank. Should Projects use the same Asset Class-specific weights and final-score calculation as Properties, or separate ones?
+- Location/OIL: The Project sheet excludes OIL. Should Projects consider only Primary Location? Should the same locality and distance-based scoring rules apply?
+- Carpet Area: The Project sheet uses a minimum–maximum unit-size range with 10% lower and 20% upper tolerance. How should this tolerance be calculated, and what scores should apply for matches within the range, within tolerance and outside tolerance?
+- 5. Mixed-use Projects: For Projects containing multiple Asset Classes, please confirm that Carpet Area matching should use the unit-size range applicable to the Demand's Asset Class. For example, if a customer requires a 1,500 sq. ft. Retail shop in a Project containing Retail and Office spaces, the comparison should use the Retail unit-size range, not the Project's overall unit-size range. Is this the intended Business rule?
+
+These clarifications will help finalize the Demand–Project relevance requirements and allow us to assess the appropriate ML model approach.  
+
+Discussion: Real Data Availability and Synthetic Data for V2 ML  
+
+Regarding the current data availability:  
+Retail has 899 Demands and 406 Properties, so it is the strongest starting point. But we have not yet confirmed how many eligible and usable pairs can be generated.  
+Office has only 4 Demands and 53 Properties, so the Demand-side data is very limited.  
+F&B has 39 Demands but no F&B Properties. We can examine F&B Demand to Retail Property cross-matching, subject to the final Business-approved rules.  
+Managed Space has no Demands and only 3 Properties, so we cannot currently generate real same-class Demand–Property pairs.  
+Regarding synthetic data:  
+Synthetic data means artificially created Demand and Property records.  
+We can use synthetic data to test the Business-defined relevance-scoring rules. For example, we can create specific cases to check exact matches, boundary values, missing fields and different scoring conditions.  
+But synthetic data cannot fully replace real production data for ML training.  
+For example, suppose we create 1,000 artificial Office Demand–Property pairs and train a model using them. Even if the model achieves 99% accuracy on similar artificial test data, that does not prove it will perform equally well on actual KeyDemand records.  
+The model may simply be learning the patterns we created artificially, rather than demonstrating that it works reliably on real Demand–Property combinations.  
+So, my proposed next step is:  
+Start with Retail Demand–Property pair-level readiness analysis.  
+First, identify how many real pairs meet the applicable matching and eligibility conditions and can receive complete relevance scores under the approved Business rules. This will establish Stage-1 labelled-data readiness.  
+Then, separately check whether those pairs provide sufficient data variety and independent records for Stage-2 ML training and reliable validation.  
+After Retail, I will assess the remaining asset classes based on their actual data availability.  
+For Office, there are only 4 Demands and 53 Properties. We can examine the possible Demand–Property pairs, but the limited number of Demands is already a concern for ML training and reliable validation.  
+For F&B, there are 39 Demands but no F&B Properties, so same-class pair generation is currently not possible. We can examine F&B Demand to Retail Property matching, but the cross-asset scoring rules and weights still require final Business approval.  
+For Managed Space, there are no Demands and only 3 Properties. Also, the required Property-side seat-count field is missing. Therefore, real same-class pair generation is currently blocked.  
+So, the next step will not be identical for every asset class. Where real Demand and Property records are available, we can assess eligible pairs. Where the required data is missing, we will document the blockers and identify what additional data is needed before proceeding.  
+This will allow us to report Stage-1 labelled-data readiness and Stage-2 ML training readiness separately for each asset class.  
+
+#### Business rules extracted
+- **BR-REL-216** — MongoDB inputs per relevance field (Demand / Property), as verified in V2 production on 2026-11-18: Asset Class `assetClass` / `assetClass`; Transaction Type `transactionType` / `transactionType`; City `city` / `city`; Location `locality`, `coordinates` / `locality`, `coordinates`; Other Interested Locations `otherInterestedLocations` / N/A; Possession `propertyAvailableFrom` / `propertyAvailableFrom`; Carpet Area `carpetArea` / `carpetArea`; Retail/F&B Fit-outs `fitoutsRequired` / `fitoutsAvailable`; Office Fit-outs `fitOutStatus` / `fitOutStatus`; Floor `floorPreference` / `floor`; Ceiling Height `ceilingHeightMinFt` / `ceilingHeightFt`; Frontage `frontageMinFt` / `frontageFt`; Store Type `storeTypes` / `storeType`; Cooking Type `cookingTypes` / unverified (0 F&B Properties); Non-Veg and Number of Seats fields not confirmed in the data. _(§ MongoDB representation table; V2 production schema cross-check)_
+- **BR-REL-217** — If a missing or unsupported value reaches ML, it should be identified rather than assigned an assumed Match Score; any required scoring treatment is clarified with Backend and Business. Compulsory inputs are expected to be validated during application data capture. _(§ Business clarification on Possession)_
+- **BR-REL-218** — Missing-value handling as documented: Fitouts — Demand missing → exclude Fitouts from the relevance calculation; Retail Property missing → exclude even if Demand provided a value; Office Property Fitouts is expected to be compulsory and no Match Score is confirmed for a missing value. Frontage — Demand missing → exclude and normalize the applicable weights; Demand specified and Property missing → Match Score = 0; both missing → exclude. Cooking Type — Demand or Property unspecified → exclude the field; both specified → apply the compatibility table. "Excluded does not mean score 0": the field's weight is left out and the remaining weights are normalized. _(§ Fit-outs, Missing value scenario; § Frontage — Missing-value handling; § Cooking Type, Missing-value handling)_
+- **BR-REL-219** — Field cautions: `cookingTypes` (observed V2 F&B Demand field) and `gasLineRequired` (historical field reference) must not be treated as interchangeable. `formats[].totalSeats` is not approved as a scoring input for Number of Seats, and no aggregation across multiple formats is approved, so none is calculated. Frontage decimals are preserved (Demand 15 ft, Property 15.5 ft → 1.0). _(§ Cooking Type versus Gas Connection; § Managed Space: Number of Seats, Conversion and mapping requirements; § Frontage — Numeric Conversion Requirements)_
+- **BR-REL-220** — Data readiness baseline (2026-11-18): Retail 899 Demands and 406 Properties; Office 4 and 53; F&B 39 and 0; Managed Space 0 and 3. Retail is the starting point for pair-level readiness; F&B can only be examined as F&B Demand → Retail Property; Managed Space same-class pairs are blocked. Synthetic data may be used to test the Business-defined scoring rules (exact matches, boundary values, missing fields) but cannot fully replace real production data for ML training. Stage-1 labelled-data readiness and Stage-2 training readiness are reported separately for each asset class. _(§ Asset Class; § Discussion: Real Data Availability and Synthetic Data for V2 ML)_
+
+#### Open questions / ambiguities in this doc
+- The questions in this document (decimal Ceiling Heights, missing Property values, Floor values outside the categories, the two multi-value Store Type Demands, the 500 ft Frontage, the 3 km versus 5 km pre-ML filter) were answered on 17–20 Nov 2026; see BR-REL-180 to 192 and 209 to 215. The 3 km versus 5 km alignment of Backend pre-ML filtering is still listed as pending (BR-REL-181).
+- Non-Veg (`nonVegServed` / `nonVegAllowed`) and Managed Space seat fields were not found in any production record, so their mappings are unverified.
+- The number of eligible, usable Demand–Property pairs per asset class had not been calculated.
 
 ---
 ### Group-level notes
@@ -19938,6 +23836,8 @@ Notes on transcription: the sheet has one tab with 20 populated columns (A to T)
 - No versioned duplicates in this group. Relevancy Logics.xlsx (modified 2026-10-14) is the latest relevancy-logic spec and is the sheet the business points to in the Guide's FYI block. The gsheet (2026-10-10) covers *where* relevancy/similar matches show per role; the image gdoc (2026-10-14) covers demand-card imagery. All three are AUTHORITATIVE and complementary.
 - *KeyDemand V2 Relevance Logic – Business Approval* (gsheet, owner sithara.j, modified 2026-10-29; added 2026-11-01) is the newest relevancy doc. It keeps the asset-class field lists and block weights of Relevancy Logics.xlsx and adds field-level match scoring, backend field mapping (Sep 22) and the Location hierarchy confirmation (Oct 27). Both are AUTHORITATIVE; the Business Approval sheet wins on property relevancy scoring, Relevancy Logics.xlsx still governs project relevancy.
 - *PR-to-V2_Relevance_Implementation_Tracker* (gsheet, owner sithara.j, created 2026-08-05, modified 2026-11-05; added 2026-11-06) is the working log behind the Business Approval sheet (same owner). Its "Discussion Decision / Notes" column holds the dated business (Himanshu), backend (Sathish) and ML-side statements that the Business Approval sheet condenses into per-field scores; the tracker adds backend field names, data-population counts and pending items. It is AUTHORITATIVE for implementation status and field mapping; on scoring the Business Approval sheet and the tracker should match (they do, except for the Location distance status below). Relevancy Logics.xlsx (2026-10-14) is older than both and still governs project relevancy.
+- 2026-12-04 re-check: the Business Approval sheet (2026-11-25 revision) and the tracker (2026-11-24 revision) both gained the 17–20 Nov 2026 Backend (Sathish) and Business (Himanshu) confirmations; same text in both. They remain AUTHORITATIVE, and their dated notes are the latest relevance decisions.
+- Added 2026-12-04, all by sithara.j: *V2 – Demand-Project Relevance Logic v1.0* (gsheet, created 2026-11-26, modified 2026-12-03) is the first field-level spec for Demand ↔ Project relevance and is newer than the "Project Relvancy" tab of Relevancy Logics.xlsx (2026-10-14), which it starts from; it wins on project relevancy where it states a rule, and the xlsx tab still applies where the new sheet is silent or pending. The *Clarification Register* (2026-11-24) and the *Production Data-Readiness Analysis* (2026-11-18) are supporting documents for the 17–20 Nov decisions; the two sheets win over them on scores and weights.
 - The Business Guide (2026-10-06) predates them and is NON-AUTHORITATIVE by its "DO NOT TAKE" title; its inline KD comments reject the price-based v2 model and redirect to Relevancy Logics.xlsx.
 
 #### Conflicts across docs in this group
@@ -19951,7 +23851,12 @@ Notes on transcription: the sheet has one tab with 20 populated columns (A to T)
 - **F&B Store type:** Relevancy Logics.xlsx: Store type\* is Optional with no weight (BR-REL-008); Business Approval sheet: Store type is one of 8 Mandatory F&B fields at ≈9.38% (BR-REL-138/156). → Business Approval sheet (newer, 2026-10-29); confirm with the business.
 - **Other interested location:** earlier proposals gave OIL a separate 0.9 score (and 5% weight in one reference); Business Approval sheet merges OIL into Location with max-score aggregation (BR-REL-148). Consistent with xlsx "Location\* + other interested location". → Business Approval sheet.
 - **Optional fields missing on the supply side:** xlsx: "If the optional data is required from the demand side and missing in property then the % should be reducted" (BR-REL-012); Business Approval sheet: field-specific — Fitouts and Cooking Type are excluded when supply is missing, Frontage scores 0, Non-veg scores 0.8 (BR-REL-153/157/158/159). → Business Approval sheet (field-level and newer).
-- **Location distance bands: confirmed or not?** Business Approval sheet (BR-REL-147) and the tracker's business statements confirm the km-based bands (<=1 km 0.8 ... 4-5 km 0.3, >5 km 0); the tracker also records that Sathish advised not implementing distance scoring (Sep 22, 2026), that no revised Location logic was finalized at the Sep 22 client call, and that the Nov 3 proposal (BR-REL-162, BR-REL-169) leaves the Backend-to-ML input and Business sign-off pending. → Business rule is authoritative; implementation status unresolved.
+- **Location distance bands: confirmed or not?** Business Approval sheet (BR-REL-147) and the tracker's business statements confirm the km-based bands (<=1 km 0.8 ... 4-5 km 0.3, >5 km 0); the tracker also records that Sathish advised not implementing distance scoring (Sep 22, 2026), that no revised Location logic was finalized at the Sep 22 client call, and that the Nov 3 proposal (BR-REL-162, BR-REL-169) leaves the Backend-to-ML input and Business sign-off pending. The 2026-11-09 Business Approval revision removed the "distance-based component remains pending" Note from the Office, Retail and F&B OIL wrapper columns (Managed Space still has it). → Business rule is authoritative; implementation status unresolved.
+- **Project relevance, old tab vs new sheet (added 2026-12-04):** Relevancy Logics.xlsx "Project Relvancy" tab (BR-REL-013…020): Asset Class must equal the Demand's asset class, Transaction Type, City and Location as 1 or 0, Carpet Area within −10% / +20% and inside the project's unit-size range. *V2 – Demand-Project Relevance Logic v1.0* (3 Dec, BR-REL-193…202): five Mandatory fields at 20% each, Location + OIL scored with the Location bands, Carpet Area as a range overlap with the same −10% / +20% tolerance, and Retail ↔ F&B cross-matching scores 1 on Asset Class (BR-REL-195). → Authoritative: the Demand-Project sheet (later and more detailed). The −10% / +20% tolerance is the same in both.
+- **Managed Space matching target (added 2026-12-04):** Business Approval sheet: "Managed Space Demand ↔ Managed Space Centre" (BR-REL-161) and, since 18 Nov, Managed Space Demands match Managed Space Projects, not Managed Space Properties (BR-REL-192). The Demand-Project sheet gives the Project framework (BR-REL-203…207) but leaves open whether a Managed Space Centre is a separate Project category and whether it may sit inside a mixed-use Project (BR-REL-196, BR-REL-204, BR-REL-208). Pending Business.
+- **Possession in Project relevance (added 2026-12-04):** the Clarification Register lists Possession as applying to all four asset classes (BR-REL-212); the Demand-Project sheet leaves Possession out for Retail, F&B and Office (BR-REL-202) and gives it 5% for Managed Space only as a proposal (BR-REL-203, BR-REL-207). The register is about Demand–Property scoring, so the two do not clash yet; the Project decision is pending.
+- **Store Type "compulsory input" vs weight flag (added 2026-12-04):** Relevancy Logics.xlsx has Store type as Optional with no weight (BR-REL-008); the Business Approval sheet has it Mandatory for F&B (BR-REL-156); on 19 Nov Himanshu said Store Type is a compulsory input for both Demand and Property (BR-REL-189). "Compulsory input" is a form rule (a record without it should not reach matching, BR-REL-210); the Mandatory / Optional flag is the scoring rule. The sheet does not restate the Retail flag after the 19 Nov comment.
+- **Retail ↔ F&B cross-match weights (added 2026-12-04):** for Properties, eight common fields at 12.5% each (BR-REL-185); for Projects, the same five fields as any other Demand at 20% each (BR-REL-193, BR-REL-195). Different by design; listed so the two are not mixed up.
 
 ---
 
@@ -23677,6 +27582,7 @@ Same as in the landing page
 | 5 | Keydemand team- Specific Page | Google Doc | `1ltuysizKtddbyFNpYRs836Oh57TvwdSEz0QLM5sx2Ck` | pradeepa.pv@futuristglobal.com | 2026-07-29 | HISTORY (superseded by Version 2.0 Keydemand Team Specific Page - Registered) |
 | 6 | Version 1.0 - Keydemand Team- Dashboard 30062026 - Final.docx | Word (.docx) | `1Iql1n5LaO46KTs3ticv3Hfk33E2d32Y2` | pradeepa.pv@futuristglobal.com | 2026-08-10 | AUTHORITATIVE (dashboard family) |
 | 7 | Keydemand Team- Dashboard 30062026 - Final.docx | Word (.docx) | `1Dck2ggJdwOHxreN5hV0DFrBndchuHbcr` | pradeepa.pv@futuristglobal.com | 2026-08-12 | HISTORY (superseded by Version 1.0 - Keydemand Team- Dashboard 30062026 - Final.docx) |
+| 8 | Keydemand_Leads_Filters_Spec (1).pdf | PDF (10 pages) | `1hPJPsePj_uRBrMyd3j8hAgsxm71WZsfj` | pradeepa.pv@futuristglobal.com | 2026-11-20 | AUTHORITATIVE (design spec: the eight lead types and the search, filters and sort on each Leads tab of the team dashboard; added 2026-12-04) |
 
 ---
 ### Version 2.0 Keydemand Team Specific Page - Registered  [AUTHORITATIVE]
@@ -24834,11 +28740,272 @@ Footer: Page 1 of 7
 - "Document 2 · 30th June 2026" marker: the doc combines two documents (V1 + V2) without separate version notes.
 
 ---
+### Keydemand_Leads_Filters_Spec (1).pdf  [AUTHORITATIVE]
+**Source:** PDF (10 pages, landscape slides) · ID `1hPJPsePj_uRBrMyd3j8hAgsxm71WZsfj` · owner pradeepa.pv@futuristglobal.com · created and modified 2026-11-20 · Drive folder "All Assets for V2" (`1VdUOwdm-4URDoehjRo6XRbODrcnv22cX`) · pages read: 1–10 (text of every page extracted from the downloaded file; page 1 also checked as an image for the table layout) · read coverage: 100% of page text · added 2026-12-04
+
+**Status note:** This is a design spec for the Leads area of the Keydemand team dashboard. Page 1 lists the eight lead types (where each is created, who owns it by default, when it counts as won and which list shows it) and adds one column, "Search & filters". Pages 2–9 define the search bar, filters and sort for each Leads tab, and page 10 is a summary grid. It is the only document that lists the eight lead types in one table. It is AUTHORITATIVE for the Leads search and filter behaviour; the older team-dashboard docs in this group do not cover it.
+
+Notes on transcription: each page is a slide with a mock-up on the left and notes on the right. The mock-up state (result count, applied filters, chips) is given in one line. Sample lead cards are listed with the phone number replaced by `[phone]`; one card that appears to show a real person and company is written as `[person name]` / `[company]`. Slide page numbers (01–10) are in the headings.
+
+#### Content
+
+##### Screen 1 · Lead types (page 01)
+
+**Eight lead types, with search and filters per tab**
+
+Your lead types page with one added column.
+
+| Lead type | Created from | Default owner | Won when | Today's list | Search & filters |
+|---|---|---|---|---|---|
+| Signup recovery | System: OTP verified or role chosen, signup not finished | Agent success | Signup completed | Pending signup | — |
+| Callback request | “Request a call back” on site, app, WhatsApp creatives | Inside sales | Subscription or first listing | Callbacks (54) | Search · City · Status · Received |
+| Enterprise enquiry | Enterprise form, GCC emailer, enterprise account | None · shown once assigned | Requirement posted / mandate | Enterprise (60) | Search · City · Status · Received |
+| Managed office enquiry | Managed office landing and forms | None · shown to the KD team | Shortlist shared, then deal | Managed office (40) | Search · City · Status · Received |
+| Project interest | Enquiry on a developer project or Top Project | KD team members assigned to the project | Site visit done | Project interest (38) | Search · City · Status · Received |
+| Developer enquiry | Developer onboarding and “List project” forms | None · shown once assigned | Developer onboarded | Developers (41) | Search · City · Status · Received |
+| Operator enquiry | Operator onboarding forms | None · shown once assigned | Operator onboarded | Operators (27) | Search · City · Status · Received |
+| High value lead | Any lead meeting HVL rules (size, brand tier, budget) | Users assigned to that city | Mandate signed | HVL (19) | — |
+
+The orange column is the only addition: search and filters on each tab of the team dashboard. “Assigned to me” also gets a Type filter because it mixes lead types. Sort (newest / oldest) is on every tab.
+
+##### Common pattern (page 02)
+
+**Search and filters on every Leads tab**
+
+Same bar on every tab; nothing else on the screen changes.
+
+Mock-up state: "9 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search box "Search by name, phone or company…"; filters City, Status, Received; "Sort: Newest first"; chip row "9 of 54 results · Received: Last 7 days ✕ · Clear all".
+
+Sample card shown:
+- E2E Smoke · [phone] · Mumbai · Landing Enquire · New · 2 days ago
+
+**WHAT’S ADDED**
+- Search bar below the tabs
+- Filters beside it: City, Status, Received
+- Sort: Newest / Oldest
+- Applied filters as chips with “x of y results” and Clear all
+
+**WHAT STAYS THE SAME**
+Tabs, counts, cards and everything on them are unchanged.
+
+**BEHAVIOUR**
+- Search matches name, phone or company as you type
+- Filters combine (City AND Status AND Received)
+- Filters stay when switching tabs
+- Clear all resets the tab
+
+##### Tab · Assigned to me (page 03)
+
+Search, Type, City, Status, Received.
+
+Mock-up state: "1 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… Type: Enterprise Solution City Status Received" and "Sort: Newest first"; chip row "1 of 1 results · Type: Enterprise Solution ✕ · Clear all".
+
+Sample card shown:
+- Chef A · [phone] · Spice Route · Mumbai · Enterprise Solution · New · 2 weeks ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- Type: the type tags on the cards (Enterprise Solution, Landing Enquire, Project Interest, Managed Office Interest, Developer Onboarding, Managed Space Operator Onboarding, Pending signup)
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Probe filters Type = Enterprise Solution to see only the enterprise leads assigned to them.
+
+##### Tab · Callbacks (page 04)
+
+Search, City, Status, Received.
+
+Mock-up state: "21 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City: Bengaluru, Mumbai Status Received Sort: Newest first"; chip row "21 of 54 results · City: Bengaluru, Mumbai ✕ · Clear all".
+
+Sample cards shown:
+- E2E Smoke · [phone] · Mumbai · Landing Enquire · New · 2 days ago
+- Visitor One · [phone] · Bengaluru · Landing Enquire · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Filter City = Bengaluru and Received = Last 7 days to call this week’s Bengaluru callbacks.
+
+##### Tab · Enterprise (page 05)
+
+Search, City, Status, Received.
+
+Mock-up state: "44 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City: Mumbai Status: New Received Sort: Newest first"; chip row "44 of 60 results · City: Mumbai ✕ · Status: New ✕ · Clear all".
+
+Sample cards shown:
+- AQA_ENT_028_06 · [phone] · AQA_ENT_028_06 Pvt Ltd · Mumbai · Enterprise Solution · New · 1 week ago
+- AQA_ENT_028_04 · [phone] · AQA_ENT_028_04 Pvt Ltd · Mumbai · Enterprise Solution · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Search a company name to find every enquiry from that company.
+
+##### Tab · Project interest (page 06)
+
+Search, City, Status, Received.
+
+Mock-up state: "22 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City Status: Converted Received Sort: Newest first"; chip row "22 of 38 results · Status: Converted ✕ · Clear all".
+
+Sample cards shown:
+- Prove Guest 44535551 · [phone] · Project Interest · Converted · 3 days ago
+- Harness Guest 85885538 · [phone] · Project Interest · Converted · 3 days ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Filter Status = Converted to see which project enquiries have converted.
+
+##### Tab · Managed office (page 07)
+
+Search, City, Status, Received.
+
+Mock-up state: "12 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City Status Received: Last 7 days Sort: Newest first"; chip row "12 of 40 results · Received: Last 7 days ✕ · Clear all".
+
+Sample cards shown:
+- [person name] · [phone] · [company] · Bengaluru · Managed Office Interest · New · 23 hours ago
+- AQA Tenant · [phone] · AQA_DEMAND_016_04 Co · Mumbai · Managed Office Interest · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Filter Received = Last 7 days to see this week’s managed office enquiries.
+
+##### Tab · Developers (page 08)
+
+Search, City, Status, Received.
+
+Mock-up state: "26 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City: Mumbai Status Received Sort: Newest first"; chip row "26 of 41 results · City: Mumbai ✕ · Clear all".
+
+Sample cards shown:
+- Signals Dev · [phone] · Signals Harness Pvt Ltd · Mumbai · Developer Onboarding · New · 1 week ago
+- Signals Dev · [phone] · Signals Harness Pvt Ltd · Mumbai · Developer Onboarding · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Search “Signals” to see every enquiry from Signals Harness Pvt Ltd.
+
+##### Tab · Operators (page 09)
+
+Search, City, Status, Received.
+
+Mock-up state: "19 results"; tab bar Assigned to me(1) · Callbacks(54) · Enterprise(60) · Project interest(38) · Managed office(40) · Developers(41) · Operators(27); search and filter bar "Search by name, phone or company… City: Mumbai Status Received Sort: Newest first"; chip row "19 of 27 results · City: Mumbai ✕ · Clear all".
+
+Sample cards shown:
+- Supply 973196 · [phone] · Acme Buildcorp 973196 · Mumbai · Managed Space Operator Onboarding · New · 1 week ago
+- Supply 17568 · [phone] · Acme Buildcorp 17568 · Mumbai · Managed Space Operator Onboarding · New · 1 week ago
+
+**SEARCH**
+Name, phone (any part, with or without +91) or company. Results update as you type.
+
+**FILTERS ON THIS TAB**
+- City: multi-select
+- Status: the statuses already shown on cards (New, Converted…)
+- Received: Today, Last 7 days, Last 30 days, Custom range
+
+**SORT**
+Newest first (default) · Oldest first
+
+**EXAMPLE**
+Filter City = Mumbai to see operators who enquired from Mumbai.
+
+##### Summary · Filters by tab (page 10)
+
+● means the filter is on that tab.
+
+| Filter | Assigned to me | Callbacks | Enterprise | Project interest | Managed office | Developers | Operators |
+|---|---|---|---|---|---|---|---|
+| Search | ● | ● | ● | ● | ● | ● | ● |
+| City | ● | ● | ● | ● | ● | ● | ● |
+| Status | ● | ● | ● | ● | ● | ● | ● |
+| Received | ● | ● | ● | ● | ● | ● | ● |
+| Type | ● | – | – | – | – | – | – |
+| Sort | ● | ● | ● | ● | ● | ● | ● |
+
+#### Business rules extracted
+- **BR-KDT-164** — Lead type "Signup recovery": created by the system when OTP is verified or a role is chosen but signup is not finished; default owner Agent success; won when signup is completed; listed under "Pending signup". No search or filters are added to this list. _(§ Screen 1, row 1)_
+- **BR-KDT-165** — Lead type "Callback request": created from “Request a call back” on site, app and WhatsApp creatives; default owner Inside sales; won on subscription or first listing; listed under the Callbacks tab. _(§ Screen 1, row 2)_
+- **BR-KDT-166** — Lead type "Enterprise enquiry": created from the Enterprise form, GCC emailer or an enterprise account; no default owner, shown once assigned; won when a requirement is posted / mandate; listed under the Enterprise tab. _(§ Screen 1, row 3)_
+- **BR-KDT-167** — Lead type "Managed office enquiry": created from the Managed office landing and forms; no default owner, shown to the KD team; won when a shortlist is shared, then a deal; listed under the Managed office tab. _(§ Screen 1, row 4)_
+- **BR-KDT-168** — Lead type "Project interest": created by an enquiry on a developer project or Top Project; default owner is the KD team members assigned to the project; won when the site visit is done; listed under the Project interest tab. _(§ Screen 1, row 5)_
+- **BR-KDT-169** — Lead type "Developer enquiry": created from the Developer onboarding and “List project” forms; no default owner, shown once assigned; won when the developer is onboarded; listed under the Developers tab. _(§ Screen 1, row 6)_
+- **BR-KDT-170** — Lead type "Operator enquiry": created from the Operator onboarding forms; no default owner, shown once assigned; won when the operator is onboarded; listed under the Operators tab. _(§ Screen 1, row 7)_
+- **BR-KDT-171** — Lead type "High value lead": any lead meeting the HVL rules (size, brand tier, budget); default owner is the users assigned to that city; won when a mandate is signed; listed under HVL. No search or filters are added to this list. _(§ Screen 1, row 8)_
+- **BR-KDT-172** — Every Leads tab of the team dashboard (Assigned to me, Callbacks, Enterprise, Project interest, Managed office, Developers, Operators) gets the same bar: a search bar below the tabs, the filters City, Status and Received beside it, a Sort control, and the applied filters shown as chips with “x of y results” and "Clear all". Tabs, counts, cards and everything on them are unchanged. _(§ Common pattern; Summary)_
+- **BR-KDT-173** — Leads search matches name, phone (any part, with or without +91) or company, and results update as you type. _(§ Common pattern, Behaviour; each tab, Search)_
+- **BR-KDT-174** — Leads filters combine with AND (City AND Status AND Received); filters stay when switching tabs; "Clear all" resets the tab. _(§ Common pattern, Behaviour)_
+- **BR-KDT-175** — Leads filter options: City is multi-select; Status lists the statuses already shown on cards (New, Converted…); Received offers Today, Last 7 days, Last 30 days and Custom range. _(§ each tab, Filters on this tab)_
+- **BR-KDT-176** — Leads sort: Newest first (default) or Oldest first, on every tab. _(§ each tab, Sort; Summary)_
+- **BR-KDT-177** — Only the "Assigned to me" tab has a Type filter, because it mixes lead types. Its options are the type tags on the cards: Enterprise Solution, Landing Enquire, Project Interest, Managed Office Interest, Developer Onboarding, Managed Space Operator Onboarding, Pending signup. _(§ Tab · Assigned to me; Summary, Type row)_
+
+#### Open questions / ambiguities in this doc
+- The file is a design spec ("What's added"); it does not say whether the search and filter bar is approved or built. The file name ends in "(1)", so an earlier copy may exist; none was found in Drive.
+- "Filters stay when switching tabs" and "Clear all resets the tab": it is not stated whether Clear all on one tab also clears the filters carried to the other tabs.
+- The Status filter lists "New, Converted…"; the full status list is not given.
+- "Pending signup" is both a list of its own (Signup recovery) and a Type option on "Assigned to me"; the tab bar in the mock-ups has no Pending signup or HVL tab.
+- The eight lead types' "Default owner" and "Won when" columns are presented as the existing lead types page. Callback requests are owned by "Inside sales" and signup recovery by "Agent success"; these team names are not defined elsewhere in this group. Sheet BR-015 of the post-production CR register (group 02, BR-CR lead routing) routes Agent leads and incomplete Retail, F&B, Office and Managed leads to named people instead.
+- The counts in brackets (54, 60, 40, 38, 41, 27, 19) are mock-up data from a test environment.
+
+---
 ### Group-level notes
 #### Version history
 - **Specific Page family.** Lineage: "Keydemand Team Specific Page - Registered" (created 2026-05-13, agent-template draft) → "Keydemand team- Specific Page" (created 2026-05-28, comment-driven rules June 12–29) → "Version 2 - Keydemand team- Specific Page" (2026-07-02, a clean copy of the former) → "Version 1.0 Keydemand Team Specific Page - Registered" (created 2026-08-10, restructured using the Dashboard docx business rules) → **"Version 2.0 Keydemand Team Specific Page - Registered"** (created 2026-09-28, modified 2026-10-06).
 - "Version 2" and "Version 2.0" tie on version number, so the authority rule falls back to modified date: Version 2.0 (2026-10-06) beats Version 2 (2026-07-02). Content confirms it: "Version 2" belongs to the older lineage, and its title number is misleading.
 - **Dashboard family.** "Version 1.0 - Keydemand Team- Dashboard 30062026 - Final.docx" is authoritative by its version number in the title. The unversioned "Keydemand Team- Dashboard 30062026 - Final.docx" is HISTORY, even though its modified date (2026-08-12) is later. Its text is the same apart from comments and one tracked change. The older doc 5 called the unversioned Dashboard docx "final".
+- **Leads filters spec (added 2026-12-04).** *Keydemand_Leads_Filters_Spec (1).pdf* (2026-11-20) is newer than both families and covers one area only: the eight lead types and the search, filters and sort on the Leads tabs. It adds to the dashboard documents and does not replace any of their rules.
 - The two families overlap heavily. The Dashboard V1.0 business rules (sections 1–8) are an earlier copy of Specific Page V2.0 sections 1–7 and 9. Specific Page V2.0 is the later document (2026-10-06 vs 2026-08-10) and should prevail on overlapping rules.
 
 #### Conflicts across docs in this group
@@ -24863,7 +29030,7 @@ Footer: Page 1 of 7
 
 ## 11 — Control Panel & Admin
 
-> **VERSION CONFLICT — user to confirm.** `Control Panel V2.1 -0 Keydemand.docx` (ID `1CcjZcH6RU1G48AW47ZqjrcsoGfPOhlyy`) has a **newer modified date (2026-10-14)** than the authoritative `Version 2.0 Control Panel V2.1 -0 .docx` (2026-10-09), but it is unversioned and was **created earlier (2026-07-03)**. Read in full, its structure is an **older draft** of the Control Panel spec: it has the old navigation, no Bulk Uploads, no Enquiries tabs, no Insights dashboard, no Role templates and no Pending handovers. Treat it as HISTORY. However, it contains these items that are **not in Version 2.0, or that contradict it**. Each one may be a later decision:
+> **VERSION CONFLICT — user to confirm.** `Control Panel V2.1 -0 Keydemand.docx` (ID `1CcjZcH6RU1G48AW47ZqjrcsoGfPOhlyy`) has a **newer modified date (2026-11-13; before that 2026-10-14)** than the authoritative `Version 2.0 Control Panel V2.1 -0 .docx` (2026-10-09), but it is unversioned and was **created earlier (2026-07-03)**. Read in full, its structure is an **older draft** of the Control Panel spec: it has the old navigation, no Bulk Uploads, no Enquiries tabs, no Insights dashboard, no Role templates and no Pending handovers. Treat it as HISTORY. However, it contains these items that are **not in Version 2.0, or that contradict it**. Each one may be a later decision:
 > 1. **Phase 1 admin roles:** Keydemand.docx says **two** roles ("Super Admin" and "Admin"). V2.0 says **three** ("Super Admin", "Admin" and "Ops User"). The authoritative "Super Admin, Normal Admin" doc also says two.
 > 2. **KD member permissions:** Keydemand.docx says *"Assigned Brands & Tenants (Remove it as discussed with Krishna)"* and *"Tagged Projects (Remove it as discussed with Krishna)"*, and adds "Other Brands & Tenants". V2.0 **keeps** both "Assigned Brands & Tenants" and "Tagged Projects", and uses "Keydemand Brands & Tenants" in place of "Other Brands & Tenants".
 > 3. **Listing edit scope:** Keydemand.docx adds *"Admin will have the option to edit Keydemand and Enterprise listings that are done by them. As these are the users for whom we have onboarded and uploaded."* It also says *"Edit should only be there for Keydemand inventory"* on the Property table. V2.0 says only *"Editing capabilities … should only be enabled for 'Keydemand' and 'Enterprise' inventory."*
@@ -24877,7 +29044,7 @@ Footer: Page 1 of 7
 |---|---|---|---|---|---|---|
 | 1 | Version 2.0 Control Panel V2.1 -0 .docx | docx | `1Kv7FiKdeRP53F0vYiV8THEdMNrlvgSM4` | pradeepa.pv@futuristglobal.com | 2026-10-29 (re-checked 2026-11-01: text unchanged from the 2026-10-09 version) | AUTHORITATIVE |
 | 2 | Version 1.0 Control Panel V2.1 -0.docx | docx | `1TzelTFc-ie1E1pp1zFwMXDEAI8RGhvEA` | pradeepa.pv@futuristglobal.com | 2026-10-04 | HISTORY (superseded by Version 2.0 Control Panel V2.1 -0) — note: content is actually the Phase 1 platform BRD (EP-001…EP-019), not a Control Panel spec |
-| 3 | Control Panel V2.1 -0 Keydemand.docx | docx | `1CcjZcH6RU1G48AW47ZqjrcsoGfPOhlyy` | pradeepa.pv@futuristglobal.com | 2026-10-14 | HISTORY (superseded by Version 2.0 Control Panel V2.1 -0). **VERSION CONFLICT, user to confirm** (see top) |
+| 3 | Control Panel V2.1 -0 Keydemand.docx | docx | `1CcjZcH6RU1G48AW47ZqjrcsoGfPOhlyy` | pradeepa.pv@futuristglobal.com | 2026-11-18 (was 2026-11-13, 2026-10-14) | HISTORY (superseded by Version 2.0 Control Panel V2.1 -0). **VERSION CONFLICT, user to confirm** (see top) |
 | 4 | Super Admin, Normal Admin what they can do | gdoc | `1qh1Uh-T8MWhGs2WumwpJY8mzXv3v9UhEVE2N4vp2cak` | pradeepa.pv@futuristglobal.com | 2026-08-27 | AUTHORITATIVE |
 | 5 | Keydemand Admin | gdoc | `1drGbp4uUpXFFrLQka8Vfg1s2HIR7QlJgg7iM1AwNomg` | pradeepa.pv@futuristglobal.com | 2026-06-11 | AUTHORITATIVE |
 | 6 | Overview of Keydemand Backend and Admin Control - Phase 1 | gdoc | `1tJjfwBQiPdCqbkNC172vcMam7uSjZwZq2AFbpv_qMnQ` | pradeepa.pv@futuristglobal.com | 2026-05-19 | AUTHORITATIVE |
@@ -25980,8 +30147,9 @@ Legend: **Y** = allowed · **G** = only if that permission is granted (by Super 
 |---|---|---|---|---|---|---|
 | 1 | Reference Guide to User Roles, CTA's, Dev Links, Tech Stack for Keydemand V2 Platform | Google Doc | `13IxQfdp4HhjqRNUp3K6rGDf1y454LstSLOE-z0CNkE4` | pradeepa.pv@futuristglobal.com | 2026-09-22 | AUTHORITATIVE (for Dev links, Tech stack, CTAs, Persona journeys; for role-journey text that overlaps doc 2, doc 2 is newer and wins — see Group notes) |
 | 2 | Reference Guide to User Roles on Keydemand Platform | Google Doc | `1v84nXG7_YORBZH2okgSiOfibYemXa7zZ3KK9KliOqcM` | pradeepa.pv@futuristglobal.com | 2026-10-06 | AUTHORITATIVE (complementary; newer revision of the role-journey/access sections) |
-| 3 | Notifications Breakdown | Google Doc | `1HkwJ-9ZHhL9snZmncJVg0iWImGh_L5lBKWdkgYDAZPo` | pradeepa.pv@futuristglobal.com | 2026-10-16 (content as read); 2026-10-30 emptied and renamed "Rough 2" in Drive | AUTHORITATIVE, last-known content (explainer of notification-matrix column semantics only; the matrix itself is not in this doc) |
+| 3 | Notifications Breakdown | Google Doc | `1HkwJ-9ZHhL9snZmncJVg0iWImGh_L5lBKWdkgYDAZPo` | pradeepa.pv@futuristglobal.com | 2026-10-16 (content as read); 2026-10-30 emptied and renamed "Rough 2" in Drive; 2026-11-13 and 2026-12-03 modified again, still "Rough 2" and still empty | AUTHORITATIVE, last-known content (explainer of notification-matrix column semantics only; the matrix itself is not in this doc) |
 | 4 | HTL workflow | Google Doc | `1eUnwSbr1CxBnc1VANFYdSp2h92QsTOeXAaGmcaZDtsQ` | pradeepa.pv@futuristglobal.com | 2026-06-30 | AUTHORITATIVE |
+| 5 | Notification Updated-3 Nov.md | Markdown file | `1fX9U-Du_DaNJkn1tlg6PfjPyCq9QEull` | pradeepa.pv@futuristglobal.com | 2026-12-03 | AUTHORITATIVE (latest notification matrix, by recipient: 86 notifications with WhatsApp, Email, Notification and Toast texts; same content as the "Notification Updated-3 Nov" tab of Product Requirments (3).xlsx `1Al39CXgHI1XjTK9P0KKFsemcfAuBewTX` and the Google Doc copy `1cydnWEk_1fyhoHQ22enR3n_uZPlImtSvNlo2-fOH1iw`; added 2026-12-04) |
 
 ---
 ### Reference Guide to User Roles, CTA's, Dev Links, Tech Stack for Keydemand V2 Platform  [AUTHORITATIVE]
@@ -26386,7 +30554,7 @@ This doc covers only the role-journey and access sections. Its text is otherwise
 ### Notifications Breakdown  [AUTHORITATIVE]
 **Source:** Google Doc · ID `1HkwJ-9ZHhL9snZmncJVg0iWImGh_L5lBKWdkgYDAZPo` · pradeepa.pv@futuristglobal.com · modified 2026-10-16 (created 2026-01-02) · sections read: whole doc (Daily cap / daily digest / typical per day explainer; Toast vs Push; "Typical per day 0.02"; How are they calculated) · comments: none · read coverage: 100% of text. File size (35 KB) suggests embedded images (likely the spreadsheet screenshot referenced as "your screenshot") which are not returned by the reader.
 
-> **SOURCE CHANGED 2026-10-30 — user to confirm.** Re-checked 2026-11-01: this Drive file (same ID) is now titled **"Rough 2"** and its body is **empty** (modified 2026-10-30 18:53 UTC). No other doc named "Notifications Breakdown" was found in Drive. The content below is the last-known version (read 2026-10-24, doc modified 2026-10-16). Confirm whether this explainer was retired or moved before relying on it.
+> **SOURCE CHANGED 2026-10-30 — user to confirm.** Re-checked 2026-11-01: this Drive file (same ID) is now titled **"Rough 2"** and its body is **empty** (modified 2026-10-30 18:53 UTC). No other doc named "Notifications Breakdown" was found in Drive. The content below is the last-known version (read 2026-10-24, doc modified 2026-10-16). Confirm whether this explainer was retired or moved before relying on it. Re-checked 2026-11-15: the file was modified again on 2026-11-13 (08:58 UTC) and Drive reports 46 KB, but it is still titled **"Rough 2"** and the body is still **empty**. The reader returns no text, the plain-text export is a 3-byte BOM only, and the HTML export has no images and no text (about 517 KB of CSS around two empty paragraphs). The 46 KB is formatting and revision overhead, not content. No comments. The last-known content below stays unchanged and is still flagged. Re-checked 2026-12-04: the file was modified again on 2026-12-03 (14:20 UTC); it is still titled **"Rough 2"** and the reader still returns no text.
 
 **Important:** this doc does **not** contain the notification matrix itself (triggers, recipients, channels, template text, timing per notification). It explains the columns of the "Notification Final" tab of a Product Requirements spreadsheet, which is not in this group. It links to `KeyDemand Daily Summary.pdf` (ID `1UBbIFk4jDgHOXmAXl3gvS9RjfiPsW452`, PDF, modified 2026-06-11), which was not assigned and not read.
 
@@ -26442,6 +30610,2331 @@ Mathematically, 0.02 times per day means this notification is expected to occur 
 - Daily digest send time and channel (email vs push) are not stated.
 - Doc mentions "password reset" as an example though the platform uses mobile OTP only (no passwords) — generic example, not a requirement.
 - Linked `KeyDemand Daily Summary.pdf` (ID `1UBbIFk4jDgHOXmAXl3gvS9RjfiPsW452`) not read (out of assigned scope).
+
+---
+### Notification Updated-3 Nov.md  [AUTHORITATIVE]
+**Source:** Markdown file · ID `1fX9U-Du_DaNJkn1tlg6PfjPyCq9QEull` · owner pradeepa.pv@futuristglobal.com · created and modified 2026-12-03 · 47,953 bytes · Drive folder "All Assets for V2" (`1VdUOwdm-4URDoehjRo6XRbODrcnv22cX`) · read coverage: 100% (the file was downloaded and is copied below byte for byte; only the heading levels are nested) · added 2026-12-04. Two other files hold the same content and were checked against it: the tab "Notification Updated-3 Nov" of *Product Requirments (3).xlsx* (`1Al39CXgHI1XjTK9P0KKFsemcfAuBewTX`, created 2026-12-03; all 389 text pieces of the tab are in this file) and a Google Doc copy also titled "Notification Updated-3 Nov.md" (`1cydnWEk_1fyhoHQ22enR3n_uZPlImtSvNlo2-fOH1iw`, modified 2026-12-03; all 561 text pieces are in this file).
+
+**Status note:** This is the latest notification matrix. It is organised by who receives the message — Agent (24 notifications), Individual Brands (10), Individual Office/Managed Space Occupier (10), Keydemand Team (19), Admin (20) and Enterprise Users (3) — and for each one gives the trigger ("Action"), the WhatsApp text, the Email subject and body, the in-app Notification text, the Toast text, the Attachment and the CTA. It is newer than the "Notification Final" tab of *Product Requirments (1)-FINAL OCT 2* (group 04), which is organised by event, so it wins where the two differ (see Group-level notes). "NA" means the channel is not used; "(blank)" means the cell is empty in the sheet. The Admin block has only Email and Notification columns.
+
+#### Content
+
+##### Notification Updated-3 Nov
+
+###### Agent (columns A–H)
+
+| Row | Notification for Agents | Action | Attachment | CTA |
+|---|---|---|---|---|
+| 3 | Welcome | First time an agent registers on the platform. | NA | Complete profile |
+| 4 | Onboarding incomplete | Signed up but profile left incomplete — 24 hrs later. | NA | Complete profile |
+| 5 | Free listing available | Agent is on the free plan with listing still available. | NA | NA |
+| 6 | Free plan exhausted | Free listing limit used up. | NA | Subscribe |
+| 7 | Not Subscribed | Agent clicks an action without an active subscription. | NA | NA |
+| 8 | Subscription Activated | Payment successful, plan starts. | PDF Invoice | Upload listing |
+| 9 | Subscription changed or cancelled | Auto-renew turned off, cancelled, or plan changed. | PDF Invoice | Upload listing |
+| 10 | Subscription about to expire | Subscription nearing expiry (approx. 7 days before expiry date). | NA | View Details |
+| 11 | Subscription about to renew | 3 days before the subscription expiry date. | NA | View Details |
+| 12 | Subscription expired | Plan lapses without renewal. | NA | Subscribe |
+| 13 | Payment failed | Auto-renewal payment declined | NA | Subscribe |
+| 14 | Post property with pdf | Agent posts a property (listing PDF generated). | Property PDF | View property |
+| 15 | Edit property with pdf | Agent edit his property | Property PDF | View property |
+| 16 | Post Requirement  | Agent posts a requirement. | NA | NA |
+| 17 | Edit Requirement | Agent edits his requirement | NA | NA |
+| 18 | Relevant property received against Requirement | A new property matches a requirement the agent posted. | NA | View Relevancy |
+| 19 | Relevant Requirement received against properties | A new requirement matches a property the agent listed. | NA | View Relevancy |
+| 20 | My Phone number viewed | Someone views the agent's number on a listing (daily lead signal). | NA | View phone number |
+| 21 | Phone number request accepted | Owner approves/declines the agent's request to view a number. | NA | View phone number |
+| 22 | Request to view image received | Someone requests to view the agent's hidden images. | NA | Review Request |
+| 23 | Request to view image done by me | Agent receives a response to a requests to view hidden images on a listing. | NA | View Property |
+| 24 | Project interest shown by me | Agent shows interest in a project. | NA | NA |
+| 25 | New Requirement in Cities that Agent has subscribed (WEEKLY) | New requirements posted today in cities the agent subscribed, this will be sent weekly combined  | NA | Upload Properties |
+| 26 | New Requirement in city user added while onboarding - Not subscribed user (WEEKLY) | New requirements in the city added at onboarding — agent not subscribed. (SEND WEEKLY) | NA | Upload Properties |
+
+###### Row 3 — Welcome
+
+**Action:**
+First time an agent registers on the platform.
+
+**WhatsApp:**
+Hi [Name], welcome aboard to Keydemand, India's CRE marketplace. Your account is now active. Start uploading properties and requirements to connect with active occupiers, brands and opportunities across cities.
+
+Team Keydemand
+#CRESimplified
+
+**Email:**
+Subject: Welcome to Keydemand
+
+Hi [Name],
+
+Your Keydemand account is active. Start posting properties and requirements to connect with brands, occupiers and channel partners across India.
+
+Complete your profile to get better matches.
+
+**Notification:**
+NA
+
+**Toast:**
+Welcome to Keydemand. Your account is active.
+
+**Attachment:**
+NA
+
+**CTA:**
+Complete profile
+
+---
+
+###### Row 4 — Onboarding incomplete
+
+**Action:**
+Signed up but profile left incomplete — 24 hrs later.
+
+**WhatsApp:**
+Hi [Name], your Keydemand profile is not complete yet. Finish it and we can start matching you with the right properties and requirements.
+
+**Email:**
+NA
+
+**Notification:**
+NA
+
+**Toast:**
+Complete your profile for better recommendations.
+
+**Attachment:**
+NA
+
+**CTA:**
+Complete profile
+
+---
+
+###### Row 5 — Free listing available
+
+**Action:**
+Agent is on the free plan with listing still available.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+You have [n] free listing(s) left. Post a property whenever you're ready.
+
+**Toast:**
+You have [n] free listing(s) left.
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 6 — Free plan exhausted
+
+**Action:**
+Free listing limit used up.
+
+**WhatsApp:**
+Hi [name], you can get more benefits of unlimited listing, viewing phone numbers and receiving matching relevancy. Subscribe Now!
+
+**Email:**
+(blank)
+
+**Notification:**
+You've used all your free listings. Subscribe to post more.
+
+**Toast:**
+Free listings used. Subscribe to post more.
+
+**Attachment:**
+NA
+
+**CTA:**
+Subscribe
+
+---
+
+###### Row 7 — Not Subscribed
+
+**Action:**
+Agent clicks an action without an active subscription.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+NA
+
+**Toast:**
+Subscribe to unlock this. Post unlimited properties and reach live Requirement.
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 8 — Subscription Activated
+
+**Action:**
+Payment successful, plan starts.
+
+**WhatsApp:**
+Hi [Name], your [Plan] subscription on Keydemand is now active until [Expiry date]. You now have full access to all premium features.
+
+**Email:**
+Subject: Your [Plan] subscription is active
+
+Hi [Name],
+
+Your [Plan] subscription is active until [Expiry date]. You have full access to all premium features.
+
+The invoice is attached.
+
+**Notification:**
+NA
+
+**Toast:**
+[Plan] is active until [Expiry date].
+
+**Attachment:**
+PDF Invoice
+
+**CTA:**
+Upload listing
+
+---
+
+###### Row 9 — Subscription changed or cancelled
+
+**Action:**
+Auto-renew turned off, cancelled, or plan changed.
+
+**WhatsApp:**
+Hi [Name], your Keydemand [Plan] subscription has been [renewed / cancelled / set to manual renewal]. Your access continues until [Expiry date].
+
+**Email:**
+Subject: Your Keydemand subscription has been updated
+
+Hi [Name],
+
+Your subscription has been [renewed for ₹[Amount] / cancelled / set to manual renewal]. Access continues until [Expiry date].
+
+The invoice is attached where applicable.
+
+**Notification:**
+NA
+
+**Toast:**
+Subscription updated. Access continues until [Expiry date].
+
+**Attachment:**
+PDF Invoice
+
+**CTA:**
+Upload listing
+
+---
+
+###### Row 10 — Subscription about to expire
+
+**Action:**
+Subscription nearing expiry (approx. 7 days before expiry date).
+
+**WhatsApp:**
+Hi [Name], your Keydemand [Plan] subscription will auto-renew on [Renewal date] for ₹[Amount]. No action needed to continue. To cancel, do so before [Renewal date].
+
+**Email:**
+Subject: Your subscription renews on [Renewal date]
+
+Hi [Name],
+
+Your [Plan] subscription will auto-renew on [Renewal date] and ₹[Amount] will be charged.
+
+No action is needed if you wish to continue. To cancel auto-renewal, manage your subscription before [Renewal date].
+
+**Notification:**
+Your subscription renews on [Renewal date]
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Details
+
+---
+
+###### Row 11 — Subscription about to renew
+
+**Action:**
+3 days before the subscription expiry date.
+
+**WhatsApp:**
+Hi [Name], your Keydemand [Plan] subscription will auto-renew on [Renewal date] for ₹[Amount]. No action needed to continue. To cancel, do so before [Renewal date].
+
+**Email:**
+Subject: Your subscription renews on [Renewal date]
+
+Hi [Name],
+
+Your [Plan] subscription will auto-renew on [Renewal date] and ₹[Amount] will be charged.
+
+No action is needed if you wish to continue. To cancel auto-renewal, manage your subscription before [Renewal date].
+
+**Notification:**
+Your subscription renews on [Renewal date]
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Details
+
+---
+
+###### Row 12 — Subscription expired
+
+**Action:**
+Plan lapses without renewal.
+
+**WhatsApp:**
+Hi [Name], your Keydemand subscription expired on [Expiry date]. Your listings are currently paused. Renew now to restore visibility and full access.
+
+**Email:**
+Subject: Your subscription has expired
+Hi [Name],
+
+Your [Plan] subscription expired on [Expiry date] and your listings have been paused.
+
+Renew to restore full access and put your listings back in front of live Requirement.
+
+**Notification:**
+Your subscription has expired
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+Subscribe
+
+---
+
+###### Row 13 — Payment failed
+
+**Action:**
+Auto-renewal payment declined
+
+**WhatsApp:**
+Hi [Name], your Keydemand subscription auto-renewal failed on [Renewal date]. Please update your payment method to avoid losing access to your listings and features.
+
+**Email:**
+Action needed: your payment did not go through
+
+Hi [Name],
+
+We could not auto-renew your [Plan] subscription. The payment of ₹[Amount] on [Renewal date] was unsuccessful.
+
+Update your payment method within [X] days to avoid interruption to your listings.
+
+**Notification:**
+Auto-renewal failed — payment unsuccessful. Update your payment method now.
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+Subscribe
+
+---
+
+###### Row 14 — Post property with pdf
+
+**Action:**
+Agent posts a property (listing PDF generated).
+
+**WhatsApp:**
+Hi [Name], your [property type] property [property ID] at [Locality], [City] is now live on Keydemand. Tap below to view your listing and share it with potential occupiers.
+
+**Email:**
+Hi [Name],
+
+Your [property type] property [Property ID] at [Locality], [City] has been posted successfully and is now live.
+
+The listing sheet is attached.
+
+**Notification:**
+NA
+
+**Toast:**
+[Type] property [ID] in [Locality], [City] is live. Download attached PDF.
+
+**Attachment:**
+Property PDF
+
+**CTA:**
+View property
+
+---
+
+###### Row 15 — Edit property with pdf
+
+**Action:**
+Agent edit his property
+
+**WhatsApp:**
+Hi [Name], your [property type] property [property ID] at [Locality], [City] has been updated on Keydemand. Tap below to review the updated listing.
+
+**Email:**
+Hi [Name],
+
+Your [property type] property [Property ID] at [Locality], [City] has been updated. The revised listing sheet is attached.
+
+**Notification:**
+NA
+
+**Toast:**
+[Type] property [ID] in [Locality], [City] is updated. Download attached PDF.
+
+**Attachment:**
+Property PDF
+
+**CTA:**
+View property
+
+---
+
+###### Row 16 — Post Requirement 
+
+**Action:**
+Agent posts a requirement.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+Requirement [ID] for [Type] in [Locality], [City] is live.
+
+**Toast:**
+Requirement [ID] for [Type] in [Locality], [City] is live.
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 17 — Edit Requirement
+
+**Action:**
+Agent edits his requirement
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+Requirement [ID] for [Type] in [Locality], [City] has been edited successfully.
+
+**Toast:**
+Changes saved.
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 18 — Relevant property received against Requirement
+
+**Action:**
+A new property matches a requirement the agent posted.
+
+**WhatsApp:**
+[40] new properties match your requirements. Explore them now.
+
+**Email:**
+NA
+
+**Notification:**
+A property matches your requirement in [Locality], [City]. Tap to view.
+
+**Toast:**
+New match for your requirement in [Locality].
+
+**Attachment:**
+NA
+
+**CTA:**
+View Relevancy
+
+---
+
+###### Row 19 — Relevant Requirement received against properties
+
+**Action:**
+A new requirement matches a property the agent listed.
+
+**WhatsApp:**
+[40] new requirements match your listings. Explore them now.
+
+**Email:**
+NA
+
+**Notification:**
+A requirement matches your property in [Locality], [City]. Tap to view.
+
+**Toast:**
+New Requirement matches your property in [Locality].
+
+**Attachment:**
+NA
+
+**CTA:**
+View Relevancy
+
+---
+
+###### Row 20 — My Phone number viewed
+
+**Action:**
+Someone views the agent's number on a listing (daily lead signal).
+
+**WhatsApp:**
+[agent] [Himanshu]  viewed your number for property [ID] in [Locality].
+
+**Email:**
+NA
+
+**Notification:**
+[User Type] [user name viewed your number for property [ID] in [Locality].
+
+**Toast:**
+[User Type] [user name viewed your number for property [ID] in [Locality].
+
+**Attachment:**
+NA
+
+**CTA:**
+View phone number
+
+---
+
+###### Row 21 — Phone number request accepted
+
+**Action:**
+Owner approves/declines the agent's request to view a number.
+
+**WhatsApp:**
+Approved: Hi [Name], good news. Your request to connect with [User name] from [Brand name] for their [asset class] requirement in [City] has been approved. You can reach them directly at [Mobile number].
+
+Declined: Hi [Name], unfortunately your request to connect with [User name] from [Brand name] for their requirement in [City] has not been approved. Please continue exploring other opportunities on the platform.
+
+**Email:**
+NA
+
+**Notification:**
+Approved: Your contact request to connect with [User type] [User name] for their Requirement in [City] has been approved. The number is now available for you to call.
+
+**Toast:**
+Approved: contact request approved, tap to view the number.
+Declined: contact request not approved.
+
+**Attachment:**
+NA
+
+**CTA:**
+View phone number
+
+---
+
+###### Row 22 — Request to view image received
+
+**Action:**
+Someone requests to view the agent's hidden images.
+
+**WhatsApp:**
+Hi [Name], [User type] is interested in your property at [Locality], [City] and has requested to view images. Kindly action the request.
+
+**Email:**
+NA
+
+**Notification:**
+[User type] is interested in your [property type] [property ID] at [Locality], [City] and has requested to view images. Kindly action the request.
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+Review Request
+
+---
+
+###### Row 23 — Request to view image done by me
+
+**Action:**
+Agent receives a response to a requests to view hidden images on a listing.
+
+**WhatsApp:**
+Approved: Hi [Name], the images you requested for the property at [Locality], [City] on Keydemand are now available. View them now.
+
+Declined: Hi [Name], your image request for the property at [Locality], [City] was not approved. Keep exploring other matching properties.
+
+**Email:**
+NA
+
+**Notification:**
+Approved: Images are now available for the property at [Locality], [City] that you requested. View them now.
+Declined: Image request done by you for [property type] [property ID] is rejected.
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Property
+
+---
+
+###### Row 24 — Project interest shown by me
+
+**Action:**
+Agent shows interest in a project.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+You have successfully shown interest in [project name]
+
+**Toast:**
+You have successfully shown interest in [project name]
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 25 — New Requirement in Cities that Agent has subscribed (WEEKLY)
+
+**Action:**
+New requirements posted today in cities the agent subscribed, this will be sent weekly combined 
+
+**WhatsApp:**
+[n] new requirements added across [city], [city],[city]. Upload your properties to match them.
+
+**Email:**
+NA
+
+**Notification:**
+NA
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+Upload Properties
+
+---
+
+###### Row 26 — New Requirement in city user added while onboarding - Not subscribed user (WEEKLY)
+
+**Action:**
+New requirements in the city added at onboarding — agent not subscribed. (SEND WEEKLY)
+
+**WhatsApp:**
+[n] new requirements added across [city], [city],[city]. Upload a property to match them.
+
+**Email:**
+NA
+
+**Notification:**
+NA
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+Upload Properties
+
+---
+
+###### Individual Brands (columns J–Q)
+
+| Row | Notifications for Retail & FnB Brands | Action | Attachment | CTA |
+|---|---|---|---|---|
+| 3 | Welcome | First time an brand registers on the platform. | NA | Complete profile |
+| 4 | Onboarding incomplete | Signed up but profile left incomplete — 24 hrs later. | NA | Complete profile |
+| 5 | Free listing available | Brand is on the free plan with listing still available. | NA | Upload listing |
+| 6 | Free plan exhausted | Free listing limit used up. | NA | NA |
+| 7 | Post Requirement  | Brand posts a requirement. | NA | NA |
+| 8 | Edit Requirement | Brand edits his requirement | NA | NA |
+| 9 | Relevant property received against Requirement | A new property matches a requirement the brand posted. | NA | View Relevancy |
+| 10 | Phone number request received | Brand received a request to view their phone number | NA | View Request |
+| 11 | Image request answer received by me | Brand requests to view hidden images on a listing and the outcome is either approved or rejected | NA | View Property |
+| 12 | Project interest shown by me | Brand shows interest in a project. | NA | NA |
+
+###### Row 3 — Welcome
+
+**Action:**
+First time an brand registers on the platform.
+
+**WhatsApp:**
+Hi [Name], welcome aboard to Keydemand, India's CRE marketplace. Your account is now active. Start exploring active properties across cities.
+Team Keydemand
+#CRESimplified
+
+**Email:**
+NA
+
+**Notification:**
+NA
+
+**Toast:**
+Welcome to Keydemand. Your account is active.
+
+**Attachment:**
+NA
+
+**CTA:**
+Complete profile
+
+---
+
+###### Row 4 — Onboarding incomplete
+
+**Action:**
+Signed up but profile left incomplete — 24 hrs later.
+
+**WhatsApp:**
+Hi [Name], your Keydemand profile is not complete yet. Finish it and we can start matching you with the right properties.
+
+**Email:**
+NA
+
+**Notification:**
+NA
+
+**Toast:**
+Complete your profile for better recommendations.
+
+**Attachment:**
+NA
+
+**CTA:**
+Complete profile
+
+---
+
+###### Row 5 — Free listing available
+
+**Action:**
+Brand is on the free plan with listing still available.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+You have [n] free listing(s) left. Post a Requirement whenever you're ready.
+
+**Toast:**
+You have [n] free listing(s) left.
+
+**Attachment:**
+NA
+
+**CTA:**
+Upload listing
+
+---
+
+###### Row 6 — Free plan exhausted
+
+**Action:**
+Free listing limit used up.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+You have exhausted all your listings. Enroll for Enterprise Solution to post more.
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 7 — Post Requirement 
+
+**Action:**
+Brand posts a requirement.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+Requirement [ID] for [Type] in [Locality], [City] is live.
+
+**Toast:**
+Requirement [ID] for [Type] in [Locality], [City] is live.
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 8 — Edit Requirement
+
+**Action:**
+Brand edits his requirement
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+Requirement [ID] for [Type] in [Locality], [City] has been edited successfully.
+
+**Toast:**
+Changes saved.
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 9 — Relevant property received against Requirement
+
+**Action:**
+A new property matches a requirement the brand posted.
+
+**WhatsApp:**
+[40] new properties match your requirements. Explore them now.
+
+**Email:**
+NA
+
+**Notification:**
+A property matches your requirement in [Locality], [City]. Tap to view.
+
+**Toast:**
+New match for your requirement in [Locality].
+
+**Attachment:**
+NA
+
+**CTA:**
+View Relevancy
+
+---
+
+###### Row 10 — Phone number request received
+
+**Action:**
+Brand received a request to view their phone number
+
+**WhatsApp:**
+Hi [Name], you have a new lead for your [Requirement id]  in [city][location]. [Agent],[Himanshu] has requested your contact details to connect with you for their [property id] in [city], [location]. Kindly accept or reject accordingly. 
+
+**Email:**
+NA
+
+**Notification:**
+You have a new contact request for [ID] at [Locality], [City]. A potential [buyer / tenant / agent] wants to connect. Approve to share your number.
+
+**Toast:**
+(blank)
+
+**Attachment:**
+NA
+
+**CTA:**
+View Request
+
+---
+
+###### Row 11 — Image request answer received by me
+
+**Action:**
+Brand requests to view hidden images on a listing and the outcome is either approved or rejected
+
+**WhatsApp:**
+Approved: Hi [Name], the images you requested for the property at [Locality], [City] on Keydemand are now available. View them now.
+
+Declined: Hi [Name], your image request for the property at [Locality], [City] was not approved. Keep exploring other matching properties.
+
+**Email:**
+(blank)
+
+**Notification:**
+Approved: Images are now available for the property at [Locality], [City] that you requested. View them now.
+Declined: Image request done by you for [property type] [property ID] is rejected.
+
+**Toast:**
+Approved: images are now available for [ID].
+Declined: your image request for [ID] was not approved.
+
+**Attachment:**
+NA
+
+**CTA:**
+View Property
+
+---
+
+###### Row 12 — Project interest shown by me
+
+**Action:**
+Brand shows interest in a project.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+You have successfully shown interest in [project name]
+
+**Toast:**
+Interest shown successfully
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Individual Office/Managed Space Occupier (columns S–Z)
+
+| Row | Notifications for Office Occupiers & Managed Space Occupier | Action | Attachment | CTA |
+|---|---|---|---|---|
+| 3 | Welcome | First time an tenant registers on the platform. | NA | Complete profile |
+| 4 | Onboarding incomplete | Signed up but profile left incomplete — 24 hrs later. | NA | Complete profile |
+| 5 | Free listing available | Tenant is on the free plan with listing still available. | NA | Upload listing |
+| 6 | Free plan exhausted | Free listing limit used up. | NA | NA |
+| 7 | Post Requirement  | Tenant posts a requirement. | NA | NA |
+| 8 | Edit Requirement | Tenant edits his requirement | NA | NA |
+| 9 | Relevant property received against Requirement | A new property matches a requirement the tenant posted. | NA | View Relevancy |
+| 10 | My Phone number viewed | Tenant phone number viewed | NA | View details |
+| 11 | Image request accepted | Tenant requests to view hidden images on a listing. | NA | View Property |
+| 12 | Project interest shown by me | Tenant shows interest in a project. | NA | NA |
+
+###### Row 3 — Welcome
+
+**Action:**
+First time an tenant registers on the platform.
+
+**WhatsApp:**
+Hi [Name], welcome aboard to Keydemand, India's CRE marketplace. Your account is now active. Start exploring active properties across cities.
+Team Keydemand
+#CRESimplified
+
+**Email:**
+NA
+
+**Notification:**
+NA
+
+**Toast:**
+Welcome to Keydemand. Your account is active.
+
+**Attachment:**
+NA
+
+**CTA:**
+Complete profile
+
+---
+
+###### Row 4 — Onboarding incomplete
+
+**Action:**
+Signed up but profile left incomplete — 24 hrs later.
+
+**WhatsApp:**
+Hi [Name], your Keydemand profile is not complete yet. Finish it and we can start matching you with the right properties.
+
+**Email:**
+NA
+
+**Notification:**
+NA
+
+**Toast:**
+Complete your profile for better recommendations.
+
+**Attachment:**
+NA
+
+**CTA:**
+Complete profile
+
+---
+
+###### Row 5 — Free listing available
+
+**Action:**
+Tenant is on the free plan with listing still available.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+You have [n] free listing(s) left. Post a Requirement whenever you're ready.
+
+**Toast:**
+You have [n] free listing(s) left.
+
+**Attachment:**
+NA
+
+**CTA:**
+Upload listing
+
+---
+
+###### Row 6 — Free plan exhausted
+
+**Action:**
+Free listing limit used up.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+You have exhausted all your listings. Enroll for Enterprise Solution to post more.
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 7 — Post Requirement 
+
+**Action:**
+Tenant posts a requirement.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+Requirement [ID] for [Type] in [Locality], [City] is live.
+
+**Toast:**
+Requirement [ID] for [Type] in [Locality], [City] is live.
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 8 — Edit Requirement
+
+**Action:**
+Tenant edits his requirement
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+Requirement [ID] for [Type] in [Locality], [City] has been edited successfully.
+
+**Toast:**
+Changes saved.
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 9 — Relevant property received against Requirement
+
+**Action:**
+A new property matches a requirement the tenant posted.
+
+**WhatsApp:**
+[40] new properties match your requirements. Explore them now.
+
+**Email:**
+(blank)
+
+**Notification:**
+A property matches your requirement in [Locality], [City]. Tap to view.
+
+**Toast:**
+New match for your requirement in [Locality].
+
+**Attachment:**
+NA
+
+**CTA:**
+View Relevancy
+
+---
+
+###### Row 10 — My Phone number viewed
+
+**Action:**
+Tenant phone number viewed
+
+**WhatsApp:**
+Hi [Name],
+
+Your contact number was viewed by [user type], [Name] ([Contact]) regarding your requirement in [City], [Location] (Requirement ID: [Requirement ID]).
+
+They may reach out to you shortly.
+
+Team Keydemand
+
+**Email:**
+(blank)
+
+**Notification:**
+Your Contact Details Were Viewed
+
+[User type], [Name] viewed your contact details regarding your requirement in [City], [Location].
+
+They may contact you shortly.
+
+**Toast:**
+(blank)
+
+**Attachment:**
+NA
+
+**CTA:**
+View details
+
+---
+
+###### Row 11 — Image request accepted
+
+**Action:**
+Tenant requests to view hidden images on a listing.
+
+**WhatsApp:**
+Approved: Hi [Name], the images you requested for the property at [Locality], [City] on Keydemand are now available. View them now.
+
+Declined: Hi [Name], your image request for the property at [Locality], [City] was not approved. Keep exploring other matching properties.
+
+**Email:**
+(blank)
+
+**Notification:**
+Approved: Images are now available for the property at [Locality], [City] that you requested. View them now.
+Declined: Image request done by you for [property type] [property ID] is rejected.
+
+**Toast:**
+Approved: images are now available for [ID].
+Declined: your image request for [ID] was not approved.
+
+**Attachment:**
+NA
+
+**CTA:**
+View Property
+
+---
+
+###### Row 12 — Project interest shown by me
+
+**Action:**
+Tenant shows interest in a project.
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+You have successfully shown interest in [project name]
+
+**Toast:**
+Interest shown successfully
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Keydemand Team (columns AB–AI)
+
+| Row | Notifications for Keydemand Team | Action | Attachment | CTA |
+|---|---|---|---|---|
+| 3 | New Enterprise User Assigned | New enterprise user assigned to any Keydemand team member (POC) | NA | View Details |
+| 4 | New Project Assigned | New project assigned to Keydemand team users (POC) | NA | NA |
+| 5 | Assigned Project Lead | New lead to assigned projects, sent only to the assigned KD team members | NA | View Lead |
+| 6 | Relevant Requirements to Project | New relevant Requirements received to the assigned projects | NA | NA |
+| 7 | Property Posted by Self | Property posted by self | Property PDF | View property |
+| 8 | Requirement Posted by Self | Requirement posted by self | NA | NA |
+| 9 | Relevant property received against self Requirement | A new property matches a requirement the KD user has posted. | NA | View relevancy |
+| 10 | Relevant property received against Assigned Enterprise Requirement | New property matches a requirement for assigned Enterprise Account to KD user | NA | View Requirement |
+| 11 | Relevant Requirement received against self properties | A new requirement matches a property the KD user has listed. | NA | View Relevancy |
+| 12 | My Phone number viewed | Phone number viewed in the case of self properties/Requirements or assigned Enterprise Account Requirements | NA | View phone number |
+| 13 | Request to view image received | Someone requests to view the hidden images of your uploaded property. | NA | Review Request |
+| 14 | Request to view image done by me, answer to this | KD user receives a response to a requests to view hidden images on a listing. | NA | View Property |
+| 15 | New Marketing Lead for Developer | Any new lead received for a developer enquiry | NA | View Lead |
+| 16 | New Marketing Lead for Operator | Any new lead received for a operator enquiry | NA | View Lead |
+| 17 | New Marketing Lead for Enterprise | New lead for Enterprise Account either fresh or for an individual who wants to convert clicks on become an enterprise | NA | View Lead |
+| 18 | Assigned Leads to me | Any leads assigned by the control panel to the KD user  | NA | View Lead |
+| 19 | High Value Lead auto assigned to me | Any HVL leads assigned by the control panel to the KD user (this is an automatically assigned lead when the rule is created for the HVL) | NA | View Lead |
+| 20 | Daily Digest  | Its a daily summary to be sent around 6pm | - | - |
+| 23 | Phone number requested for assigned Enterprise Requirement | - | - | - |
+
+###### Row 3 — New Enterprise User Assigned
+
+**Action:**
+New enterprise user assigned to any Keydemand team member (POC)
+
+**WhatsApp:**
+NA
+
+**Email:**
+Hi [name], A new enterprise user has been assigned to you [brand name] [user type] [asset class] [user name] [phone number] [city]. View details 
+
+**Notification:**
+A new [brand name] is assigned to you, view details
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Details
+
+---
+
+###### Row 4 — New Project Assigned
+
+**Action:**
+New project assigned to Keydemand team users (POC)
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+A new project [id] is assigned to you, view details
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 5 — Assigned Project Lead
+
+**Action:**
+New lead to assigned projects, sent only to the assigned KD team members
+
+**WhatsApp:**
+Hi [Name], you have a new lead on [Project name] in [City] from [User type]. The full details are on the project page.
+
+**Email:**
+Subject: New lead on [Project name]
+
+Hi [Name],
+
+A new lead has come in on [Project name], [City].
+
+Name: [Name]
+Type: [User type]
+City: [City]
+Received: [Date]
+
+Full details are on the project page.
+
+**Notification:**
+New lead on [Project name] from [User type], [City]. Tap to view the details.
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Lead
+
+---
+
+###### Row 6 — Relevant Requirements to Project
+
+**Action:**
+New relevant Requirements received to the assigned projects
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+[project name], [city] has received relevant Requirement [id]
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 7 — Property Posted by Self
+
+**Action:**
+Property posted by self
+
+**WhatsApp:**
+Hi [Name], your [property type] property [property ID] at [Locality], [City] is now live on Keydemand. Tap below to view your listing and share it with potential occupiers.
+
+**Email:**
+Subject: Your property [Property ID] is live on Keydemand
+
+Hi [Name],
+
+Your [property type] property [Property ID] at [Locality], [City] has been posted successfully and is now live.
+
+The listing sheet is attached.
+
+**Notification:**
+[Type] property [ID] in [Locality], [City] is live. Download attached PDF.
+
+**Toast:**
+Property posted successfully
+
+**Attachment:**
+Property PDF
+
+**CTA:**
+View property
+
+---
+
+###### Row 8 — Requirement Posted by Self
+
+**Action:**
+Requirement posted by self
+
+**WhatsApp:**
+NA
+
+**Email:**
+NA
+
+**Notification:**
+Requirement [ID] for [Type] in [Locality], [City] is live.
+
+**Toast:**
+Requirement [ID] for [Type] in [Locality], [City] is live.
+
+**Attachment:**
+NA
+
+**CTA:**
+NA
+
+---
+
+###### Row 9 — Relevant property received against self Requirement
+
+**Action:**
+A new property matches a requirement the KD user has posted.
+
+**WhatsApp:**
+[40] new properties match your requirements. Explore them now.
+
+**Email:**
+NA
+
+**Notification:**
+A property matches your requirement in [Locality], [City]. Tap to view.
+
+**Toast:**
+New match for your requirement in [Locality].
+
+**Attachment:**
+NA
+
+**CTA:**
+View relevancy
+
+---
+
+###### Row 10 — Relevant property received against Assigned Enterprise Requirement
+
+**Action:**
+New property matches a requirement for assigned Enterprise Account to KD user
+
+**WhatsApp:**
+NA
+
+**Email:**
+Hi [name], Your brands [brand name] [relevancy], [brand name] [relevancy], [brand name] [relevancy], [brand name] [relevancy], [brand name] [relevancy] etc Kindly check if any property interests you.
+
+**Notification:**
+[brand name] has received a relevant property [id] in [locality], [city]
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Requirement
+
+---
+
+###### Row 11 — Relevant Requirement received against self properties
+
+**Action:**
+A new requirement matches a property the KD user has listed.
+
+**WhatsApp:**
+[40] new requirements match your listings. Explore them now.
+
+**Email:**
+NA
+
+**Notification:**
+A requirement matches your property in [Locality], [City]. Tap to view.
+
+**Toast:**
+New Requirement matches your property in [Locality].
+
+**Attachment:**
+NA
+
+**CTA:**
+View Relevancy
+
+---
+
+###### Row 12 — My Phone number viewed
+
+**Action:**
+Phone number viewed in the case of self properties/Requirements or assigned Enterprise Account Requirements
+
+**WhatsApp:**
+Hi [Name],
+
+Your contact number was viewed by [user type], [Name] ([Contact]) regarding your requirement in [City], [Location] (Requirement ID: [Requirement ID]).
+
+They may reach out to you shortly.
+
+**Email:**
+NA
+
+**Notification:**
+[User Type] [user name viewed your number for property [ID] in [Locality].
+
+**Toast:**
+[User Type] [user name viewed your number for property [ID] in [Locality].
+
+**Attachment:**
+NA
+
+**CTA:**
+View phone number
+
+---
+
+###### Row 13 — Request to view image received
+
+**Action:**
+Someone requests to view the hidden images of your uploaded property.
+
+**WhatsApp:**
+Hi [Name], [User type] is interested in your property at [Locality], [City] and has requested to view images. Kindly action the request.
+
+**Email:**
+NA
+
+**Notification:**
+[User type] is interested in your [property type] [property ID] at [Locality], [City] and has requested to view images. Kindly action the request.
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+Review Request
+
+---
+
+###### Row 14 — Request to view image done by me, answer to this
+
+**Action:**
+KD user receives a response to a requests to view hidden images on a listing.
+
+**WhatsApp:**
+Approved: Hi [Name], the images you requested for the property at [Locality], [City] on Keydemand are now available. View them now.
+
+Declined: Hi [Name], your image request for the property at [Locality], [City] was not approved. Keep exploring other matching properties.
+
+**Email:**
+NA
+
+**Notification:**
+Approved: Images are now available for the property at [Locality], [City] that you requested. View them now.
+Declined: Image request done by you for [property type] [property ID] is rejected.
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Property
+
+---
+
+###### Row 15 — New Marketing Lead for Developer
+
+**Action:**
+Any new lead received for a developer enquiry
+
+**WhatsApp:**
+Developer Enquiry Form Information
+
+**Email:**
+Developer Enquiry Form Information
+
+**Notification:**
+A new developer enquiry is done by [developer name], [user name]
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Lead
+
+---
+
+###### Row 16 — New Marketing Lead for Operator
+
+**Action:**
+Any new lead received for a operator enquiry
+
+**WhatsApp:**
+Operator Enquiry Form Information
+
+**Email:**
+Operator Enquiry Form Information
+
+**Notification:**
+A new operator enquiry is done by [operator name], [user name]
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Lead
+
+---
+
+###### Row 17 — New Marketing Lead for Enterprise
+
+**Action:**
+New lead for Enterprise Account either fresh or for an individual who wants to convert clicks on become an enterprise
+
+**WhatsApp:**
+Brand Name,  Mobile Number, Name of the person, Date, Email id (if provided)
+
+**Email:**
+Brand Name,  Mobile Number, Name of the person, Date, Email id (if provided)
+
+**Notification:**
+A new enterprise enquiry is done by [brand name] 
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Lead
+
+---
+
+###### Row 18 — Assigned Leads to me
+
+**Action:**
+Any leads assigned by the control panel to the KD user 
+
+**WhatsApp:**
+Assigned lead details
+
+**Email:**
+Assigned lead details
+
+**Notification:**
+Keep this as what currently we have done
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Lead
+
+---
+
+###### Row 19 — High Value Lead auto assigned to me
+
+**Action:**
+Any HVL leads assigned by the control panel to the KD user (this is an automatically assigned lead when the rule is created for the HVL)
+
+**WhatsApp:**
+Assigned HVL lead details
+
+**Email:**
+Assigned HVL lead details
+
+**Notification:**
+Keep this as what currently we have done
+
+**Toast:**
+NA
+
+**Attachment:**
+NA
+
+**CTA:**
+View Lead
+
+---
+
+###### Row 20 — Daily Digest 
+
+**Action:**
+Its a daily summary to be sent around 6pm
+
+**WhatsApp:**
+(blank)
+
+**Email:**
+Subject: Your Keydemand day — [n] updates to review
+
+Hi [Name],
+
+Here’s a quick overview of your day on Keydemand.
+
+Needs action
+
+[n] high-value leads
+[n] new leads on your projects
+[n] marketing leads
+[n] leads assigned to you
+
+New to you
+
+[n] enterprise accounts assigned
+[n] projects assigned
+
+Matches & opportunities
+
+[n] enterprise matches to review
+[n] new Requirements on your projects
+[n] matches on your listings & requirements
+
+Activity
+
+[n] number views · [n] image requests
+
+Open your dashboard to action these → [link]
+
+— Team Keydemand
+
+**Notification:**
+(blank)
+
+**Toast:**
+(blank)
+
+**Attachment:**
+(blank)
+
+**CTA:**
+(blank)
+
+---
+
+###### Row 23 — Phone number requested for assigned Enterprise Requirement
+
+**Action:**
+(blank)
+
+**WhatsApp:**
+(blank)
+
+**Email:**
+(blank)
+
+**Notification:**
+(blank)
+
+**Toast:**
+(blank)
+
+**Attachment:**
+(blank)
+
+**CTA:**
+(blank)
+
+---
+
+###### Admin (columns AK–AN)
+
+| Row | Notifications for Admin Team | Action |
+|---|---|---|
+| 3 | New Retail or FnB Brand Sign-up | Any new retail or fnb brand sign-up on the platform and fills the new Requirement |
+| 4 | New office or managed space sign-up | New office or managed space sign-up |
+| 5 | New managed space Requirement  | Any new managed space Requirement on the platform |
+| 6 | New Enterprise User Enquiry | A new enterprise user enquired on the platform |
+| 7 | New Enterprise User Added | New enterprise user added on the platform from control panel  |
+| 8 | New Enterprise User Converted | A new enterprise user converted from individual to enterprise |
+| 9 | New Developer Enquiry | A new developer enquiry done from website |
+| 10 | New Operator Enquiry | A new operator enquiry done from website |
+| 11 | New Pending Sign-up | A new pending sign-up on the platform  |
+| 12 | New High Value Leads | Any new high value lead on the platform |
+| 13 | Agent Subscribed | New agent purchased subscription on the platform, even re-subscribed or auto-pay |
+| 14 | Account Deletion Request | Any new account deletion raised by user |
+| 15 | New Project Lead | New project lead received on the platform  |
+| 16 | Contact viewed  | Any contact viewed on the platform  |
+| 17 | Image requested | Any View image request done on the platform  |
+| 18 | Contact requested | Any contact request done on the platform  |
+| 19 | View phone number | Any view phone number done on the platform |
+| 20 | New Requirements | Any new Requirement posted on the platform |
+| 21 | New Properties | Any new property posted on the platform |
+| 22 | New Projects | Any new project uploaded on the platform |
+
+###### Row 3 — New Retail or FnB Brand Sign-up
+
+**Action:**
+Any new retail or fnb brand sign-up on the platform and fills the new Requirement
+
+**Email:**
+Subject: New Retail/F&B brand sign-up — [Brand name]
+
+[Brand name] ([City]) has signed up and posted a requirement. Review in the admin panel.
+
+**Notification:**
+New Retail/F&B brand sign-up: [Brand name], [City].
+
+---
+
+###### Row 4 — New office or managed space sign-up
+
+**Action:**
+New office or managed space sign-up
+
+**Email:**
+Subject: New office/managed space sign-up — [Company]
+
+[Name] from [Company], [City] has signed up as an office/managed space occupier. Review in the admin panel.
+
+**Notification:**
+New office/managed space sign-up: [Company], [City].
+
+---
+
+###### Row 5 — New managed space Requirement 
+
+**Action:**
+Any new managed space Requirement on the platform
+
+**Email:**
+Subject: New managed space requirement — [City]
+
+A new managed space requirement has been posted in [Locality], [City]. Review in the admin panel.
+
+**Notification:**
+New managed space requirement in [Locality], [City].
+
+---
+
+###### Row 6 — New Enterprise User Enquiry
+
+**Action:**
+A new enterprise user enquired on the platform
+
+**Email:**
+Subject: New enterprise enquiry — [Name]
+
+[Name] from [Company], [City] has sent an enterprise enquiry. Review and assign.
+
+**Notification:**
+New enterprise enquiry: [Name], [Company], [City].
+
+---
+
+###### Row 7 — New Enterprise User Added
+
+**Action:**
+New enterprise user added on the platform from control panel 
+
+**Email:**
+Subject: Enterprise user added — [Company]
+
+[Company] ([City]) has been added as an enterprise user from the control panel. Assign someone to onboard them.
+
+**Notification:**
+Enterprise user added: [Company], [City].
+
+---
+
+###### Row 8 — New Enterprise User Converted
+
+**Action:**
+A new enterprise user converted from individual to enterprise
+
+**Email:**
+Subject: Enterprise user converted — [Company]
+
+[Name] ([Company], [City]) has converted from an individual to an enterprise account. Review the details.
+
+**Notification:**
+Converted to enterprise: [Company], [City].
+
+---
+
+###### Row 9 — New Developer Enquiry
+
+**Action:**
+A new developer enquiry done from website
+
+**Email:**
+Subject: Enterprise user converted — [Company]
+
+[Name] ([Company], [City]) has converted from an individual to an enterprise account. Review the details.
+
+**Notification:**
+New developer enquiry: [Developer name], [City].
+
+---
+
+###### Row 10 — New Operator Enquiry
+
+**Action:**
+A new operator enquiry done from website
+
+**Email:**
+Subject: New operator enquiry — [Operator name]
+
+[Operator name] ([City]) [phone number] has sent an enquiry from the website. Review and assign.
+
+**Notification:**
+New operator enquiry: [Operator name], [City].
+
+---
+
+###### Row 11 — New Pending Sign-up
+
+**Action:**
+A new pending sign-up on the platform 
+
+**Email:**
+Subject: Pending sign-up -
+
+([User type], [mobile number] has a pending sign-up awaiting verification. Review and approve.
+
+**Notification:**
+Pending sign-up: [User type], [mobile number]
+
+---
+
+###### Row 12 — New High Value Leads
+
+**Action:**
+Any new high value lead on the platform
+
+**Email:**
+Subject: New high-value lead — [Lead name]
+
+A high-value lead ([Lead name], [City]) has come in.  
+
+**Notification:**
+New high-value lead: [Lead name], [City].
+
+---
+
+###### Row 13 — Agent Subscribed
+
+**Action:**
+New agent purchased subscription on the platform, even re-subscribed or auto-pay
+
+**Email:**
+Subject: Agent subscribed — [Name]
+
+[Name] has taken a [asset class][city][price] [total amount] subscription ([new / renewal / auto-pay]). View in the admin panel.
+
+**Notification:**
+Agent subscribed: [Name], ([new / renewal / auto-pay]).
+
+---
+
+###### Row 14 — Account Deletion Request
+
+**Action:**
+Any new account deletion raised by user
+
+**Email:**
+Subject: Account deletion request — [Name]
+
+[Name] ([User type], [City]) [mobile number] has requested account deletion. Review and process it.
+
+**Notification:**
+Account deletion request: [Name], [User type].
+
+---
+
+###### Row 15 — New Project Lead
+
+**Action:**
+New project lead received on the platform 
+
+**Email:**
+Subject: New project lead — [Project name]
+
+A new lead came in on [Project name], [City] from [User type], [name], [phone number]. Review and assign.
+
+**Notification:**
+New project lead: [Project name], [City].
+
+---
+
+###### Row 16 — Contact viewed 
+
+**Action:**
+Any contact viewed on the platform 
+
+**Email:**
+NA
+
+**Notification:**
+[User type] [name] viewed a contact of [user type] [user name] [ID] in [Locality], [City].
+
+---
+
+###### Row 17 — Image requested
+
+**Action:**
+Any View image request done on the platform 
+
+**Email:**
+NA
+
+**Notification:**
+[User type] [name] requested images for [property type] [Property ID] in [Locality], [City].
+
+---
+
+###### Row 18 — Contact requested
+
+**Action:**
+Any contact request done on the platform 
+
+**Email:**
+NA
+
+**Notification:**
+[User type] requested contact on [ID] in [Locality], [City].
+
+---
+
+###### Row 19 — View phone number
+
+**Action:**
+Any view phone number done on the platform
+
+**Email:**
+NA
+
+**Notification:**
+[User type] viewed a phone number on [ID] in [Locality], [City].
+
+---
+
+###### Row 20 — New Requirements
+
+**Action:**
+Any new Requirement posted on the platform
+
+**Email:**
+Subject: New requirements today — [n]
+
+[n] new requirements were posted today across [Cities]. See the breakdown in the admin panel.
+
+**Notification:**
+New requirement posted: [Type] in [Locality], [City].
+
+---
+
+###### Row 21 — New Properties
+
+**Action:**
+Any new property posted on the platform
+
+**Email:**
+Subject: New properties today — [n]
+
+[n] new properties were posted today across [Cities]. See the breakdown in the admin panel.
+
+**Notification:**
+New property posted: [Property type] in [Locality], [City].
+
+---
+
+###### Row 22 — New Projects
+
+**Action:**
+Any new project uploaded on the platform
+
+**Email:**
+Subject: New projects today — [n]
+
+[n] new projects were added today. See the breakdown in the admin panel.
+
+**Notification:**
+New project uploaded: [Project name], [City].
+
+---
+
+###### Enterprise Users (columns AP–AW)
+
+| Row | Notifications for Enterprise Users | Action | Attachment | CTA |
+|---|---|---|---|---|
+| 3 | Phone number request received | Brand received a request to view their phone number | - | View Request |
+| 4 | New relevant properties towards their Requirements (Office, Managed Space & Brands) | When user uploads Requirement that time if user has any properties relevant & also if user receives any new relevancy toward their Requirements | NA | View Relevancy |
+| 5 | My phone number viewed (Only for office, mng space users) | Enterprise office user has posted a requirement and their phone number is viewed by a user whose property is matched  | - | View details |
+
+###### Row 3 — Phone number request received
+
+**Action:**
+Brand received a request to view their phone number
+
+**WhatsApp:**
+Hi [Name], you have a new lead for your [Requirement id]  in [city][location]. [Agent],[Himanshu] has requested your contact details to connect with you for their [property id] in [city], [location]. Kindly accept or reject accordingly. 
+
+**Email:**
+Subject: New lead for your [Requirement ID] – [City], [Location]
+
+Hi [Name],
+
+You have a new lead for your Requirement [Requirement ID] in [City], [Location].
+
+[Agent Name] ([User Name]) has asked for your contact details so they can reach you about their property [Property ID] in [City], [Location].
+
+Please log in to accept or reject the request.
+
+**Notification:**
+New Lead for your [Requirement ID] – [City, Location]
+
+[Agent Name] ([User Name]) has requested your contact details for [Property ID] in [City, Location]. Please accept or reject the request accordingly.
+
+**Toast:**
+(blank)
+
+**Attachment:**
+(blank)
+
+**CTA:**
+View Request
+
+---
+
+###### Row 4 — New relevant properties towards their Requirements (Office, Managed Space & Brands)
+
+**Action:**
+When user uploads Requirement that time if user has any properties relevant & also if user receives any new relevancy toward their Requirements
+
+**WhatsApp:**
+[40] new properties match your requirements. Explore them now.
+
+**Email:**
+ Subject: [40] new properties match your requirement in [Locality], [City]
+
+Hi [Name],
+
+[40] new properties match your requirement for [Requirement ID] in [Locality], [City].
+
+Explore them now 
+
+**Notification:**
+A property matches your requirement in [Locality], [City]. Tap to view.
+
+**Toast:**
+(blank)
+
+**Attachment:**
+NA
+
+**CTA:**
+View Relevancy
+
+---
+
+###### Row 5 — My phone number viewed (Only for office, mng space users)
+
+**Action:**
+Enterprise office user has posted a requirement and their phone number is viewed by a user whose property is matched 
+
+**WhatsApp:**
+Hi [Name],
+
+Your contact number was viewed by [user type], [Name] ([Contact]) regarding your requirement in [City], [Location] (Requirement ID: [Requirement ID]).
+
+They may reach out to you shortly.
+
+Team Keydemand
+
+**Email:**
+(blank)
+
+**Notification:**
+Your Contact Details Were Viewed
+
+[user type], [user Name] viewed your contact details regarding your requirement in [City], [Location].
+
+They may contact you shortly.
+
+**Toast:**
+(blank)
+
+**Attachment:**
+(blank)
+
+**CTA:**
+View details
+
+---
+
+#### Business rules extracted
+One rule per notification. The full message texts are in the Content block above.
+- **BR-NTF-019** — [Agent] "Welcome". Fires when: First time an agent registers on the platform. Sent by: WhatsApp, Email, Toast. NA: Notification. Email subject: "Welcome to Keydemand". Attachment: NA. CTA: Complete profile. _(§ Agent, row 3)_
+- **BR-NTF-020** — [Agent] "Onboarding incomplete". Fires when: Signed up but profile left incomplete — 24 hrs later. Sent by: WhatsApp, Toast. NA: Email, Notification. Attachment: NA. CTA: Complete profile. _(§ Agent, row 4)_
+- **BR-NTF-021** — [Agent] "Free listing available". Fires when: Agent is on the free plan with listing still available. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Agent, row 5)_
+- **BR-NTF-022** — [Agent] "Free plan exhausted". Fires when: Free listing limit used up. Sent by: WhatsApp, Notification, Toast. Left blank: Email. Attachment: NA. CTA: Subscribe. _(§ Agent, row 6)_
+- **BR-NTF-023** — [Agent] "Not Subscribed". Fires when: Agent clicks an action without an active subscription. Sent by: Toast. NA: WhatsApp, Email, Notification. Attachment: NA. CTA: NA. _(§ Agent, row 7)_
+- **BR-NTF-024** — [Agent] "Subscription Activated". Fires when: Payment successful, plan starts. Sent by: WhatsApp, Email, Toast. NA: Notification. Email subject: "Your [Plan] subscription is active". Attachment: PDF Invoice. CTA: Upload listing. _(§ Agent, row 8)_
+- **BR-NTF-025** — [Agent] "Subscription changed or cancelled". Fires when: Auto-renew turned off, cancelled, or plan changed. Sent by: WhatsApp, Email, Toast. NA: Notification. Email subject: "Your Keydemand subscription has been updated". Attachment: PDF Invoice. CTA: Upload listing. _(§ Agent, row 9)_
+- **BR-NTF-026** — [Agent] "Subscription about to expire". Fires when: Subscription nearing expiry (approx. 7 days before expiry date). Sent by: WhatsApp, Email, Notification. NA: Toast. Email subject: "Your subscription renews on [Renewal date]". Attachment: NA. CTA: View Details. _(§ Agent, row 10)_
+- **BR-NTF-027** — [Agent] "Subscription about to renew". Fires when: 3 days before the subscription expiry date. Sent by: WhatsApp, Email, Notification. NA: Toast. Email subject: "Your subscription renews on [Renewal date]". Attachment: NA. CTA: View Details. _(§ Agent, row 11)_
+- **BR-NTF-028** — [Agent] "Subscription expired". Fires when: Plan lapses without renewal. Sent by: WhatsApp, Email, Notification. NA: Toast. Email subject: "Your subscription has expired". Attachment: NA. CTA: Subscribe. _(§ Agent, row 12)_
+- **BR-NTF-029** — [Agent] "Payment failed". Fires when: Auto-renewal payment declined. Sent by: WhatsApp, Email, Notification. NA: Toast. Attachment: NA. CTA: Subscribe. _(§ Agent, row 13)_
+- **BR-NTF-030** — [Agent] "Post property with pdf". Fires when: Agent posts a property (listing PDF generated). Sent by: WhatsApp, Email, Toast. NA: Notification. Attachment: Property PDF. CTA: View property. _(§ Agent, row 14)_
+- **BR-NTF-031** — [Agent] "Edit property with pdf". Fires when: Agent edit his property. Sent by: WhatsApp, Email, Toast. NA: Notification. Attachment: Property PDF. CTA: View property. _(§ Agent, row 15)_
+- **BR-NTF-032** — [Agent] "Post Requirement". Fires when: Agent posts a requirement. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Agent, row 16)_
+- **BR-NTF-033** — [Agent] "Edit Requirement". Fires when: Agent edits his requirement. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Agent, row 17)_
+- **BR-NTF-034** — [Agent] "Relevant property received against Requirement". Fires when: A new property matches a requirement the agent posted. Sent by: WhatsApp, Notification, Toast. NA: Email. Attachment: NA. CTA: View Relevancy. _(§ Agent, row 18)_
+- **BR-NTF-035** — [Agent] "Relevant Requirement received against properties". Fires when: A new requirement matches a property the agent listed. Sent by: WhatsApp, Notification, Toast. NA: Email. Attachment: NA. CTA: View Relevancy. _(§ Agent, row 19)_
+- **BR-NTF-036** — [Agent] "My Phone number viewed". Fires when: Someone views the agent's number on a listing (daily lead signal). Sent by: WhatsApp, Notification, Toast. NA: Email. Attachment: NA. CTA: View phone number. _(§ Agent, row 20)_
+- **BR-NTF-037** — [Agent] "Phone number request accepted". Fires when: Owner approves/declines the agent's request to view a number. Sent by: WhatsApp, Notification, Toast. NA: Email. Attachment: NA. CTA: View phone number. _(§ Agent, row 21)_
+- **BR-NTF-038** — [Agent] "Request to view image received". Fires when: Someone requests to view the agent's hidden images. Sent by: WhatsApp, Notification. NA: Email, Toast. Attachment: NA. CTA: Review Request. _(§ Agent, row 22)_
+- **BR-NTF-039** — [Agent] "Request to view image done by me". Fires when: Agent receives a response to a requests to view hidden images on a listing. Sent by: WhatsApp, Notification. NA: Email, Toast. Attachment: NA. CTA: View Property. _(§ Agent, row 23)_
+- **BR-NTF-040** — [Agent] "Project interest shown by me". Fires when: Agent shows interest in a project. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Agent, row 24)_
+- **BR-NTF-041** — [Agent] "New Requirement in Cities that Agent has subscribed (WEEKLY)". Fires when: New requirements posted today in cities the agent subscribed, this will be sent weekly combined. Sent by: WhatsApp. NA: Email, Notification, Toast. Attachment: NA. CTA: Upload Properties. _(§ Agent, row 25)_
+- **BR-NTF-042** — [Agent] "New Requirement in city user added while onboarding - Not subscribed user (WEEKLY)". Fires when: New requirements in the city added at onboarding — agent not subscribed. (SEND WEEKLY). Sent by: WhatsApp. NA: Email, Notification, Toast. Attachment: NA. CTA: Upload Properties. _(§ Agent, row 26)_
+- **BR-NTF-043** — [Individual Brand (Retail & F&B)] "Welcome". Fires when: First time an brand registers on the platform. Sent by: WhatsApp, Toast. NA: Email, Notification. Attachment: NA. CTA: Complete profile. _(§ Individual Brands, row 3)_
+- **BR-NTF-044** — [Individual Brand (Retail & F&B)] "Onboarding incomplete". Fires when: Signed up but profile left incomplete — 24 hrs later. Sent by: WhatsApp, Toast. NA: Email, Notification. Attachment: NA. CTA: Complete profile. _(§ Individual Brands, row 4)_
+- **BR-NTF-045** — [Individual Brand (Retail & F&B)] "Free listing available". Fires when: Brand is on the free plan with listing still available. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: Upload listing. _(§ Individual Brands, row 5)_
+- **BR-NTF-046** — [Individual Brand (Retail & F&B)] "Free plan exhausted". Fires when: Free listing limit used up. Sent by: Notification. NA: WhatsApp, Email, Toast. Attachment: NA. CTA: NA. _(§ Individual Brands, row 6)_
+- **BR-NTF-047** — [Individual Brand (Retail & F&B)] "Post Requirement". Fires when: Brand posts a requirement. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Individual Brands, row 7)_
+- **BR-NTF-048** — [Individual Brand (Retail & F&B)] "Edit Requirement". Fires when: Brand edits his requirement. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Individual Brands, row 8)_
+- **BR-NTF-049** — [Individual Brand (Retail & F&B)] "Relevant property received against Requirement". Fires when: A new property matches a requirement the brand posted. Sent by: WhatsApp, Notification, Toast. NA: Email. Attachment: NA. CTA: View Relevancy. _(§ Individual Brands, row 9)_
+- **BR-NTF-050** — [Individual Brand (Retail & F&B)] "Phone number request received". Fires when: Brand received a request to view their phone number. Sent by: WhatsApp, Notification. NA: Email. Left blank: Toast. Attachment: NA. CTA: View Request. _(§ Individual Brands, row 10)_
+- **BR-NTF-051** — [Individual Brand (Retail & F&B)] "Image request answer received by me". Fires when: Brand requests to view hidden images on a listing and the outcome is either approved or rejected. Sent by: WhatsApp, Notification, Toast. Left blank: Email. Attachment: NA. CTA: View Property. _(§ Individual Brands, row 11)_
+- **BR-NTF-052** — [Individual Brand (Retail & F&B)] "Project interest shown by me". Fires when: Brand shows interest in a project. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Individual Brands, row 12)_
+- **BR-NTF-053** — [Individual Office / Managed Space Occupier] "Welcome". Fires when: First time an tenant registers on the platform. Sent by: WhatsApp, Toast. NA: Email, Notification. Attachment: NA. CTA: Complete profile. _(§ Individual Office/Managed Space Occupier, row 3)_
+- **BR-NTF-054** — [Individual Office / Managed Space Occupier] "Onboarding incomplete". Fires when: Signed up but profile left incomplete — 24 hrs later. Sent by: WhatsApp, Toast. NA: Email, Notification. Attachment: NA. CTA: Complete profile. _(§ Individual Office/Managed Space Occupier, row 4)_
+- **BR-NTF-055** — [Individual Office / Managed Space Occupier] "Free listing available". Fires when: Tenant is on the free plan with listing still available. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: Upload listing. _(§ Individual Office/Managed Space Occupier, row 5)_
+- **BR-NTF-056** — [Individual Office / Managed Space Occupier] "Free plan exhausted". Fires when: Free listing limit used up. Sent by: Notification. NA: WhatsApp, Email, Toast. Attachment: NA. CTA: NA. _(§ Individual Office/Managed Space Occupier, row 6)_
+- **BR-NTF-057** — [Individual Office / Managed Space Occupier] "Post Requirement". Fires when: Tenant posts a requirement. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Individual Office/Managed Space Occupier, row 7)_
+- **BR-NTF-058** — [Individual Office / Managed Space Occupier] "Edit Requirement". Fires when: Tenant edits his requirement. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Individual Office/Managed Space Occupier, row 8)_
+- **BR-NTF-059** — [Individual Office / Managed Space Occupier] "Relevant property received against Requirement". Fires when: A new property matches a requirement the tenant posted. Sent by: WhatsApp, Notification, Toast. Left blank: Email. Attachment: NA. CTA: View Relevancy. _(§ Individual Office/Managed Space Occupier, row 9)_
+- **BR-NTF-060** — [Individual Office / Managed Space Occupier] "My Phone number viewed". Fires when: Tenant phone number viewed. Sent by: WhatsApp, Notification. Left blank: Email, Toast. Attachment: NA. CTA: View details. _(§ Individual Office/Managed Space Occupier, row 10)_
+- **BR-NTF-061** — [Individual Office / Managed Space Occupier] "Image request accepted". Fires when: Tenant requests to view hidden images on a listing. Sent by: WhatsApp, Notification, Toast. Left blank: Email. Attachment: NA. CTA: View Property. _(§ Individual Office/Managed Space Occupier, row 11)_
+- **BR-NTF-062** — [Individual Office / Managed Space Occupier] "Project interest shown by me". Fires when: Tenant shows interest in a project. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Individual Office/Managed Space Occupier, row 12)_
+- **BR-NTF-063** — [Keydemand Team] "New Enterprise User Assigned". Fires when: New enterprise user assigned to any Keydemand team member (POC). Sent by: Email, Notification. NA: WhatsApp, Toast. Attachment: NA. CTA: View Details. _(§ Keydemand Team, row 3)_
+- **BR-NTF-064** — [Keydemand Team] "New Project Assigned". Fires when: New project assigned to Keydemand team users (POC). Sent by: Notification. NA: WhatsApp, Email, Toast. Attachment: NA. CTA: NA. _(§ Keydemand Team, row 4)_
+- **BR-NTF-065** — [Keydemand Team] "Assigned Project Lead". Fires when: New lead to assigned projects, sent only to the assigned KD team members. Sent by: WhatsApp, Email, Notification. NA: Toast. Email subject: "New lead on [Project name]". Attachment: NA. CTA: View Lead. _(§ Keydemand Team, row 5)_
+- **BR-NTF-066** — [Keydemand Team] "Relevant Requirements to Project". Fires when: New relevant Requirements received to the assigned projects. Sent by: Notification. NA: WhatsApp, Email, Toast. Attachment: NA. CTA: NA. _(§ Keydemand Team, row 6)_
+- **BR-NTF-067** — [Keydemand Team] "Property Posted by Self". Fires when: Property posted by self. Sent by: WhatsApp, Email, Notification, Toast. Email subject: "Your property [Property ID] is live on Keydemand". Attachment: Property PDF. CTA: View property. _(§ Keydemand Team, row 7)_
+- **BR-NTF-068** — [Keydemand Team] "Requirement Posted by Self". Fires when: Requirement posted by self. Sent by: Notification, Toast. NA: WhatsApp, Email. Attachment: NA. CTA: NA. _(§ Keydemand Team, row 8)_
+- **BR-NTF-069** — [Keydemand Team] "Relevant property received against self Requirement". Fires when: A new property matches a requirement the KD user has posted. Sent by: WhatsApp, Notification, Toast. NA: Email. Attachment: NA. CTA: View relevancy. _(§ Keydemand Team, row 9)_
+- **BR-NTF-070** — [Keydemand Team] "Relevant property received against Assigned Enterprise Requirement". Fires when: New property matches a requirement for assigned Enterprise Account to KD user. Sent by: Email, Notification. NA: WhatsApp, Toast. Attachment: NA. CTA: View Requirement. _(§ Keydemand Team, row 10)_
+- **BR-NTF-071** — [Keydemand Team] "Relevant Requirement received against self properties". Fires when: A new requirement matches a property the KD user has listed. Sent by: WhatsApp, Notification, Toast. NA: Email. Attachment: NA. CTA: View Relevancy. _(§ Keydemand Team, row 11)_
+- **BR-NTF-072** — [Keydemand Team] "My Phone number viewed". Fires when: Phone number viewed in the case of self properties/Requirements or assigned Enterprise Account Requirements. Sent by: WhatsApp, Notification, Toast. NA: Email. Attachment: NA. CTA: View phone number. _(§ Keydemand Team, row 12)_
+- **BR-NTF-073** — [Keydemand Team] "Request to view image received". Fires when: Someone requests to view the hidden images of your uploaded property. Sent by: WhatsApp, Notification. NA: Email, Toast. Attachment: NA. CTA: Review Request. _(§ Keydemand Team, row 13)_
+- **BR-NTF-074** — [Keydemand Team] "Request to view image done by me, answer to this". Fires when: KD user receives a response to a requests to view hidden images on a listing. Sent by: WhatsApp, Notification. NA: Email, Toast. Attachment: NA. CTA: View Property. _(§ Keydemand Team, row 14)_
+- **BR-NTF-075** — [Keydemand Team] "New Marketing Lead for Developer". Fires when: Any new lead received for a developer enquiry. Sent by: WhatsApp, Email, Notification. NA: Toast. Attachment: NA. CTA: View Lead. _(§ Keydemand Team, row 15)_
+- **BR-NTF-076** — [Keydemand Team] "New Marketing Lead for Operator". Fires when: Any new lead received for a operator enquiry. Sent by: WhatsApp, Email, Notification. NA: Toast. Attachment: NA. CTA: View Lead. _(§ Keydemand Team, row 16)_
+- **BR-NTF-077** — [Keydemand Team] "New Marketing Lead for Enterprise". Fires when: New lead for Enterprise Account either fresh or for an individual who wants to convert clicks on become an enterprise. Sent by: WhatsApp, Email, Notification. NA: Toast. Attachment: NA. CTA: View Lead. _(§ Keydemand Team, row 17)_
+- **BR-NTF-078** — [Keydemand Team] "Assigned Leads to me". Fires when: Any leads assigned by the control panel to the KD user. Sent by: WhatsApp, Email, Notification. NA: Toast. Attachment: NA. CTA: View Lead. _(§ Keydemand Team, row 18)_
+- **BR-NTF-079** — [Keydemand Team] "High Value Lead auto assigned to me". Fires when: Any HVL leads assigned by the control panel to the KD user (this is an automatically assigned lead when the rule is created for the HVL). Sent by: WhatsApp, Email, Notification. NA: Toast. Attachment: NA. CTA: View Lead. _(§ Keydemand Team, row 19)_
+- **BR-NTF-080** — [Keydemand Team] "Daily Digest". Fires when: Its a daily summary to be sent around 6pm. Sent by: Email. Left blank: WhatsApp, Notification, Toast. Email subject: "Your Keydemand day — [n] updates to review". Attachment: blank. CTA: blank. _(§ Keydemand Team, row 20)_
+- **BR-NTF-081** — [Keydemand Team] "Phone number requested for assigned Enterprise Requirement". No trigger text is given ("-"). Sent by: no channel has text. Left blank: WhatsApp, Email, Notification, Toast. Attachment: blank. CTA: blank. _(§ Keydemand Team, row 23)_
+- **BR-NTF-082** — [Admin] "New Retail or FnB Brand Sign-up". Fires when: Any new retail or fnb brand sign-up on the platform and fills the new Requirement. Sent by: Email, Notification. Email subject: "New Retail/F&B brand sign-up — [Brand name]". _(§ Admin, row 3)_
+- **BR-NTF-083** — [Admin] "New office or managed space sign-up". Fires when: New office or managed space sign-up. Sent by: Email, Notification. Email subject: "New office/managed space sign-up — [Company]". _(§ Admin, row 4)_
+- **BR-NTF-084** — [Admin] "New managed space Requirement". Fires when: Any new managed space Requirement on the platform. Sent by: Email, Notification. Email subject: "New managed space requirement — [City]". _(§ Admin, row 5)_
+- **BR-NTF-085** — [Admin] "New Enterprise User Enquiry". Fires when: A new enterprise user enquired on the platform. Sent by: Email, Notification. Email subject: "New enterprise enquiry — [Name]". _(§ Admin, row 6)_
+- **BR-NTF-086** — [Admin] "New Enterprise User Added". Fires when: New enterprise user added on the platform from control panel. Sent by: Email, Notification. Email subject: "Enterprise user added — [Company]". _(§ Admin, row 7)_
+- **BR-NTF-087** — [Admin] "New Enterprise User Converted". Fires when: A new enterprise user converted from individual to enterprise. Sent by: Email, Notification. Email subject: "Enterprise user converted — [Company]". _(§ Admin, row 8)_
+- **BR-NTF-088** — [Admin] "New Developer Enquiry". Fires when: A new developer enquiry done from website. Sent by: Email, Notification. Email subject: "Enterprise user converted — [Company]". _(§ Admin, row 9)_
+- **BR-NTF-089** — [Admin] "New Operator Enquiry". Fires when: A new operator enquiry done from website. Sent by: Email, Notification. Email subject: "New operator enquiry — [Operator name]". _(§ Admin, row 10)_
+- **BR-NTF-090** — [Admin] "New Pending Sign-up". Fires when: A new pending sign-up on the platform. Sent by: Email, Notification. Email subject: "Pending sign-up -". _(§ Admin, row 11)_
+- **BR-NTF-091** — [Admin] "New High Value Leads". Fires when: Any new high value lead on the platform. Sent by: Email, Notification. Email subject: "New high-value lead — [Lead name]". _(§ Admin, row 12)_
+- **BR-NTF-092** — [Admin] "Agent Subscribed". Fires when: New agent purchased subscription on the platform, even re-subscribed or auto-pay. Sent by: Email, Notification. Email subject: "Agent subscribed — [Name]". _(§ Admin, row 13)_
+- **BR-NTF-093** — [Admin] "Account Deletion Request". Fires when: Any new account deletion raised by user. Sent by: Email, Notification. Email subject: "Account deletion request — [Name]". _(§ Admin, row 14)_
+- **BR-NTF-094** — [Admin] "New Project Lead". Fires when: New project lead received on the platform. Sent by: Email, Notification. Email subject: "New project lead — [Project name]". _(§ Admin, row 15)_
+- **BR-NTF-095** — [Admin] "Contact viewed". Fires when: Any contact viewed on the platform. Sent by: Notification. NA: Email. _(§ Admin, row 16)_
+- **BR-NTF-096** — [Admin] "Image requested". Fires when: Any View image request done on the platform. Sent by: Notification. NA: Email. _(§ Admin, row 17)_
+- **BR-NTF-097** — [Admin] "Contact requested". Fires when: Any contact request done on the platform. Sent by: Notification. NA: Email. _(§ Admin, row 18)_
+- **BR-NTF-098** — [Admin] "View phone number". Fires when: Any view phone number done on the platform. Sent by: Notification. NA: Email. _(§ Admin, row 19)_
+- **BR-NTF-099** — [Admin] "New Requirements". Fires when: Any new Requirement posted on the platform. Sent by: Email, Notification. Email subject: "New requirements today — [n]". _(§ Admin, row 20)_
+- **BR-NTF-100** — [Admin] "New Properties". Fires when: Any new property posted on the platform. Sent by: Email, Notification. Email subject: "New properties today — [n]". _(§ Admin, row 21)_
+- **BR-NTF-101** — [Admin] "New Projects". Fires when: Any new project uploaded on the platform. Sent by: Email, Notification. Email subject: "New projects today — [n]". _(§ Admin, row 22)_
+- **BR-NTF-102** — [Enterprise User] "Phone number request received". Fires when: Brand received a request to view their phone number. Sent by: WhatsApp, Email, Notification. Left blank: Toast. Email subject: "New lead for your [Requirement ID] – [City], [Location]". Attachment: blank. CTA: View Request. _(§ Enterprise Users, row 3)_
+- **BR-NTF-103** — [Enterprise User] "New relevant properties towards their Requirements (Office, Managed Space & Brands)". Fires when: When user uploads Requirement that time if user has any properties relevant & also if user receives any new relevancy toward their Requirements. Sent by: WhatsApp, Email, Notification. Left blank: Toast. Email subject: "[40] new properties match your requirement in [Locality], [City]". Attachment: NA. CTA: View Relevancy. _(§ Enterprise Users, row 4)_
+- **BR-NTF-104** — [Enterprise User] "My phone number viewed (Only for office, mng space users)". Fires when: Enterprise office user has posted a requirement and their phone number is viewed by a user whose property is matched. Sent by: WhatsApp, Notification. Left blank: Email, Toast. Attachment: blank. CTA: View details. _(§ Enterprise Users, row 5)_
+
+#### Open questions / ambiguities in this doc
+- Keydemand Team row 23 "Phone number requested for assigned Enterprise Requirement" has no trigger, text, attachment or CTA ("-" or blank). Sheet rows 21 and 22 of that block are empty.
+- Keydemand Team row 20 "Daily Digest" has only an Email; WhatsApp, Notification, Toast, Attachment and CTA are blank. The older "Notification Final" tab sent the 6 pm summary by Push and WhatsApp.
+- Blank cells where a neighbouring row has text (for example the Email for Agent "Free plan exhausted", and Email or Toast on several Individual and Enterprise rows): the sheet does not say whether blank means "not sent" or "text still to be written".
+- Agent rows 25 and 26 are weekly, but the row 25 trigger says "New requirements posted today … this will be sent weekly combined". The day and time of the weekly send are not given.
+- "Subscription about to expire (approx. 7 days before expiry date)" and "Subscription about to renew (3 days before the subscription expiry date)" are separate rows; which one applies when auto-renew is on or off is not stated.
+- Admin rows 16–19 (Contact viewed, Image requested, Contact requested, View phone number) have no Email. No daily cap, frequency limit or digest rule is given for Admin, although rows such as "Any contact viewed on the platform" fire on every event.
+- Enterprise Users has three notifications only; whether Enterprise users also get the Individual Brand or Occupier notifications is not stated.
+- Not in this matrix but in the older tab: property or requirement deactivated or deleted, "Listing is 90 days old", the Push channel, and the "In daily digest", "Counts to daily cap" and "Typical per day" columns.
 
 ---
 ### HTL workflow  [AUTHORITATIVE]
@@ -26534,7 +33027,8 @@ A strict "Separation of Concerns" is enforced between business operations and pl
 #### Version history
 - Doc 1 (V2 guide, modified 2026-09-22) and doc 2 (Roles guide, modified 2026-10-06) share identical role-journey text, except three edits in doc 2. Neither title has a version number. Doc 1 has much more scope (dev links, tech stack, CTAs, personas). Doc 2 is a newer revision of the overlapping part only, so they are **complementary**: both AUTHORITATIVE, and doc 2 overrides doc 1 where they overlap (Office Tenant managed-space condition, POC posting rights, KD relevancy).
 - HTL workflow (2026-06-30) predates both role guides; it is the only source for HTL tiers, manual unlock and the User Portal menu. Its nomenclature ("Property Agent", "Office Tenant") is reflected in later docs.
-- Notifications Breakdown is an explainer only; the real notification matrix lives in a separate "Notification Final" spreadsheet tab (not in this group).
+- Notifications Breakdown is an explainer only; it describes the columns of the "Notification Final" spreadsheet tab (group 04).
+- *Notification Updated-3 Nov.md* (created 2026-12-03, added 2026-12-04) is the latest notification matrix. It replaces the event-by-event "Notification Final" tab of *Product Requirments (1)-FINAL OCT 2* (group 04, sheet modified 2026-10-10) with a recipient-by-recipient layout and adds Admin and Enterprise User notifications. The same content is the tab "Notification Updated-3 Nov" of *Product Requirments (3).xlsx* (2026-12-03), a 5-tab export whose other four tabs are identical to tabs already transcribed in group 04. Latest version wins: BR-NTF-019 to 104 override the group 04 "Notification Final" rules where they differ.
 
 #### Conflicts across docs in this group
 - **POC posting for enterprise brands:** doc 1 "cannot post or edit"; doc 2 Enterprise section "can post or edit" (doc 2 newer → authoritative), but doc 2 Keydemand Team section still says "cannot". Unresolved — PO decision needed.
@@ -26542,7 +33036,7 @@ A strict "Separation of Concerns" is enforced between business operations and pl
 - **Who sees HTLs after unlock:** HTL doc — only Property Agents with a matching listing via Relevancy; doc 1 Admin journey — "manually unlocking hidden corporate demands to the agent pool" (consistent, less specific).
 - **Global demand search:** doc 1/2 — Keydemand team is the only role allowed to search the global demands directory; HTL doc — Tier-2 leads and agent-posted requirements are "visible to everyone under Relevancy". Consistent only if Relevancy (matched) ≠ global search; confirm.
 - **Managed Space Operators:** doc 1/2 say operators "can post only Managed Space" (demand side) while also listing them as admin-onboarded supply-side users who cannot self-signup — likely a terminology mix-up with Managed Space occupiers.
-- **Notifications:** role docs specify WhatsApp/email/SMS/in-app/red-dot alerts (BR-NTF-001…010); Notifications Breakdown only defines toast/push/daily-digest/daily-cap semantics. No doc in this group gives the full trigger/recipient/channel/template/timing matrix.
+- **Notifications:** role docs specify WhatsApp/email/SMS/in-app/red-dot alerts (BR-NTF-001…010); Notifications Breakdown only defines toast/push/daily-digest/daily-cap semantics. Since 2026-12-04 the full trigger/recipient/channel/template matrix is in this group (*Notification Updated-3 Nov.md*, BR-NTF-019…104). It has no Push or SMS channel, no daily cap and no "in daily digest" column, so the Notifications Breakdown explainer (BR-NTF-011…018) no longer matches the matrix column for column; the role docs' SMS and red-dot alerts are not in the matrix either.
 
 ---
 
@@ -26572,12 +33066,14 @@ A strict "Separation of Concerns" is enforced between business operations and pl
 | 19 | Managed Space Operator Complete Journey-Product Documentation.md | Markdown file | `1PZ5i98eGEtCrJsJE07JMOpRpT8UiJYMv` | pradeepa.pv@futuristglobal.com | 2026-11-02 | HISTORY (superseded by Managed-Operator-Journey.md) |
 | 20 | Developer  Operator Complete Journey-Product Documentation.md | Markdown file | `1ja-gh_laEk9A3mJGS8oXFVfpGw1Stk24` | pradeepa.pv@futuristglobal.com | 2026-11-02 | HISTORY (superseded by Developer-Journey.md) |
 | 21 | Keydemand team - User Journey-Product Documentation.md | Markdown file | `1cVt2ONFHxZjtFn9YE5h3wBz1FHkkfRse` | pradeepa.pv@futuristglobal.com | 2026-11-02 | HISTORY (superseded by Keydemand-Team-Journey.md) |
+| 22 | Keydemand: Product Explainer Script | Google Doc | `1x5PSIII6I1LIOXoxkXmVBQcJWv8PU768rZFr-UVlEJ8` | pradeepa.pv@futuristglobal.com | 2026-12-01 | AUTHORITATIVE (voiceover script and shot list for a product explainer video, 13 scenes; linked from the Delivery Plan; added 2026-12-04) |
+| 23 | Keydemand-V2 code repository — changes merged 4 Nov to 3 Dec 2026 | GitHub repository (merged pull requests) | `github-Keydemand-V2-merged-prs-2026-11-04` | Keydemand-Org | 2026-12-03 | AUTHORITATIVE (as built after the journey documents: 44 merged changes, 33 with their descriptions, and where each is live; added 2026-12-04) |
 
 **Conventions used in this section**
 - **These documents describe the product as built.** They were written from the code and the running app after go-live (production live since 2026-10-21), not from business decisions. Groups 02–12 hold the requirements. Where a document here disagrees with a requirement, neither side wins automatically: the difference is listed in the cross-document chapter for a decision (outdated requirement, or defect).
 - **Three layers.** (1) The journey and Control Panel documents say what the product does. (2) The persona journeys were then checked step by step on SIT (2026-11-04 and 2026-11-05) and republished with screenshots. (3) "main Docs findings" lists where the app on SIT differs from the journey wording.
 - **Transcription.** Every Markdown source is copied byte for byte. Only heading levels are nested under each document. Backslash escapes (`\.`, `\#`) and `&nbsp;` markers are part of the source files.
-- **BR numbering.** BR-PD-0001…2467, in document order. Rules of the journey and Control Panel documents were extracted line by line on 2026-11-06. Rules of "main Docs findings" are one per difference row.
+- **BR numbering.** BR-PD-0001…2467, in document order; BR-PD-2468…2474 (Product Explainer Script) were added on 2026-12-04. BR-PD-2475…2516 (changes merged in the code repository after the journey documents) were added the same day. Rules of the journey and Control Panel documents were extracted line by line on 2026-11-06. Rules of "main Docs findings" are one per difference row.
 - No passwords, OTP values, keys or tokens appear in these documents; nothing was redacted. Test account names and listing IDs on SIT are kept.
 
 ---
@@ -36276,6 +42772,1085 @@ One rule per difference row above, in the same order. Each rule states what the 
 - **Test data left on SIT** is listed in the "SIT test data" tab; clean-up is pending (OP66 and PRJ43 are reused across personas).
 
 ---
+### Keydemand: Product Explainer Script  [AUTHORITATIVE]
+**Source:** Google Doc · ID `1x5PSIII6I1LIOXoxkXmVBQcJWv8PU768rZFr-UVlEJ8` · owner pradeepa.pv@futuristglobal.com · created and modified 2026-12-01 · linked from the Delivery Plan, tab "Phase 2.1 Important Links", row 12 · read coverage: 100% (title, one 13-row table, four notes; no comments) · added 2026-12-04 (docx export)
+
+**Status note:** This is the voiceover script and shot list for a product explainer video of about 1 minute 50 seconds: 13 scenes, each with the screen to capture, its route and duration, and the spoken line. It describes the live product in marketing words, so it belongs with the as-built documents. It states no new requirement; where its wording is looser than a requirement, the requirement stands.
+
+#### Content
+
+Keydemand: Product Explainer Script  
+
+| # | Screen to capture (approx. time) | Spoken Voiceover |
+|---|---|---|
+| 1 | Home page, top banner and search bar (/) · ~10s | Keydemand, a marketplace for commercial real estate in India. Shops, offices, managed spaces and new projects on one side. Brands and businesses looking for space on the other. |
+| 2 | Home page, "How Keydemand Works" section · ~10s | If you've ever hunted for commercial space, you know the drill: endless calls, forwarded listings, and no idea what's actually available. Keydemand brings it all into one place. |
+| 3 | Sign-up: phone number screen, then the code screen (/auth/phone → /auth/verify) · ~7s | Getting started takes a minute. Enter your phone number, type in the OTP, and you're in. No passwords. |
+| 4 | Choose your role screen (/auth/role) · ~7s | Tell us who you are, whether that's an agent, a brand or an office tenant, and Keydemand sets things up for you. |
+| 5 | Post a property form with location, size, price and photos filled in (/properties/post) · ~10s | Got space to fill? Post a property. Add the location, size, price and photos. Save it as a draft and finish later if you need to. |
+| 6 | Post a demand form (/demands/post) · ~9s | Looking for space? Post a demand instead. Say where, how big, and your budget, and let the right owners come to you. |
+| 7 | Explore properties with filters open (/explore-properties or /search) · ~8s | Or go hunting yourself. Filter by city, locality, budget, area and type: retail, office or managed space. |
+| 8 | Property detail page: photos, key details, and the "Relevant Demands" section (/properties/[id]) · ~12s | Every listing shows photos, the key details, and a brochure you can download. And here's the advantage you have: Keydemand automatically suggests matching demands nearby, so owners see exactly who's looking. |
+| 9 | Property detail page: the "Enquire" form, then "View Contact" showing the number · ~10s | Like what you see? Hit Enquire to send a message. Or, on a plan, tap View Contact to get the number and talk directly. |
+| 10 | My Plan / Subscription page (/my-plan) · ~6s | Plans are simple for agents. Pick one, pay online, and your contact unlocks are ready to go. |
+| 11 | Dashboard: active demands, relevant properties, leads received, contacts viewed (/dashboard) · ~8s | Your dashboard keeps score: active demands, matching properties, leads received and contacts viewed, all at a glance. |
+| 12 | Leads page, then Notifications (/leads, /notifications) · ~6s | Every lead lands in one place, with alerts so you never miss a reply. |
+| 13 | Home page again, with the logo and keydemand.ai on the end card · ~7s | Less chasing, more closing. Find your next space, or your next tenant, at keydemand.ai. |
+
+Notes for the screenshot team  
+- Take scenes 7–9 while logged in as an agent or brand on a paid plan, so the "View Contact" number actually shows. On a free account you'll get an upgrade prompt instead.
+- Scene 11 comes from a brand account. That's where the dashboard has the "Active Demands / Leads Received / Contacts Viewed" summary.
+- Scene 8 needs a property that has matches, so the "Relevant Demands" section isn't empty. Use a Retail or Office listing in Mumbai, NCR or Pune.
+- To bring it closer to 1:30, drop scenes 4 and 10. That removes about 13 seconds.
+
+#### Business rules extracted
+- **BR-PD-2468** — Explainer positioning: Keydemand is "a marketplace for commercial real estate in India" with shops, offices, managed spaces and new projects on one side, and brands and businesses looking for space on the other. The closing line is "Less chasing, more closing. Find your next space, or your next tenant, at keydemand.ai." _(§ scenes 1, 2 and 13)_
+- **BR-PD-2469** — Sign-up as scripted: enter the phone number, type in the OTP, no passwords (/auth/phone → /auth/verify); then choose a role (/auth/role), "an agent, a brand or an office tenant". _(§ scenes 3 and 4)_
+- **BR-PD-2470** — Posting as scripted: a property is posted with location, size, price and photos and can be saved as a draft and finished later (/properties/post); a demand is posted with where, how big and the budget (/demands/post). _(§ scenes 5 and 6)_
+- **BR-PD-2471** — Explore as scripted: filter by city, locality, budget, area and type (retail, office or managed space) on /explore-properties or /search. The property detail page (/properties/[id]) shows photos, the key details, a brochure to download and a "Relevant Demands" section of automatically suggested matching demands. _(§ scenes 7 and 8)_
+- **BR-PD-2472** — Contact as scripted: "Enquire" sends a message; "View Contact" shows the number for a user on a plan. On a free account an upgrade prompt is shown instead, so scenes 7–9 are captured logged in as an agent or brand on a paid plan. _(§ scene 9; Notes for the screenshot team)_
+- **BR-PD-2473** — Plans and dashboard as scripted: plans are for agents, paid online, and give contact unlocks (/my-plan). The dashboard (/dashboard) summary "Active Demands / Leads Received / Contacts Viewed" is the brand account's dashboard. Leads are on /leads with alerts on /notifications. _(§ scenes 10–12; Notes for the screenshot team)_
+- **BR-PD-2474** — Production notes: scene 8 needs a property that has matches (a Retail or Office listing in Mumbai, NCR or Pune is suggested); dropping scenes 4 and 10 removes about 13 seconds to bring the video closer to 1:30. _(§ Notes for the screenshot team)_
+
+#### Open questions / ambiguities in this doc
+- The note says to capture scenes 7–9 "as an agent or brand on a paid plan". Requirements give paid subscriptions to agents only; brands post within a free limit and do not buy a plan (see the notification matrix, group 12, and the subscription rules). Which brand account shows a contact number without an upgrade prompt is not explained.
+- Scene 8 says the property page suggests "matching demands nearby, so owners see exactly who's looking"; who may see the Relevant Demands section is governed by the relevancy visibility rules (group 07), not by this script.
+- Scene 4 names three roles only ("an agent, a brand or an office tenant"); the role screen has more.
+
+---
+### Keydemand-V2 code repository — changes merged 4 Nov to 3 Dec 2026  [AUTHORITATIVE]
+**Source:** GitHub repository (merged pull requests) · ID `github-Keydemand-V2-merged-prs-2026-11-04` · repository `Keydemand-Org/Keydemand-V2` (private) · read 2026-12-04 with the GitHub API · 75 pull requests merged from 2026-11-04 to 2026-12-03: 44 changes and 31 promotion merges between branches · read coverage: all 75 titles; for the 33 product changes the description sections "Story", "What this PR does" and the notes on what was not verified are copied below by script; 11 engineering, documentation and security changes are listed by title only · added 2026-12-04
+
+**Status note:** The journey and Control Panel documents in this group describe the product as checked on SIT on 4–5 November 2026. This block lists every change merged into the product code after that, so the two together give the product as built on 2026-12-04. It was written from the pull-request descriptions, not by testing the app. Like the rest of this group it states what was built and never overrides a requirement. Each change says where it is live: in the PROD build of 2026-11-27, or on UAT only.
+
+Notes on transcription: pull-request text is copied by script; headings inside it are nested, screenshots are shown as "[screenshot]", and e-mail addresses and cloud account numbers are masked. File names, function names and commit IDs in the text are the developers' own notes.
+
+#### Content
+
+##### Deployment state on 2026-12-04
+
+| Environment | Commit | Deployed (UTC) | Branch lane |
+|---|---|---|---|
+| PROD | 70faf8a7a | 2026-11-27 18:08 (success) | `release`, promoted after UAT |
+| UAT | 217c01a19 (head of `release`) | 2026-12-03 17:28 | `release` |
+| SIT | e81672aa0 | 2026-12-03 08:16 | `develop` |
+| DEV | 2b4a48c5c | 2026-12-03 16:50 | `develop` |
+
+The `release` branch contains everything on `develop`, `post-production-bugs` and the DevOps integration branch. `release` is 80 commits ahead of the PROD commit; those commits are the nine changes marked UAT below.
+
+##### Product changes, in merge order
+
+| PR | Merged | Tickets | Change (pull-request title) | Live on |
+|---|---|---|---|---|
+| #258 | 2026-11-05 | — | fix(client-errors): retry a fetch that gets no response, and honest offline states (CloudWatch 23-10-2026) | PROD |
+| #305 | 2026-11-09 | — | fix(web-ui,admin-ui): post-production bug list rows 5, 9, 11, 17, 30, 34, 52, 61, 64 | PROD |
+| #303 | 2026-11-11 | TD-10, TD-12, TD-14, TD-15, TD-19, TD-28, TD-51 | fix: post-production bugs TD-10, TD-12, TD-14, TD-15, TD-19, TD-28, TD-51 | PROD |
+| #304 | 2026-11-11 | PPDBL-11, PPDBL-21, PPDBL-24, PPDBL-27, PPDBL-33, PPDBL-34, PPDBL-47, PPDBL-48 | fix: post-production bugs PPDBL - 11,21,24,27,33,34,47,48 | PROD |
+| #320 | 2026-11-13 | PPDBL-40 | feat(PPDBL-40): enterprise match + lead alerts for the account and its primary KD POC | PROD |
+| #329 | 2026-11-18 | — | fix(moderation): auto-approve customer listings in every environment, PROD included | PROD |
+| #324 | 2026-11-20 | PPDBL-25, PPDBL-55, PPBL-28, PPDBL-80, PPBL-36, PPDBL-89, PPBL-45, PPDBL-31, PPBL-22 | fix: agent leads by kind, counted once; project interest in one store | PROD |
+| #322 | 2026-11-20 | PPDBL-77, PPDBL-78 | fix(PPDBL-77, PPDBL-78): unsaved-changes warning on edit and post forms | PROD |
+| #323 | 2026-11-20 | PPDBL-64, PPDBL-66, PPDBL-67, PPDBL-68, PPDBL-70 | fix(admin-ui): Edit Project / Edit Centre required-field checks (PPDBL-64, PPDBL-66, PPDBL-67, PPDBL-68, PPDBL-70) | PROD |
+| #334 | 2026-11-20 | PPDBL-40 | fix(PPDBL-40): enterprise alerts cover project relevance and every assigned POC | PROD |
+| #337 | 2026-11-21 | PPDBL-31 | fix(web-ui): post-production bug PPDBL-31 (landing page) shows an "Image Loading" tile while a project photo loads | PROD |
+| #349 | 2026-11-23 | PPDBL-118 | PPDBL-118: Explore Projects Unit Size filter (replaces Total Project Size) | PROD |
+| #327 | 2026-11-24 | PPDBL-86, PPBL-42 | feat(admin-ui, admin-services): Leads column on the Developers and Operators lists (PPDBL-86) | PROD |
+| #348 | 2026-11-24 | PPDBL-87 | fix(admin-services, admin-ui): Add Tenant offers Individual / Enterprise (PPDBL-87) | PROD |
+| #328 | 2026-11-24 | PPDBL-74 | fix(admin-ui): post-production bug PPDBL-74 and Control Panel found bugs F1, F8, F9, F12, F51, F54, F55 | PROD |
+| #326 | 2026-11-24 | PPDBL-65, PPDBL-72, PPDBL-73, PPDBL-76, PPDBL-79 | fix(web-ui,admin-ui,design-system): post-production bugs PPDBL-65, PPDBL-72, PPDBL-73, PPDBL-76, PPDBL-79 | PROD |
+| #325 | 2026-11-24 | PPDBL-69, PPDBL-71 | fix(admin-services, domain, admin-ui): refuse 0 seats / price and a bad format switch on a centre edit, and a bad or blank contact on Brand Edit (PPDBL-69, PPDBL-71) | PROD |
+| #346 | 2026-11-24 | PPDBL-83 | fix(admin-services): an enterprise brand needs About and the account holder's email (PPDBL-83) | PROD |
+| #350 | 2026-11-24 | PPDBL-117 | fix(web-ui): post-production bug PPDBL-117 — a locked profile field mentions the Relationship Manager only when the account has one; footer App Store button links to the live iOS app | PROD |
+| #332 | 2026-11-25 | PPDBL-22 | fix(PPDBL-22): an agent edits their asset classes on the profile again | PROD |
+| #347 | 2026-11-25 | PPDBL-35 | feat(PPDBL-35): listing PDFs share the web-ui pages' rows — new design, v1 kill switch, each value once | PROD |
+| #363 | 2026-11-25 | — | fix(pdf): the Control Panel's PDF prints the listing photos | PROD |
+| #368 | 2026-11-26 | PPDBL-35 | fix(pdf): every listing surface prints the sheet's rows once, in the sheet's words | PROD |
+| #359 | 2026-11-26 | PPDBL-35 | fix(auth): the keyboard's SMS code suggestion fills all six OTP boxes, never a wrong code | PROD |
+| #358 | 2026-12-02 | PPDBL-92 | fix(design-system): Edit Project / Edit Centre show the Project ID (PPDBL-92) | UAT |
+| #367 | 2026-12-02 | PPDBL-119 | fix(admin-ui): Relevant Projects show each project's asset class (PPDBL-119) | UAT |
+| #352 | 2026-12-02 | PPDBL-115 | fix(design-system): post-production bug PPDBL-115 — the city picker's region "i" opens on hover and stays open | UAT |
+| #372 | 2026-12-02 | PPDBL-81 | fix(core-services, web-ui): city card counts for the signed-in viewer, equal to Explore (PPDBL-81) | UAT |
+| #374 | 2026-12-02 | PPDBL-59 | fix(web-ui,design-system): post-production bug PPDBL-59 — the range filters on /search are typed Min / Max boxes with added limits; small fixes on the same screen (Enter keeps the cursor, "1 result") | UAT |
+| #364 | 2026-12-02 | PPDBL-105 | fix(core-services, web-ui): filters on both Image requests panels and a clickable Property ID (PPDBL-105) | UAT |
+| #345 | 2026-12-02 | PPDBL-52 | fix(PPDBL-52): the dashboard says which count is which, and the Detailed Breakdown shows active / inactive on every card | UAT |
+| #356 | 2026-12-02 | PPDBL-25 | feat(PPDBL-25): Enquiries tab on the Keydemand member's dashboard — GET /users/me/enquiries | UAT |
+| #375 | 2026-12-03 | PPDBL-39, PPDBL-25 | fix(PPDBL-39): managed space is projects only — no managed-space property anywhere | UAT |
+
+##### Listed by title only (engineering, documentation, security)
+
+- PR #311 · merged 2026-11-10 into `develop` · docs+chore(v1-decommission): V1 shutdown runbook, restore plan, architecture record and scripts
+- PR #312 · merged 2026-11-10 into `develop` · refactor: retire service-bridge and /v1-projects (V1 decommission)
+- PR #310 · merged 2026-11-11 into `develop` · docs(intl): PROD API open to viewers outside India
+- PR #315 · merged 2026-11-11 into `develop` · fix(SIGNUP-MASS-ASSIGN): register stores only the persona's sign-up fields
+- PR #341 · merged 2026-11-22 into `develop` · XC-V1-DECOM: remove the last Service-Bridge / v1-mock remnants
+- PR #343 · merged 2026-11-22 into `develop` · XC-V1-DECOM: V1 decommission scripts + runbook (freeze, backups, Phase 4-6)
+- PR #344 · merged 2026-11-23 into `users/sathishr/v2-devops` · docs: sync living docs and API integration guides with current code (2026-11-23)
+- PR #351 · merged 2026-11-23 into `users/sathishr/v2-devops` · fix(PPDBL-118): unit-size harness reads an empty result as [] not [?]
+- PR #353 · merged 2026-11-23 into `users/sathishr/v2-devops` · feat(iam): non-prod DevOps operator role (DEV/SIT/UAT, PROD denied, MFA)
+- PR #354 · merged 2026-11-23 into `users/sathishr/v2-devops` · feat(iam): DevOps access by group keydemand-v2-devops-nonprod
+- PR #355 · merged 2026-11-23 into `users/sathishr/v2-devops` · chore(ci): run CI only on push to v2-devops, develop and release
+
+##### PR #258 — fix(client-errors): retry a fetch that gets no response, and honest offline states (CloudWatch 23-10-2026)
+
+Merged 2026-11-05 into `users/sathishr/v2-devops` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/258
+
+###### Story
+
+CloudWatch client-errors review (PROD screenshot, 2026-10-26), all three segments, plus two
+web-ui fixes that landed on the same branch.
+
+###### What this PR does
+
+A fetch that gets no response is retried on a shared schedule (`@keydemand/net-retry`, new
+package: exponential backoff from 3 s, ×2, cap 30 s, three retries), the result is reported to
+CloudWatch once instead of per attempt, and the places where that retry meets the rest of the
+app — the connection store, the search page, route loaders, the token refresh — are wired so the
+retry cannot stall, loop or lie. Operator / developer pages say "Connection lost" with Try again
+instead of a blank sweep, and `property_view` fires once per page, never from a link preload.
+
+Moved out of this PR into #266 (merged): the iOS Cancel-membership gate, the shared skills /
+MCP config, the cap:sync fixes and the gate-plan docs. The iOS "App plugin is not implemented"
+fix (Segment 3) stays here: it is web-ui code and does not touch the archive.
+
+##### PR #305 — fix(web-ui,admin-ui): post-production bug list rows 5, 9, 11, 17, 30, 34, 52, 61, 64
+
+Merged 2026-11-09 into `users/sathishr/v2-devops` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/305
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — rows 5, 9 (+ follow-up), 11, 17, 30, 34, 52, 61, 64
+
+###### What this PR does
+
+- Row 5 — a resumed property draft keeps its Location and Google Maps pin (listing-forms rules/submit, LocationPicker, PropertyPostForm).
+- Row 9 — Convert to Enterprise offers the city's localities for Location / Area; follow-up: Add Brand and Edit Brand head office use the same city-scoped locality picker.
+- Row 11 — a resumed draft shows its uploaded photos; the session preview never enters the draft.
+- Row 17 — "Don't allow" on the native location prompt is final; no second, approximate-location prompt.
+- Row 61 — filter range thumbs sit where their value says and never cross (RangePair).
+- Row 30 — the notification bell shows the unread number ("99+" cap), not a dot, on the desktop bar and the native header; the Menu pane keeps its dot by decision.
+- Row 34 — (a) dashboard tab, scope, status, sort and search clicks reach the URL again, so a refresh keeps the tab: the write waited on `afterNavigate`, which never fires for a page mounted lazily behind its skeleton (regression from the shimmer commit, not on PROD); (b) the Leads tab shows every scope count on arrival from the summary the leads reply already carries, and the rail's Leads count is the sum of the six sources.
+- Row 52 — a taken phone on Add Developer / Add Operator reads "This mobile number is already registered to another account…" under Phone instead of "Check this value": the shared field-copy table gains `duplicate`, and the partner form shows the sentence the other forms use. The optional backend tidy (make the route's per-field message a sentence; admin guide §7.3) is noted for Sathish, no visible change.
+- Row 64 — a brand's Accept / Reject on a contact request survives closing the drawer or switching tabs: the decision is reported up to the dashboard, which patches its rows and re-reads the server's. The API was already right (guide §7.5).
+
+##### PR #303 — fix: post-production bugs TD-10, TD-12, TD-14, TD-15, TD-19, TD-28, TD-51
+
+Merged 2026-11-11 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/303
+
+###### Summary
+
+Seven fixes from the Post Production Dev Bug List, one commit per bug, plus two follow-up commits for review round 1. Each fix has a test that fails on the base and passes with the fix. Frontend and shared design-system code only; no API, backend or schema change. Based on `post-production-bugs` @ `e3cb6174`, which had not moved at the last push.
+
+###### Story
+
+Post Production Dev Bug List (To Do's): TD-10, TD-12, TD-14, TD-15, TD-19, TD-28, TD-51.
+
+###### What this PR does
+
+**TD-19: the Google Maps link field no longer looks disabled** (`70c3d69e`)
+- The shared `MapLinkInput` sat on a grey fill (`bg-neutral-50`) while every other input is white.
+- It is now white at rest and grey only while it is actually disabled, before a city is picked.
+- This applies to web-ui Post / Edit Property and to the Control Panel forms that share the component.
+
+**TD-10: Manage Subscription is placed where it acts** (`2a343f99`)
+- The button sat at the bottom of My Plan but switched on × controls in the Selected Coverage section above it.
+- On desktop it now sits in the Selected Coverage header beside Add / Manage Cities: red with white text, darker on hover. The phone layout is unchanged.
+
+**TD-15: Android Back closes the Missing-fields popup instead of leaving the form** (`59f4759e`)
+- The popup was a plain boolean, which web-ui's Android back handler could not see.
+- It now opens through the form's existing `sheets` prop, so it is linked to the URL (`?o=postMissing` / `demandMissing`). Back closes only the popup, and the entered values stay.
+- Applies to Post / Edit Property and Post / Edit Demand.
+
+**TD-12: deleting a brand returns to its list, and a 404 no longer reloads itself** (`8cafc788`, review M1 `fd12799a`)
+- After delete, Done goes to the brand list, and Back skips the dead brand URL.
+- The 404's "Try again", which reloaded the same missing URL forever, is now "Go back".
+- Review M1: "Go back" shows only when Back returns to a Control Panel page (`$lib/go-back.ts`). A dead link pasted into a fresh tab or clicked from mail shows Home only. `history.length > 1` was true in every fresh tab.
+
+**TD-14: a pasted mobile number lands as its 10 digits, on every phone field** (`cb3220a3`, review S1/S2 `6c2d8c0e`)
+- `maxlength=10` made the browser cut a paste to 10 characters before the page saw it: "+91 9879767765" became "91987976".
+- `maxlength` is removed. `toTenDigitPhone` strips a leading 91 and then a leading 0, and never cuts. `+91 098797 67765` lands as 9879767765.
+- An unrecognised paste (`… ext 2`) stays visible and invalid instead of becoming a different number (S1).
+- Typing still stops at 10 (`phoneFieldValue`).
+- The same handler now runs on Login, Request a callback, Enquire Now, List Your Project and the Enterprise Solution form (S2). No `maxlength=10` remains in web-ui.
+
+**TD-28: property and project cards show the exterior photo as their thumbnail** (`d5fc30ae`)
+- Every card now leads with Exterior, then Front Side, then any other photo.
+- The cards covered are the home rails, Explore Properties, dashboards, Relevant Properties / Projects and Similar Properties. Five cards that bypassed the shared rule now use it (`$lib/utils/listing-image`).
+- The Post Property hint now says "Exterior". Detail pages are unchanged.
+
+**TD-51: Smart matching copy** (`3c1abca7`)
+- The `/subscription` plan-features card now reads "Match your properties with active requirements from brands and tenants" on tablet and desktop.
+- The phone grid is icon + title only by design.
+
+##### PR #304 — fix: post-production bugs PPDBL - 11,21,24,27,33,34,47,48
+
+Merged 2026-11-11 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/304
+
+###### Story
+
+Post-production bugs from the QA sheet. Bug ID first; the name used in this branch's commits is in brackets.
+
+- PPDBL-11 (DEF-008) — Floor / OC Status overlap in the post forms on phone
+- PPDBL-21 (DEF-009) — Commercials icon
+- PPDBL-24 (DEF-010) — no way to deactivate or archive a project / centre
+- PPDBL-27 (QA-29, sheet row 29) — old app picture and phone number in the footer
+- PPDBL-33 (DEF-011) — Similar Properties rail scrolls a second time
+- PPDBL-34 (QA-36, sheet row 36) — cookie card too large on phone
+- PPDBL-47 (DEF-012) — past possession month accepted on a project (UI part only)
+- PPDBL-48 (QA-50, sheet row 50) — "Price on request" wording (app + project PDF)
+
+###### What this PR does
+
+Fixes eight QA defects on the frontend (plus the one-line project-PDF wording in `@keydemand/domain`, review round 3):
+- Floor / OC Status overlap on phone in the post forms (PPDBL-11)
+- the supplied Commercials icon on property detail (PPDBL-21)
+- Deactivate / Activate and Archive / Unarchive on the Control Panel project detail, lists and rails (PPDBL-24)
+- the Similar Properties rail paging twice on one trackpad flick (PPDBL-33)
+- a past possession month accepted on Add / Edit Project (PPDBL-47)
+- "Price on request" for projects without a price, the project PDF included (PPDBL-48)
+- a smaller cookie card on phones (PPDBL-34)
+- the new app picture with no phone number in the footer (PPDBL-27)
+
+**Branch state (review round 3, 10-Nov-2026):** rebased onto `users/sathishr/v2-devops` (28338a30) and force-pushed, to carry the latest changes; the PR base stays `post-production-bugs` "post-production-bugs is now level with v2-devops (28338a30), so the PR shows only its own 53 files.". The 7 conflicts are resolved with upstream kept whole and this branch's changes added on top. After PR #258 the web-ui detail pages are lazy shells, so the PPDBL-21 icon and the PPDBL-33 thresholds now live in `PropertyPage.svelte` and the PPDBL-48 rename in `ProjectPage.svelte`; both `+page.svelte` shells are identical to upstream. Admin-ui loaders keep `retry: false` (`listProjectsByOwner(id, { includeDeleted }, { retry: false })`, the sweep passes `opts` on every page, the KD-POC sweep too). Both apps build.
+
+The defect reports (root cause, fix, test notes) for PPDBL-11, 21, 24, 33 and 47 are in the repo at `qa/manual/bug-reports/DEF-008.md … DEF-012.md` (restored in review round 2, with dated round-2 notes on DEF-010 / DEF-012 and story US-024). PPDBL-27, 34 and 48 are tracked in the bug-fixes-one sheet (04-Nov-2026).
+
+- **PPDBL-11 (S3):** paired fields get `grid-cols-1` next to `grid-rows-subgrid` (PropertyPostForm ×4, DemandPostForm ×5). Below 640px, Floor and OC Status each take a full row (`max-sm:[grid-column:span_2]`).
+- **PPDBL-21 (S4):** new `CommercialsIcon` in the design system, at lucide's line weight, used on the rail tab and the section heading (in `PropertyPage.svelte` after the rebase).
+- **PPDBL-24 (S3):** header Deactivate / Activate with a confirm dialog, copied from the ListingDetail toggle. It calls `patchProject`, is gated on `projects.edit`, and is hidden on soft-deleted projects. After review round 1: the toggle flips active ↔ inactive only, Archive / Unarchive sits next to it (an archived project offers Unarchive only), and the Projects list, the developer Projects rail and the operator Centres rail share one set of row actions (Edit, Deactivate / Activate, Archive / Unarchive, Delete, Restore) and the same filters. After round 2: Edit is a link again (`RowAction` gets an optional `href`); the list's Edit opens the detail page, the rails' Edit the form. **After round 3 (M2, `67799311`):** a project switched off by its owner's deactivation (`cascadeDeactivation` set — the account's reactivation restores it, and a plain `PATCH { status }` never clears the marker) offers Edit and Delete only; `projectRowActions` is the one rule and the detail-page header reads it too, so the list, the rails and the page cannot disagree. Rows show an info icon (RowAction-sized; the sentence is its tooltip and accessible name), the detail page prints "Inactive because the developer / operator is deactivated — reactivate the account to restore it" beside the status chip, worded by project type (`isManagedCentre`). `AdminProject` declares the field; the API already sends it.
+- **PPDBL-33 (S4):** Swiper mousewheel `thresholdDelta: 10`, `thresholdTime: 1000` on the Similar Properties (`PropertyPage.svelte`) and home Premium Projects rails.
+- **PPDBL-47 (S3):** for an under-construction project, ProjectForm's year list starts at the current year, past months are disabled, and a year change clears a month that became past. An edit keeps its stored date selectable and saves it unchanged. New `possessionInPast` rule in `@keydemand/listing-forms`, with the same message as the API's create check ("Possession Date cannot be in the past for a project under construction").
+- **PPDBL-48 (P3):** an empty project price reads "Price on request" (was "Request for price"). The shared constant is renamed `PRICE_ON_REQUEST` in web-ui and admin-ui, so every project surface follows (`ProjectPage.svelte` included). Add Project hint, comments and tests updated. **Round 3 (S2, `aa27d044`):** the project PDF too — `packages/domain/src/pdf/project.ts`, `builders.test.ts` 31/31.
+- **PPDBL-34 (P3):** below `md`, the cookie card sets the same words tighter (new `compact` prop on ConsentCopy, smaller padding and gaps). Wording, buttons and the desktop card are unchanged. After round 2 the sizes are the named scale (`text-sm` / `text-xs`), no arbitrary px.
+- **PPDBL-27 (P2):** the footer phone shows design's new Mobile Dashboard mockup (`kd-app-dashboard.svg`; the old V1 `kd-app.svg` is deleted). The footer phone number row is deleted; `/contact` still shows it.
+
+##### PR #320 — feat(PPDBL-40): enterprise match + lead alerts for the account and its primary KD POC
+
+Merged 2026-11-13 into `develop` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/320
+
+###### Story
+
+PPDBL-40 (P0) — Enterprise notifications for the KD team
+
+###### What this PR does
+
+Enterprise accounts and their **primary** Keydemand POC now hear about matches and leads as they happen (new event **KD-32** "Activity on an enterprise account"), and enterprise users can receive WhatsApp for lead events. Off in PROD until the SSM switch is set.
+
+| Trigger | Who | Channels |
+|---|---|---|
+| Sweep finds new matches (every 2 h, one alert per account per run) | enterprise users + primary POC | in-app, push, WhatsApp; + email for the POC |
+| Contact request on an enterprise brand demand | primary POC (left out of KD-09) | same |
+| Contact view on an enterprise tenant / occupier demand | the tenant + primary POC | same |
+
+- Primary POC: brand `rmUserId` → company `accountHandlerId`; tenant `rmUserId` → `accountHandlerUserId` → company. Active KD only. One resolver in `@keydemand/notifications` (core + sweep).
+- Enterprise WhatsApp block (bug list 2026-10-17 row 13) opens only for KD-09 / KD-32 (catalog `enterpriseWhatsapp`). Email stays off for enterprise users.
+- 18:00 digest unchanged.
+
+###### PROD safety
+
+Additive; flag-off in PROD; no migration; no new endpoint; no CORS change. `RELEVANCY_DEMAND_FIELDS` gains `brandId` (projection only — the rails re-hydrate full docs before responding).
+
+##### PR #329 — fix(moderation): auto-approve customer listings in every environment, PROD included
+
+Merged 2026-11-18 into `develop` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/329
+
+###### What
+
+A business decision on 2026-11-18: a customer's new property or requirement goes live as soon as it is posted (`active` + `approved`) in **every** environment, PROD included. There is no longer a moderation queue.
+
+DEV, SIT and UAT already auto-approve, so nothing changes there. PROD changes once this is released.
+
+###### Changes
+
+- `packages/constants/src/feature-flags.ts`: `moderation.autoApprove` now defaults to `true` everywhere (it was `NODE_ENV !== 'production'`).
+- `services/core-services/src/bootGuards.ts`: removed the PROD startup check that refused to start with auto-approve on. The test now asserts PROD starts with it on.
+- `.github/scripts/validate-taskdefs.sh`: no longer rejects `FF_MODERATION_AUTOAPPROVE=true` on PROD task definitions.
+- `infra/ecs/prod/{core,admin,migrations,scheduled-jobs}-services-task-def.json`: `FF_MODERATION_AUTOAPPROVE=true`.
+- Docs updated to the new behaviour: env-config, listing-lifecycle, the ECS README, the infra and DevOps guides, both API integration guides, and the service CLAUDE.md files.
+
+##### PR #324 — fix: agent leads by kind, counted once; project interest in one store
+
+Merged 2026-11-20 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/324
+
+###### Story
+
+| Sheet row | PR ticket | Title |
+|---|---|---|
+| PPDBL-25 | — | An agent's leads: image requests + numbers viewed, counted once, one vocabulary on every surface (the 12–17 Nov "option 1" work; the sheet's row 6 text now reads as a different ask — see the note at the end) |
+| PPDBL-55 | PPBL-28 | A visitor's Show Interest on a project is one `project_interest` enquiry; registered and unregistered leads in one list |
+| PPDBL-80 | PPBL-36 | A brand's leads are the contact requests on its demands; `phoneViewsCount` is 0 on a brand's listing |
+| PPDBL-89 | PPBL-45 | Leads / Enquiries tabs on every account page; an office occupier's lead is a number viewed |
+| PPDBL-31 (row 9) | PPBL-22 | Exclusive Projects never paints a saved copy with expired photo links; the skeleton shows instead |
+
+Base: `post-production-bugs` (= `users/sathishr/v2-devops` @ 66db619e8). Head `2e7f0a595`, 91 commits, rebased 2026-11-20, no conflicts.
+
+###### What this PR does
+
+**PPDBL-25.** An agent's leads = image requests received + numbers viewed, each unlock counted once (an approved contact request and its unlock are one event). The three retired enquiry types (`property_enquiry`, `demand_match`, `project_enquiry`) are not leads. The rule lives once in `@keydemand/analytics` (`numbers-viewed.ts`, `enquiry-types.ts`) and every reader uses it: the Control Panel agent page (Leads tab = Image requests + Numbers viewed; Enquiries tab by kind; badge = its own chips), the agents register `leadsCount`, the KD web agent page and brokers list, the dashboard tiles. New endpoint `GET /users/agents/:id/enquiries` with `kind` / `kindCounts`. One exclusion list (`NON_LISTING_ENQUIRY_TYPES`) drives every "enquiries sent" figure.
+
+**PPDBL-55.** A logged-out Enquire Now on a project used to be a marketing lead only the Marketing inbox saw. It is now a `project_interest` enquiry with no raiser, in the same collection as a member's Show Interest. **The phone is unverified, so the row holds only what was typed; no account is looked up, stamped or copied** (review round 1), **and nothing claims the row at registration or login** (review round 2 — an OTP proves the phone, not the form). The row becomes the member's only when they press Show Interest on that project themselves: `EnquiryService.create` adopts that one row, replacing the typed message / city / contact preference with the member's own. A repeat from the same phone answers 201 with a fresh id, writes nothing and notifies nobody again; the poster's own number is not singled out. Project interest has no 72-hour expiry; accepting a visitor's row is refused. New endpoint `GET /projects/:id/enquiries` (registered + guest, filters, three counts, `truncated` past 2 000 rows); the project page's Leads tab and the register's `leadsCount` read it. **Migration 130**: indexes `{projectId, type}`, `{phoneNumber, type}` and a partial unique index on open project interest per phone and project (closes existing open duplicates first, keeping the row with a raiser). One-off, report-only-by-default script moves the old marketing rows (not run on any env).
+
+**PPDBL-80.** A brand's number is requested, never viewed directly, so `phoneViewsCount` is always 0 on a brand's listing (posted by the brand or filed by Keydemand for it) and a brand's leads are its contact requests only. The brand's Leads tab lists them.
+
+**PPDBL-89.** When someone views an office tenant's number the reveal is immediate and writes a contact unlock, not an enquiry, so the tenant's Leads tab was always empty. New endpoints `GET /users/:id/enquiries` (any persona; `scope=account` adds an enterprise tenant's colleagues) and `GET /users/brands/:id/enquiries`. The agent page's tabs became one shared piece (`AccountActivity`) used by the tenant, brand, enterprise brand and Keydemand member pages; the project page's Leads tab is gated on `enquiries.view` like the rest. "Properties contacted" is gone; old links land on Enquiries.
+
+**PPDBL-31 / row 9.** The home rails no longer keep the last payload in localStorage (its presigned photo links expire, which painted the stock fallback picture); a stale copy waits behind `HomeSkeleton` for the live fetch.
+
+**Also:** admin-ui login no longer shows the shape error after a successful sign-in; `KindChips`, `TableSkeleton`, `NavProgress` and the two tab presets moved into the design system (rule 5).
+
+##### PR #322 — fix(PPDBL-77, PPDBL-78): unsaved-changes warning on edit and post forms
+
+Merged 2026-11-20 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/322
+
+###### Story
+
+- PPDBL-77 — Control Panel > Projects > Edit: change About Project, press browser Back → the page leaves and the change is lost; expected a "Discard unsaved changes?" warning. (P2, Build 2)
+- PPDBL-78 — Edit Property: Control Panel (side-menu Properties) and owner web app (header logo) leave without warning; expected an unsaved-changes warning, as on Post Property. (P2, Build 2)
+- F2 (found while fixing 78) — Edit Demand, both panels: the same gap (same early return in `DemandPostForm`, no guard on either edit page).
+- F3 (found while fixing 77) — Control Panel Post Property, Post Demand, Add Project, Add Centre: no unsaved-changes warning at all.
+
+###### What this PR does
+
+- **PPDBL-77: Edit Project asks before unsaved changes are lost** (`d31b7359`)
+  - Cause: the shared `ProjectForm` had no change tracking, and the Control Panel edit page never checked before leaving.
+  - Change: `ProjectForm` gains a bindable `dirty` — a snapshot of every field the admin can change, compared with the snapshot taken one tick after the form opens; `markSaved()` clears it just before a successful save hands over to the host.
+  - New `admin-ui/src/lib/components/LeaveGuard.svelte`: `beforeNavigate` + the design system's `ConfirmDialog` — "Discard unsaved changes?" / Keep editing / Leave without saving. A reload or tab close gets the browser's own prompt (cancelled `leave`); `/auth/*` redirects are never held; when a newer build is live (the root layout turns the click into a full load) only the browser prompt asks, and Stay keeps the form. A centre reads "centre".
+- **PPDBL-78: Edit Property asks before unsaved changes are lost** (`f1edb286`)
+  - Cause: `PropertyPostForm` started its change tracking only for Post with drafts — in edit mode `onMount` returned first (`if (!drafts || isEdit) return;`), so `dirty` never turned on — and neither edit page checked before leaving.
+  - Change: in edit mode the form tracks changes from the stored record (baseline one tick after opening). A failed save keeps that baseline, so undoing every change clears the warning. User Panel Post Property (drafts) is unchanged.
+  - Control Panel Edit Property uses `LeaveGuard`. User Panel `PropertyEditPage` gets Post Property's guard (QA row 57, `isAuthPath` pass-through) with the same "Discard unsaved changes?" dialog on `ConfirmModal` — edit has no draft to save.
+- **F2: Edit Demand asks before unsaved changes are lost** (`0f61f93d`)
+  - Cause: `DemandPostForm` had the same edit-mode early return as `PropertyPostForm`; neither demand edit page had a guard.
+  - Change: same as PPDBL-78 — `DemandPostForm` tracks from the form as it opened when there is no draft adapter; Control Panel `listings/demands/[id]/edit` uses `LeaveGuard`; User Panel `DemandEditPage` gets the same guard as `PropertyEditPage`. User Panel Post Demand (drafts) is unchanged.
+- **F3: Control Panel Post and Add pages ask before unsaved changes are lost** (`3f0e435a`)
+  - Cause: the Control Panel post pages pass no draft adapter, so the forms never tracked changes there, and none had a guard.
+  - Change: the same no-draft branch now covers them (Post Property, Post Demand); `ProjectForm` takes its baseline on create too, so Add Project / Add Centre ask. Each page adds `<LeaveGuard>`. `ProjectForm` is locked (`inert`) while a save runs, so text typed during the save can be neither lost nor sent twice.
+- **Review follow-up: the leave prompt follows a link to another site** (`c0165f55`, own code review)
+  - A same-tab link to another site left to that *path* on our own origin after "Leave without saving". The guards (`LeaveGuard`, both web edit pages) now keep the full address and leave with `location.href`, and re-arm after 3 s if the page did not unload (download, Stop, back cache).
+- **Review round 1 (krish-fg, 18-Nov-2026)**
+  - **S1: a failed save on an untouched form no longer leaves a leave prompt** (`e6b41d0d`) — the catch compared nothing and forced `dirty = true`; on an untouched form the `$effect` never re-ran. Both forms now compare with the opening form when there is no draft. Applies to Edit Property / Edit Demand in both panels and the Control Panel Post pages.
+  - **Minor: the User Panel leave prompts' message uses the dialog's ink** (`0e98a084`) — `neutral-600` → `neutral-800` on Edit Property, Edit Demand, Post Property and Post Demand.
+  - **S2: the leave-prompt specs are in the repo** (`04d44123`) — see Tests.
+
+###### Not verified yet
+
+- SIT / UAT / PROD with the fix deployed; a real new deploy (simulated on the local production build).
+- The real Android / iOS app; User Panel at phone widths.
+- A successful Save Changes on User Panel Edit Demand, and a successful Post Property create in the Control Panel (stub records refused by the forms' required fields; User Panel Edit Property save, the Control Panel project save and the demand / project / centre creates are tested).
+- Browsers other than Chrome.
+- Back-cache / Stop behaviour after a link to another site (reasoned, not run; no same-tab outside link exists on these pages today).
+
+##### PR #323 — fix(admin-ui): Edit Project / Edit Centre required-field checks (PPDBL-64, PPDBL-66, PPDBL-67, PPDBL-68, PPDBL-70)
+
+Merged 2026-11-20 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/323
+
+###### Summary
+
+Five fixes from the Post Production Dev Bug List (To Do's) plus two found in testing, each with a red-then-green test on localhost. Frontend and shared frontend packages only — no API, backend or schema change. Based on `post-production-bugs` @ `a32c084` (= `users/sathishr/v2-devops`).
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — PPDBL-64 (row 31), PPDBL-66 (row 33), PPDBL-67 (row 34), PPDBL-68 (row 35), PPDBL-70 (row 37) + two found in testing
+
+###### What this PR does
+
+- **PPDBL-66** — Edit Project no longer says "Project updated" with a required field emptied or made invalid: the save is blocked and the field named. A record that was already incomplete when opened can still take a one-field fix (listing-forms `projectEditErrors`, ProjectForm).
+- **PPDBL-67** — removing every image, or unticking every amenity of a centre, is now saved: on edit an emptied list is sent (PATCH reads a missing key as "leave alone"). Developer project amenities stay required (developer PR table: "Feature & Amenities*"); centre amenities are optional. Follow-up from the pre-PR review: a developer project stored WITHOUT amenities (older / V1) sends no empty list, so its other edits still save (the API refuses `amenities: []` for developers).
+- **PPDBL-68** — Edit Centre checks its required fields (Total Number of Seats, Price per Seat, Lock-in, Managed Centres) the same way. A typed 0 in Seats / Price per Seat is named INVALID in clear words ("must be at least 1" / "must be greater than 0"), not as missing.
+- **PPDBL-70** — Unit Size Min > Max is named on Unit Size Max as INVALID in clear words; a server refusal of the range lands on its own field instead of "Check this value." by Save (server field → form field map).
+- **Found in testing** — after an edit save the detail page shows the saved record, not the hover-preloaded copy: `goto(…, { invalidateAll: true })` (project, property, demand edit).
+- **PPDBL-64** — the brand pages (individual + enterprise, detail + edit) show "Something went wrong" (server error) or "Connection problem" with automatic retry (no connection / timeout); "Page not found" only for a real 404 / 403. New `orMissing` helper; the error page already had those states.
+- **Manual check** — "Features & Amenities *" star is red and full size, like the other developer field stars.
+
+Field errors appear when Save is clicked — the existing form behaviour (#26), the same as Add Project / Add Centre.
+
+##### PR #334 — fix(PPDBL-40): enterprise alerts cover project relevance and every assigned POC
+
+Merged 2026-11-20 into `develop` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/334
+
+###### Story
+
+PPDBL-40 follow-up — PROD report: Footprint (enterprise brand), demand RD1287 relevant to project PRJ286, POC Dhanabal got no notification.
+
+###### What this PR does
+
+- **Projects in KD-32 `match`** (digest-relevancy-sweep, every 2 h, one alert per account per run):
+  - a new enterprise demand alerts on relevant existing projects, even with no property match (the RD1287 case);
+  - new projects are claimed once (`digest.matchSweptAt`, migration **131**, additive index) and alert the enterprise demands they are relevant to.
+  - Same rule as the demand's Relevant Projects rail: new `@keydemand/analytics#relevantProjectsForDemand` (filter + v4 3 km radius, shared with `relevantProjectCountsByDemands`).
+- **Recipients:** primary POC **plus the brand's assigned POCs** (`kdTeamUserIds`; a tenant's company team), active KD only — never the whole KD team. Applies to match and lead alerts (`EnterpriseAccount.pocIds`, `accountPocIds`).
+- **Wording:** "1 new matching project", "2 new matching properties and 1 project". Approved WhatsApp template unchanged (`{{activity}}`).
+- **One-off catch-up:** `digest-relevancy-sweep.ts --catch-up-brand <brandId> [--dry-run]` — one alert for a brand's current property + project matches; no claims, no digest counts.
+- Behind the existing `notify.enterpriseAlerts` switch. Daily digest unchanged.
+
+###### PROD safety
+
+Additive; migration 131 = one sparse index; no API change; no CORS change; sweep stays best-effort per listing.
+
+##### PR #337 — fix(web-ui): post-production bug PPDBL-31 (landing page) shows an "Image Loading" tile while a project photo loads
+
+Merged 2026-11-21 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/337
+
+###### Story
+
+PPDBL-31 — Exclusive Projects (landing page) shows an "Image Loading" tile while a project photo loads
+
+###### What this PR does
+
+- **PPDBL-31: on a slow network the Exclusive Projects photos show an "Image Loading" tile until the photo arrives** (`9bfdb11f`)
+  - Cause: while a photo downloaded, the big card and the Collection thumbnails showed `ListingImage`'s plain grey ground — nothing that said "loading". The QA re-open (21-Nov, SIT, 2G) is PRJ29, whose only photo is missing in the SIT bucket (403), so it falls back to the stock `project.jpg` on any network; that fallback is unchanged by this PR.
+  - Change: `static/images/placeholder/project-loading.webp` (11 KB) is the background of the big card and each Collection thumbnail; the photo paints over it once loaded. Inside these boxes `ListingImage`'s grey ground is transparent (scoped `.ex-loading :global(img.kd-listing-image)`), otherwise it hid the tile. A failed or missing photo still swaps to the stock picture (`handleImageError` / `getProjectPlaceholder`), as before.
+  - Where: Exclusive Projects only. Premium projects, Developer projects and property cards are unchanged; `ProjectImageCarousel` and `ListingImage` are not touched.
+  - Timing (localhost production build, SIT data): the tile is ready at 4.2 s on 4G and 9.5 s on 3G; the first real photo (422 KB) at 7.3 s and 28.9 s.
+
+###### Not verified
+
+- UAT / PROD after deploy.
+
+##### PR #349 — PPDBL-118: Explore Projects Unit Size filter (replaces Total Project Size)
+
+Merged 2026-11-23 into `users/sathishr/v2-devops` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/349
+
+###### Story
+
+PPDBL-118 — Project search within the project's minimum–maximum unit size; remove the Total Project Size filter (CR row 70)
+
+###### What this PR does
+
+On Explore → Projects, the **Total Project Size** slider is replaced by **Unit Size (sq.ft.)**: two typed Min / Max boxes covering 0–10,00,000. A project matches when its `unitSizeRangeSqft` **overlaps** the typed range, edges included. Decisions: overlap matching; projects with no unit size are excluded while the filter is set; typed boxes instead of a slider.
+
+###### Not verified yet
+
+- [ ] Harness `qa/harnesses/core-services/phase-unitsize-verify.ps1`. It needs this deployed to DEV and has only been parse-checked.
+- [ ] UAT data counts of projects with a missing, one-ended or inverted unit range, by project kind. **If managed centres carry no unit size, this filter hides all of them.** PM to decide: show a "use Seats for managed centres" hint, or keep them in results.
+- [ ] mobile-safari (WebKit isn't installed on the build machine).
+- [ ] Krishna to review the web-ui part (his module).
+
+##### PR #327 — feat(admin-ui, admin-services): Leads column on the Developers and Operators lists (PPDBL-86)
+
+Merged 2026-11-24 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/327
+
+###### Summary
+
+One item from the Post Production Dev Bug List (To Do's): the Control Panel's Developers and Managed Space Operators lists now show each account's leads beside its name, so the team can spot which developers / operators to follow up without opening each one. Frontend + backend + contract, with a red-then-green test on localhost and a backend check against the local API. Based on `post-production-bugs` @ `eb03e394` (= `users/sathishr/v2-devops`).
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — PPDBL-86 (row 53, PR ticket PPBL-42)
+
+###### What this PR does
+
+- **Leads column (admin-ui)** — after Projects (developers) / Centres (operators), right-aligned, printed exactly as the Retail & F&B Brands register prints its Leads (`leadsCell`): the number in bold when > 0, a muted 0, the breakdown on hover ("Received by the account: N enquiries · M phone views"), blank if the API sends no figure. Not clickable (a developer's page has no Leads tab).
+- **Lead figures on the list rows (admin-services)** — `GET /admin-api/users/{developers,operators}` adds the shared account figures to each row (`leadsCount`, `leadsBreakdown{received,phoneViews}` and the rest of `accountMetricFields`), the same definition and code path as the tenant list. Leads = enquiries received (a project enquiry is addressed to the project's poster) + phone-number views. If the counts cannot be read, the figures are **left off** the rows (logged as a warning), so the Leads cell is blank, not 0 — the same as the Projects register — and the list still answers.
+- **Contract** — admin API guide §7.3, the list-enrichment table and the §17 row description now list the new fields (additive).
+- **Harness** — phase H checks every developer / operator row has `leadsCount = received + phoneViews`.
+
+###### What Leads counts
+
+Leads uses the shared account rule (`packages/analytics/src/account-metrics.ts`): every non-retired enquiry addressed to the account in `v2_enquiries` (including `general` and `marketing_lead`, and a visitor's Enquire Now), plus phone views. Deactivated rows and retired types are left out. The project-side counts (`listProjectEnquiries`, `projectLeadsByProjectIds`) count every type, so a developer's Leads can read **lower** than the sum of their projects' leads when retired `project_enquiry` rows exist. This is expected — it is the known #324 follow-up (one predicate for both), on the bug sheet as **PPDBL-124**, not a bug in this PR.
+
+##### PR #348 — fix(admin-services, admin-ui): Add Tenant offers Individual / Enterprise (PPDBL-87)
+
+Merged 2026-11-24 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/348
+
+###### Summary
+
+PPDBL-87 from the Post Production Dev Bug List: "Add Tenant has no Individual / Enterprise option, so tenants added from the Enterprise section are created as individual." Add Tenant now asks Kind, like Add Brand, and an Enterprise tenant lands in the Enterprise list. Only what the client asked for — no new required fields, no schema change. Based on `post-production-bugs` @ `eb03e394`.
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — PPDBL-87
+
+###### What this PR does
+
+- **API** — `POST /admin-api/users/tenants` accepts an optional `kind` (`individual` default | `enterprise`). Enterprise is stored as enterprise in the one insert — the same fields convert-to-enterprise sets (office: `tenantKind: 'enterprise'` + `multiUserAccess: true`; managed-space: `kind: 'enterprise'`) — and its Company is linked the way convert does. Any other value → 400 on `kind`, before anything is written. Without `kind` the create behaves exactly as before.
+- **Add Tenant** — a Kind choice (the same RadioCards as Add Brand), create only. It starts on Enterprise on Enterprise → Office & Managed Space Tenants and on Individual on User Management → Office & Managed Tenants; the admin can change it. A Kind other than the screen's says where the tenant went.
+- **Guide** — `POST /users/tenants` row and §7.2 heading.
+- **Harness** — phase C section 2b2: an Enterprise **office** tenant and an Enterprise **managed-space** tenant (review), each checked as stored enterprise with a Company and listed on the Enterprise register, plus a bad `kind` → 400 (+7 checks, then both are deleted).
+
+###### Follow-up (not in this PR)
+
+- An Enterprise tenant asks for no extra fields at create or on Convert to Enterprise (e.g. email / head office) — the client asked for the Kind option only.
+- No POC at create: Add Tenant → Enterprise does not take a POC in the same call (Convert to Enterprise does), so the tenant starts with no Relationship Manager until Assign POC is used.
+
+##### PR #328 — fix(admin-ui): post-production bug PPDBL-74 and Control Panel found bugs F1, F8, F9, F12, F51, F54, F55
+
+Merged 2026-11-24 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/328
+
+###### Story
+
+PPDBL-74 — Marketing Enquiries names a pending signup's role in words, not `managed_space_operator`
+F1 — a reload or a pasted link sometimes signed the admin out of every tab
+F9 — Account Deletions spelled roles its own way ("Managed-space occupier")
+F8 — bell panel and Recent Activity lead rows did not say which listing; role printed as a code
+F51 — Lead page "Raised by" spelled the role differently from every other screen
+F12 — every "Page not found" showed the same generic sentence
+F54 — "Log email request" was hard to read; Decline was an empty white box
+F55 — red buttons (Delete, Deactivate, Process deletion) turned brand blue on hover
+
+###### What this PR does
+
+- **PPDBL-74: a pending signup's message reads "OTP verified as 'Managed space operator' — registration not completed"** (`defa7494`)
+  - core-services stores the message with the raw role quoted, so every stored row has it. `enquiryMessage()` (`enquiries-admin.ts`) swaps a quoted known role for its `ROLE_OPTIONS` label, on `pending_registration` rows only; an unknown word stays, a message a person typed is never touched.
+  - Used in the Marketing Enquiries cell, its hover text and the enquiry page.
+- **F1: a reload or pasted link keeps the admin signed in** (`4f3bef41`)
+  - On a cold load a page loader could call `/admin-api` before the auth store had handed `admin-client` its token getter; the call left with no bearer, got a 401, and every tab was signed out (SIT: 5/10 list reloads, 5/10 lead reloads, 10/10 pasted lead links).
+  - `hooks.client.ts` imports the auth store first, so the token, silent refresh and sign-out handler exist before any route loads. 0 sign-outs in the same 30 tries.
+- **F9: Account Deletions uses the Control Panel's role names** (`a22ef96c`)
+  - Its own `ROLE_LABEL` copy said "Managed-space occupier"; it is now built from `ROLE_OPTIONS` ("Managed space occupier") — Type filter, Type column, dialog.
+  - Review round 1 (`01ffb77f`): the three copies of that map (Account Deletions, Marketing Enquiries, lead rows) are now one `ROLE_LABEL` in `lib/roles.ts`, beside `ROLE_OPTIONS` (moved there; App Insights' filter file re-exports it). The project page's "Raised by" uses it too. Account Deletions also says "1 property", not "1 properties".
+- **F8 + F51: lead rows name the listing; the role reads in words everywhere** (`70dd41ad`)
+  - Bell panel and Recent Activity: "PRJ29 · Phase P Project · SB - Sudhakar · Managed space occupier · <city>" (`leadActivityDetail`), from the `displayId` / `title` `listLeads` already lifts onto a lead — no per-row fetch. Missing parts are left out, never " ·  · ".
+  - Lead page "Raised by" uses the same `leadRoleLabel`, so the four screens that print a role agree.
+- **F12: "Page not found" says what is missing** (`5388f532`)
+  - `+error.svelte` shows the loader's own 404 message ("Agent not found", "This lead is not in the current result set…"); SvelteKit's bare "Not Found" for an unknown address keeps the generic sentence.
+- **F54 + F55: Control Panel buttons keep readable, correct colours** (`0d8e5244`; `15222910` test comment only; review `ebad27e5`, `caca19e8`)
+  - "Log email request" is the page's main action: a filled brand button like Add Agent / Add Brand (decision 19-Nov-2026). Decline and the bulk-upload error download pass `variant="ghost"`, as every other outline button does, so they are white with dark text instead of an empty white box.
+  - The primary hover rule in `app.css` skipped nothing, so a red `bg-error-text` Button turned brand blue on hover; it now keeps its red and fades a little on hover (`opacity: 0.9`, as the design system's `danger` Button does — code review, 23-Nov, `ebad27e5`). Blue buttons still darken, and a disabled blue button no longer does — it looked clickable (`:not(:disabled)`, review `caca19e8`; e.g. Log request before a phone is typed).
+
+###### Follow-up (backend, separate ticket — not in this PR)
+
+- `upsertPendingRegistration` stores the raw role in the message; the label is applied when read (works on old rows too).
+- A lead carries no poster name, so the bell row cannot say who posted the listing.
+
+###### Not verified
+
+- UAT / PROD after deploy (SIT still runs the old code).
+- The attack round on `15222910` itself (same code as the 19/20-Nov rounds).
+
+##### PR #326 — fix(web-ui,admin-ui,design-system): post-production bugs PPDBL-65, PPDBL-72, PPDBL-73, PPDBL-76, PPDBL-79
+
+Merged 2026-11-24 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/326
+
+###### Story
+
+PPDBL-65 — Explore Demands fits the phone screen for a Keydemand team account
+PPDBL-72 — a mixed project reads "Mixed Use" in the Control Panel, never `mixed_use`
+PPDBL-73 — Property Agents header says "1 external agent" for one result
+PPDBL-76 — pages outside the side menu (Recent Activity) no longer highlight Dashboard
+PPDBL-79 — Enterprise Solution leaves the nav once the account is Enterprise; the page itself says the account is already converted
+
+###### What this PR does
+
+**PPDBL-65.** When every result is a demand, the `/search` list is a grid with columns only from 768px up (the two-a-row layout from 6ef88637), so on a phone its one automatic column grew as wide as the longest one-line address and pushed the page off the screen. The grid now carries `grid-cols-1`, and the card's own `truncate` cuts a long address with "…", like the property and project cards. From 768px nothing changes (two a row).
+
+**PPDBL-72.** A project with several asset classes is stored as `propertyType: 'mixed_use'`, and `assetChip` had no label for it, so the Projects list, a developer's Projects panel and the project page printed the raw code. `assetChip('mixed_use')` now returns a new AssetTag kind, `mixed`: "Mixed Use" in the User Panel project card's teal (`#F0FDFA` / `#0F766E`), as its own design-system token pair. It is its own kind because the Control Panel repaints Managed blue (`admin-ui/src/app.css`), so `managed` cannot carry the User Panel teal there. This reverses the earlier rule and test that `mixed_use` gets no chip (4f6e3881) — see the decision below. The project page's Asset Class row still lists the real classes.
+
+**PPDBL-73.** The header under Property Agents reads `external agent{total === 1 ? '' : 's'}`, the rule V1 Completion Queue and Control Panel Users already use.
+
+**PPDBL-76.** Recent Activity (`/notifications`, from the bell's "View all") has no side-menu entry, and `activeIdFromPath` fell back to `'dashboard'`. The fallback is now `''`, the answer post-on-behalf pages already get; Dashboard still lights on `/dashboard`. `titleFromPath` follows the same rule (it has no consumer outside `lib/nav.ts`).
+
+**PPDBL-79.** The `enterprise-solution` nav item hid itself for agents, Keydemand team, RM-only and iOS, but never checked whether the account was already Enterprise. `NavContext` gains `isEnterprise` (`isEnterpriseUser`: `brandKind` / `tenantKind` / `kind`), set in both builders (`NavBar.svelte`, `buildNavContext`), and the gate adds `!ctx.isEnterprise` — header, drawer, `/menu` and the app's Menu tab. This covers Enterprise brands, office tenants and managed-space tenants.
+The page is still reached without the nav (typed URL, the About Us / FAQs buttons, old KD-25 / KD-26 Enroll notifications). There an Enterprise account now sees, above the enquiry form, the profile menu's Enterprise chip, "Your account is already converted to Enterprise Solution" and "To refer anyone, you can reach us at [email]" (a `mailto:` link from `CONTACT.email`). An agent (never in the nav either) sees "Enterprise Solution is for brands and tenants" with the same referral line. For both, every field and Submit are disabled (`<fieldset disabled>`), and `handleSubmit` refuses too, so Enter or a scripted submit sends nothing. Guests, crawlers, individual accounts and the Keydemand team see the page unchanged. On iOS the page still never renders (redirect in `+page.ts`, unchanged).
+
+**Review round 1 (`0dbcc134`).** Mixed Use now shows in the Developers and Operators lists too: `KIND_ORDER` in `PartnerScreen.svelte` ends with `'mixed'`, and `AssetTagList` names it "Mixed Use" (also in the "+N" title). The Enterprise chip is one design-system component, `EnterpriseChip`, used by the profile menu, the profile page and the Enterprise Solution note (white fill there, `onTint`).
+
+**Review round 2 (`5c4f87eb`).** `EnterpriseChip` takes its icon size as a prop (`iconSize`, default 11, like `StatusPill`); its comment now gives the real reason for the size (below).
+
+###### Visible change on a live screen
+
+The profile menu's Enterprise chip (web-ui, signed-in Enterprise accounts, desktop only) grows from 10px to 12px, the size the profile page's chip already had, so the two read the same (round-1 review). It stays within web-ui's 10px floor (`apps/web-ui/CLAUDE.md`), so that file is unchanged. The menu exists only from 1024px up; a phone has no profile menu (the app's avatar opens /profile, whose chip did not change). Checked at 1024px (chip on one line, inside the 280px menu) and at 360 / 390px (/profile and the note).
+
+###### Follow-up (backend, separate ticket — not in this PR)
+
+Both are on the post-production bug sheet, in PPDBL-79's dev comments (items 1 and 2).
+- Login response for a brand has no `brandKind`, so Enterprise Solution can show for about a second after login until `/users/me` lands. Tenants are fine (login carries `tenantKind` / `kind`).
+- The Enterprise lead endpoint (`POST /leads/enterprise`) has no server rule for Enterprise accounts or agents (the closed form is client-only).
+
+###### Not verified
+
+- SIT / UAT / PROD after deploy (SIT still runs the old code).
+- iPhone / iOS app (WebKit Playwright project and a stubbed iOS bridge only).
+- Pre-existing, not from this PR: `ios-gate-personas` "guest: the iOS menu has no Enterprise Solution and no FAQs" fails with this PR's nav files and with the base's.
+- A real long address on SIT or DEV for PPDBL-65 (none exists; checked with the QA video's address written into a card).
+
+##### PR #325 — fix(admin-services, domain, admin-ui): refuse 0 seats / price and a bad format switch on a centre edit, and a bad or blank contact on Brand Edit (PPDBL-69, PPDBL-71)
+
+Merged 2026-11-24 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/325
+
+###### Summary
+
+Two fixes from the Post Production Dev Bug List (To Do's), each with a red-then-green test on localhost and a backend check against the local API. Backend (admin-services + `@keydemand/domain`) with the matching Brand Edit form change. Based on `post-production-bugs` @ `eb03e394` (= `users/sathishr/v2-devops`, 0 behind). Pairs with PR #323 (merged — the Edit Centre form's own check).
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — PPDBL-69, PPDBL-71
+
+###### What this PR does
+
+- **PPDBL-69** — `PATCH /admin-api/projects/:id` on a managed centre now refuses 0 seats, a 0 price, a negative lock-in, a blanked name / city / locality, and a flex format row with an unknown or repeated type or 0 seats / price (400 `VALIDATION_ERROR`, `details[]` per field). The rules are the create's, in `@keydemand/domain` (`managedCentrePatchErrors`). Only values that are sent **and changed** are judged, so an older centre stored with 0 seats / price can still take another edit; typing 0 now is refused.
+  - **Format switch** (review round 2): `managedFormat` stays editable; when it changes, the create's format rules run on the centre it would leave (stored + patch) — flex → managed office needs seats + price, managed office → flex needs formats.
+- **PPDBL-71** — Brand Edit no longer looks saved while dropping a bad phone or a cleared contact. Contact Person and Contact Number are starred and can't be emptied; Email ID is required only when the brand already has one, so a brand stored without an email still takes other edits (review, option B — same rule as About in #346). A typed number must be a valid Indian mobile (error beside the field). Only changed values are judged and sent, so a brand with an older stored number still edits. A server refusal with details[] now shows under that field. The API (updateBrand, individual brands) refuses a blank contact or phone, a blank email only when it would clear a stored one, and a changed phone that fails the shared login-phone rule (isLoginPhone → @keydemand/domain isSmsDestinationAllowed). An unchanged stored phone is not re-judged.
+
+##### PR #346 — fix(admin-services): an enterprise brand needs About and the account holder's email (PPDBL-83)
+
+Merged 2026-11-24 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/346
+
+###### Summary
+
+PPDBL-83 from the Post Production Dev Bug List: "Adding an enterprise user from backend — About brand to be made mandatory". The Control Panel document stars Brand Name, About brand, Name, Mobile, Email and Asset Class for an enterprise brand. Form and API now both require About and the account holder's Email for an **enterprise** brand; an **individual** brand keeps both optional. Red-then-green tests on localhost and a local API check. Based on `post-production-bugs` @ `eb03e394`.
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — PPDBL-83
+
+###### What this PR does
+
+- **Add Brand (API)** — `POST /admin-api/enterprise/brands` with `kind: enterprise` and no `aboutBrand` or no `primaryUser.email` → 400 `VALIDATION_ERROR`, `details[]` per field (`required`). City, locality, About and email are checked together, so every missing field is listed in one 400 (review), refused before anything is written.
+- **Brand Edit (API)** — `PUT /admin-api/enterprise/brands/:id` with a blank `aboutBrand` / `about` that would clear an enterprise brand's **stored** About → 400 (`aboutBrand`, "aboutBrand cannot be cleared"). A brand stored without About (seeded / migrated / older) still takes other edits.
+- **Add Brand (form)** — About gets the red star for Enterprise, is listed in "Missing fields" with "Required" under it, and the API's refusal lands under About.
+- **Brand Edit (form)** — About starred for an enterprise brand; clearing a stored About is refused before anything is sent.
+- **Guide** — create / edit rows, §17.8 example and negatives updated. The POST row reads `primaryUser*` `{name*,phone*,email}`: email optional on an individual brand, **required (`email*`) on an enterprise brand** (review).
+- **Harness** — About + email added to the 6 enterprise brand creates (they would now 400); phase C gains section 5b2 (+4 checks).
+
+###### Decisions
+
+1. An older enterprise brand stored without About can still save other changes (its About shows the star, but an empty save is allowed).
+2. Email was already required by the Add Brand form; the API now enforces it for enterprise too.
+3. Individual brands: unchanged.
+4. **Follow-up, not in this PR:** Convert to Enterprise can still produce an enterprise brand with no About — on the bug sheet as PPDBL-123.
+5. City / Location: unchanged.
+
+##### PR #350 — fix(web-ui): post-production bug PPDBL-117 — a locked profile field mentions the Relationship Manager only when the account has one; footer App Store button links to the live iOS app
+
+Merged 2026-11-24 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/350
+
+###### Story
+
+PPDBL-117 — Edit Profile told a brand to "contact your Relationship Manager", though brands without an RM have none to contact
+
+###### What this PR does
+
+- **PPDBL-117: a locked field says "This field cannot be changed." unless the account really has an RM** (`16cc05bf`)
+  - Cause: `profile/edit/+page.svelte` printed one fixed sentence under every locked field — "Managed by Keydemand — contact your Relationship Manager to change it." — and "Set by your account type — contact your Relationship Manager…" under Asset Class, for every role. An RM is an enterprise privilege (business rules `keydemand-user-roles.md`: "An Enterprise brand / Enterprise tenant has a primary Relationship Manager"; the API refuses an RM for an individual brand or tenant with 422).
+  - Change: `lockHint` / `assetClassHint` / `showRmWording` in `$lib/profile/edit-rules.ts`. The RM wording shows only for an account that can have one — enterprise or RM-only, the same test ProfilePage's RM card uses — and whose lookup (`GET /users/me/relationship-manager`, read fresh on each visit — not the menus' once-per-session store, since an RM can be removed or assigned mid-session) does not say "none" and names a manager (the menus' test). Everyone else: "This field cannot be changed." / "Set by your account type — this field cannot be changed." Agents keep "Set when you registered."
+  - The lookup starts in the route loader (`profile/edit/+page.ts`, every visit, `retry: false` like every loader, unawaited so the form does not wait), through a named `getRelationshipManager` export in `$lib/api/auth.ts` (review round 1, `88063356`). It is asked by role (`asksForRm`): every brand, office / managed-space tenant and RM-only account, whatever kind the cached profile says — the cache can predate a conversion to Enterprise, and the wording follows the kind `/users/me` then reports. Agents and Keydemand members never ask (review round 2).
+  - The hint is blank (its line keeps its height) until the account's kind and the lookup are both known, then shows one wording that never switches (review round 1). This replaced "RM wording while the lookup runs", which showed an Enterprise brand straight after login "This field cannot be changed." and then the RM wording. Since review round 2, an account that asks waits for both the lookup and the page's own `/users/me` (`auth.check()` on mount, already there), so the wording follows the account's latest kind, not the cached one: an account converted to / from Enterprise since it was cached sees one wording only. If the kind is still unknown then (`/users/me` failed), the neutral wording, instead of staying blank for the visit.
+  - A brand whose `/users/me` says `brandKind: null` (no linked Brand record, or the Brand lookup failed — `UserService` getMe) is read as individual and gets "This field cannot be changed."; only a missing `brandKind` (the login response) means "not known yet". Before, that brand's hint stayed blank for good. The lock icon now shows only with its words, so no bare lock appears while the hint waits (code review, `e5121038`).
+  - Overlap with #332 (open, base `post-production-bugs`): no conflict. #332 leaves the locked block and its hint lines alone on purpose; on 25-Nov its head merged clean with this branch (`git merge-tree`), and so did a three-way merge of the two files both PRs change (`profile/edit/+page.svelte`, `profile-edit-role-rules.spec.ts`). The merged page keeps `lockHint(...)` and `assetClassHint(...)`. Either can merge first.
+  - Who changes: individual brands (the QA case), individual office / managed-space tenants and Keydemand members — all three were told to contact an RM they do not have. Enterprise accounts with an RM: unchanged.
+
+- **Footer: the App Store button links to the live iOS app** (`6350da2a`)
+  - The iOS app is live (App Apple ID 6805005815). The footer still showed a dimmed "Coming soon on App Store" chip that went nowhere.
+  - Change: `APP_STORE_URL` in `Footer.svelte` is the listing, `https://apps.apple.com/in/app/keydemand/id6805005815` — the India storefront: the store-neutral `/app/id6805005815` the old comment suggested answers 404 (checked 23-Nov). The button now reads "Download on the App Store" and opens the listing in a new tab, like Google Play. The coming-soon span, unreachable now, is removed.
+  - Side effect: `no-dev-voice-copy.test.ts` (QA row 67) failed on the base for the "coming soon" copy in the footer; it passes now.
+  - `apps/web-ui/CLAUDE.md` now describes the footer badge as "Download on the App Store" (review round 1).
+
+###### Follow-up (backend, separate ticket — not in this PR)
+
+- A brand's login response (`POST /auth/verify-otp`) has no `brandKind`, so straight after login the hint waits for `/users/me`. Already on the post-production bug sheet, in PPDBL-79's dev comments (item 1).
+- `docs/api-integration-guide.md:98` says `brandKind` is `null` only for non-brands; `/users/me` also returns `null` for a brand with no linked Brand record or when the Brand lookup fails. The page now handles it; the guide should say so.
+
+###### Not verified
+
+- Hovering the Edit Profile link preloads the page, which sends one RM request (since review round 2, for every brand and tenant).
+- If `/users/me` cannot reach the server at all, a brand's or tenant's hint stays blank while the client retries (16–19 s on localhost with a dropped connection; longer if the server hangs, up to 30 s per attempt), then shows the neutral wording.
+- On a full page load the root layout also calls `/users/me`; if the page's call fails and the layout's succeeds a moment later, the wording can still change once.
+- SIT / UAT / PROD after deploy.
+- iPhone / iOS app (WebKit Playwright project only).
+
+##### PR #332 — fix(PPDBL-22): an agent edits their asset classes on the profile again
+
+Merged 2026-11-25 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/332
+
+###### Story
+
+- PPDBL-22 — An account created in the Control Panel cannot add or change its asset class on Edit Profile (FG-12 User Management & Profile Editing; US-007 Edit My Profile; EP-002)
+
+###### What this PR does
+
+- An agent's Asset Class on /profile/edit is editable again: the post forms' checkbox tiles (every class on offer, the held ones ticked), the same control Transaction Type uses. The 2026-09-24 blanket lock left an agent the Control Panel created with no classes and nothing to press.
+- An agent's asset classes and transaction types are free preferences: nothing downstream reads them (posting and coverage read the subscription), so no hint points at the subscription.
+- Brands and tenants keep their read-out: the one class the account is, no tick, never in the PATCH.
+- Only a touched field is sent; clearing every class is allowed (the field is optional). A class the account holds that the visible catalogue does not list (e.g. managed space) is kept on save.
+- Merge order with #350 (PPDBL-117): both change the locked Asset Class line in profile/edit/+page.svelte. Whichever lands second keeps #350's `assetClassHint` there.
+
+##### PR #347 — feat(PPDBL-35): listing PDFs share the web-ui pages' rows — new design, v1 kill switch, each value once
+
+Merged 2026-11-25 into `users/sathishr/v2-devops` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/347
+
+###### Story
+
+- PPDBL-35 — New PDF design matching the V2 page, Keydemand watermark, footer QR to download the app (FG-01 Global Field Rules — PDF Export; US-015 View Property Listing; EP-005)
+
+Follow-ups from the same review, no sheet row of their own: no detail page shows "—" for an unfilled value (bug sheet row 7 rule), and no detail page or PDF prints the same value twice.
+
+###### What this PR does
+
+- **One definition of each detail page's rows.** `propertyDetailView`, `projectDetailView`, `demandDetailView` live in `@keydemand/constants` and are rendered by the web-ui pages and the PDF builders, so a label changed for the page changes the document with it. The renderer still builds the HTML itself from the `PdfDocModel` it is posted.
+- **Property PDF (template 9):** no cover photo; pills Office · Lease · `#OP393`; the rent on a teal panel beside the title, rate per sq. ft. under it; one details grid without the values above it; Location & Connectivity with map, locality, city, nearest connectivity and "Open in Google Maps"; every photo full size from page 2; hidden photos left out for every caller.
+- **Project PDF (template 10):** the same design; Quoted Rent / Quoted Price ("Price on request" when none) on the panel; pills Office · Lease · Ready to Move · `#PRJ505`.
+- **Demand PDF (template 7):** pills Retail · Lease · `#RD650`; "Keydemand Team · Bandra, Mumbai" under the title; each value once (no size line — carpet area or seats is a Primary Details row, where the form asks it); a Location section with a map of the demand's locality; one page for a short demand.
+- **Footer band on all three:** the new app QR (`app-QR.png`, Android and iPhone, https://onelink.to/x39zp9; `android-QR.png` deleted), "Get the Keydemand app · Scan to install the app." and the About line "India's first commercial real estate platform. Connecting businesses with perfect commercial spaces through AI-powered recommendations." The invoice keeps its layout and copy.
+- **`pdf.v1Design` kill switch** (`FF_PDF_V1DESIGN`, or SSM `/keydemand-v2/<env>/features/pdf-v1-design` at runtime, off by default): the property, project and demand builders from before this PR are kept as `*-v1.ts`; core `PdfService`, `admin-documents` and `pregenerate-pdfs` pick per request. The cache key carries the template version, so flipping it never serves the other design from cache. admin-services now starts the feature switches too. Runbook: `infra/runbooks/feature-switches.md`, "Roll back the PDF design".
+- **Hidden photos (core-services, `b6c285e96`):** the owner's, Keydemand's or a grantee's download of a property with a hidden photo was a 500 since 2026-09-13 (`buildPropertyPdfModel received a hidden image`). `toPropertyInput` now leaves hidden photos out for every caller, as the Control Panel's download already did.
+- **web-ui detail pages** (demand, property, project):
+  - each value once: the demand head drops the size line, the asset class and deal rows that repeat the pills, the city/location rows that repeat the line under the title; the property price card shows the carpet area under the price, no repeated poster or rate; the project price card keeps only CAM;
+  - pills: the asset class in the search page's colour, no icon, a white Lease/Sale pill beside it; the reference reads `#OP393` (shared `DetailHeading`, so the Control Panel too); no "Google Maps" link in the head line (the Location section has it);
+  - the demand page is the property page's shape: owner bar, the section rail, one white card (head, sections, a new Location map) beside Posted by and Demand at a Glance (city, location, other interested locations);
+  - the section rail looks like the post forms' tabs and starts at the cards' inset; the project's rail moves to the top;
+  - `DetailFieldGrid` draws lines between cells only and never more columns than cells;
+  - no Image Requests tab on a demand (the API takes image requests on properties only);
+  - project leads: "N Leads" smooth-scrolls to a Leads section on the page (who showed interest, from `GET /kd/projects/:id/enquiries`) instead of opening the dashboard behind a popup;
+  - the "Verified demands only" chip on the demand edit page is gone.
+- **admin-ui:** the demand detail's Primary rows no longer repeat the city and locality the subtitle prints.
+- `PDF_DEV_FIXTURES=1` (renderer, local only): sample photos and a sample map where the real ones cannot be fetched. Refused at boot whenever `NODE_ENV=production` or `KD_ENV` is set; every deployed task def has both.
+
+Also on this branch, outside PPDBL-35: the project skills commit. The OTP autofill fix moved to #359 (round 2, item 4).
+
+##### PR #363 — fix(pdf): the Control Panel's PDF prints the listing photos
+
+Merged 2026-11-25 into `users/sathishr/v2-devops` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/363
+
+###### Story
+
+- Control Panel → Download PDF on a property printed no photos, while the web download of the same listing did (SIT: RP115, RP237; 2026-11-25).
+
+###### What this PR does
+
+- **One property mapping for both apps.** `toPropertyInput` moves from core's `PdfService` into `@keydemand/domain` (`pdf/property-input.ts`), next to `toProject7's version (`mapLink`, hidden photos leftout). Core imports it from there; admin maps the property through it, as the project route already does.
+- **Hidden photos are left out in one place.** The mapping drops them for every caller; admin's own copy of that   filter is removed.
+- **Private galleries (`imagesPublic=false`):** the admin PDF prints the photos, as core does for the owner and Keydemand (`applyImageVisibility`, the `full` class). Strangers' PDFs are unchanged.
+- **Cache:** admin writes `pdf/property/:id/full/<hash>.pdf`, core's key shape. They share one object when the models hash alike, which for a property means one without documents (core's record carries presigned document URLs, admin's the stored ones). Admin's old photo-less PDFs get a new hash and are never served again.
+- **Harness:** `admin-phase-pdf-verify.ps1` gains section E — property PDF 200 `application/pdf`, file named after the property id, second call a cache hit, unk
+
+##### PR #368 — fix(pdf): every listing surface prints the sheet's rows once, in the sheet's words
+
+Merged 2026-11-26 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/368
+
+###### Story
+
+- PPDBL-35 follow-up (FG-01 Global Field Rules — PDF Export; EP-005). Krishna, 2026-11-26: a managed-space centre's form collects rows that neither the centre page nor the PDF printed, and the detail pages repeat values the head and the tiles already say. Sheets: `docs/latest_business_rules/tables/`.
+
+###### What this PR does
+
+- **Centre rows reach the page and the PDF.** The centre form stores Meeting Rooms, Minimum Lock-in period and Business Days and Hours (the API always returned them); the shared `projectDetailView` now prints them, `toProjectInput` maps them, and the web-ui centre page, the Control Panel centre page and both PDF producers render them. Lock-in reads back in the years the form asked ("1.5 years"), meeting rooms as Yes / No.
+- **The sheet's words.** A centre is "Managed Office Space" (operator sheet row 7); its tiles are "Total Number of seats", "Property Available From" (the form's answer — the centre form never asks for a possession date, so the derived date is never printed) and "Price per seat" at "₹21,000 /seat/month" (row 13); headings say Centre. Properties: "Property Available From" on the tile, "Fitouts Status", "About Property"; the price caption stays "Monthly Rent" (the sheet's row 10 is "Quoted Rent"; the page prints it as Monthly Rent — Krishna). Demands: "Possession needed", "Floor Preference". Developer projects: "Possession Date", "Total No of Parkings Available", "Number of Buildings/Towers".
+- **Each value once, on every detail page**, the rule the property PDF already followed: the head's ID, title, asset and transaction pills and place line, and the headline tiles, are not rows again. The property page loses nine repeats (Property ID, Project Name, Asset Class, City, Location, Transaction Type, Carpet Area, the quoted rent, Property Available From, plus Floor in Specifications and the place line under the map); the project page loses Unit Size Min / Max, the quoted rent row and the place line under the map; the Control Panel centre grid loses Asset Class, Transaction Type, Total Seats, Price per Seat and Property Available From. The property page's side card captions the price with the page's own label (Monthly Rent / Quoted Price) instead of a hard-coded "Quoted Price". A property with no title keeps one "Project Name: Independent Property" row, since its head then says only "<Class> Property for <Deal>" (review item 3).
+- **PDF Documents & Media prints only YouTube / Vimeo links**, as clickable lines (`PdfDocumentLink.href`), and never a document name — a brochure's URL is a signed S3 link that expires within the hour while the PDF is cached — nor an uploaded video. Property template 10, project template 11; every cached property and project PDF re-renders once.
+- **Mixed-version deploy stays safe.** The renderer links only https YouTube / Vimeo hosts (the builder's `parseVideoLink` check, repeated as defence in depth like the Google Maps one) and now reports `features: ['doc-links']`; `isCacheable` refuses to store a model that carries a link from a renderer without it, so an old renderer's link-less PDF is served once and never cached. An http video link is upgraded to https before it is printed.
+- **Control Panel centre page** reads the three fields the API already returned, keys its tile icons by stat key instead of position, and says "About this centre".
+
+##### PR #359 — fix(auth): the keyboard's SMS code suggestion fills all six OTP boxes, never a wrong code
+
+Merged 2026-11-26 into `post-production-bugs` · in the PROD build of 2026-11-27 · https://github.com/Keydemand-Org/Keydemand-V2/pull/359
+
+###### Story
+
+OTP autofill — the keyboard's "From Messages" code suggestion fills every OTP box. Moved out of #347 (PPDBL-35) at Sathish's request, round 2 item 4, so the live login gets its own review and its own rollback.
+
+###### What this PR does
+
+- **The suggestion fills all six boxes** (`77583d5ee`, was `ae0f0931e` on #347). iOS QuickType and Gboard insert the whole code into the focused box as one `insertText` event, not a paste. `maxlength="1"` cut it to one digit, so the user had to type the rest. `applyOtpInput` (`apps/web-ui/src/lib/utils/otp-entry.ts`) is now shared by `/auth/verify` and `OtpInput`: a full-length insert replaces the code, and anything shorter is one keystroke into one box.
+- **No wrong code from a filled box** (`745ded018`, Sathish's #347 round 2 item 3). If the focused box already held a digit and the caret wasn't selecting it, "1" + "761723" read "1761723" and `176172` was submitted. The event's own inserted text (`InputEvent.data`) is now the code. When the browser doesn't give that, the old digit comes off the front.
+- **The List Project modal spec** finds the OTP boxes by label rather than `maxlength` (`e8c197b94`, was `3fcd8a3bf`).
+
+##### PR #358 — fix(design-system): Edit Project / Edit Centre show the Project ID (PPDBL-92)
+
+Merged 2026-12-02 into `post-production-bugs` · on UAT, not in PROD on 2026-12-04 · https://github.com/Keydemand-Org/Keydemand-V2/pull/358
+
+###### Summary
+
+PPDBL-92 from the Post Production Dev Bug List: "Edit Project shows no Project ID, although the project details screen shows 'Reference : PRJ55'." Edit Project and Edit Centre now show the Project ID beside the title, in the same pill Edit Property / Edit Demand show their code in. Control Panel only, frontend only. Based on `post-production-bugs` @ `878a2637`.
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — PPDBL-92
+
+###### What this PR does
+
+- **Edit Project / Edit Centre:** the record's Project ID (e.g. `PRJ55`) in a pill beside the title, through `PageHead`'s existing `chips` slot. Design-system classes only (`font-mono text-xs tabular-nums`). Edit only — Add has no ID until it is saved; a record without one shows no pill.
+- **Details page:** unchanged — it keeps "Reference : PRJ…" (decision, 2026-11-24).
+- **"Assign Keydemand POC":** already on Add and Edit for projects and centres — pinned by the new spec, no change.
+- **Shared pill (review round 1):** the code pill is now one design-system component, `ListingCodePill`, used on all five edit pages (Control Panel Edit property / centre / demand / project, web Edit property / demand). **Visible change:** on the Control Panel the pill grows from 12.5px to 14px (`text-xs` on the Control Panel's +2px type scale); on the web it is 12px (was 12.5px).
+- **Web edit pages (Edit property / Edit demand):** the code pill now uses the shared ListingCodePill, so its text goes from 12.5px to 12px (text-xs) and its class from font-mono-id to font-mono. Both classes resolve to the same monospace font stack (apps/web-ui/src/app.css), so the font itself does not change — only the size, by 0.5px.
+
+##### PR #367 — fix(admin-ui): Relevant Projects show each project's asset class (PPDBL-119)
+
+Merged 2026-12-02 into `post-production-bugs` · on UAT, not in PROD on 2026-12-04 · https://github.com/Keydemand-Org/Keydemand-V2/pull/367
+
+###### Summary
+
+PPDBL-119 from the Post Production Dev Bug List: "The project asset class is not showing under the relevancy page … Listing management > Demands > Relevancy." On a demand's Relevant Projects tab, the Asset Class column and the detail panel a project row opens were blank for every project. They now show the project's class, the same chip the Projects list and the project page show. Control Panel only, frontend only. Based on `post-production-bugs` @ `4415cb78`.
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — PPDBL-119
+
+###### What this PR does
+
+- **Cause:** both places read `assetClass`; a project never has that field — its class is `propertyType` (retail / office / f-and-b / managed-space / mixed_use). Property and demand rows have `assetClass`, which is why their tabs showed it.
+- **Detail panel** (`ListingPeekModal`): for a project, Asset Class reads `propertyType`.
+- **Relevant Projects column** (`ListingDetail`): a project row reads `propertyType`.
+- Same pattern as the Projects register (`assetChip(p.propertyType)`), so the same chip (Retail / F&B / Office / Managed / Mixed Use). Property and demand rows and panels are unchanged.
+
+##### PR #352 — fix(design-system): post-production bug PPDBL-115 — the city picker's region "i" opens on hover and stays open
+
+Merged 2026-12-02 into `post-production-bugs` · on UAT, not in PROD on 2026-12-04 · https://github.com/Keydemand-Org/Keydemand-V2/pull/352
+
+###### Story
+
+PPDBL-115 — Select city: hovering the info icon on Delhi NCR / Mumbai / Pune shows no list of covered cities; it opens only on click
+
+###### What this PR does
+
+- **PPDBL-115: hovering a region's "i" opens its list of covered cities, and it stays open** (`b7e809dc5`)
+  - Cause: `followAnchor` (keeps a bubble pinned to its trigger, closes it once the trigger leaves view; added 2026-10-24) counted every `overflow: hidden` ancestor as a clip — including the `truncate` city-name span around the icon. The icon is `position: absolute` against the tile, outside that span, so the bubble was "out of view" on its first frame and closed. A click only seemed to work because it re-opened a bubble that then no longer followed scroll.
+  - Change: `clippingAncestors()` follows the CSS rule (2.1 §11.1.1): an absolutely positioned trigger is clipped only by its containing block and the boxes above it; a fixed one by none, bar a containing-block ancestor. In-flow triggers keep every clip, as before.
+  - Second cause, same symptom: a first visit opens on the bundled city list and the API list replaces it. Metro tiles were keyed by `_id` (seed `mc_…` vs database ids), so every tile — and the open bubble's icon — was rebuilt. `CitySelector` now keys them by `city.name` (unique: `v2_cities` index on `name`).
+
+- **Moving straight from one "i" to the next keeps the next bubble open** (`432562269`, found in the attack round)
+  - Leaving an icon starts a 120 ms close; `close` cleared whichever bubble was open by then — the next icon's. `hoverOrTap` now closes only while the open bubble is still the trigger's own (`isOpen`).
+  - One `CoveragePopover` serves every icon; its `followAnchor` attachment was built once and kept the FIRST icon's clipping containers, so the Goa tile (another grid) counted as out of view. It is now built per trigger.
+
+- **Code review** (`893afc544`, `2f9c0003e`)
+  - Every property that makes a containing block counts — `translate` / `scale` / `rotate` (Tailwind v4 writes these, not `transform`), `perspective`, `backdrop-filter`, `will-change`, `contain`, `container-type` — so a clip is never skipped and a bubble never outlives its trigger.
+  - Blur closes only the trigger's own bubble, like the leave timer.
+  - A bubble open while the API list replaces the seed shows the live members, not the seed's.
+  - `followAnchor`'s doc says its clipping containers are taken when it attaches.
+
+- **The clip rule's limit is written down and pinned** (`c0fa6d99f`, no behaviour change)
+  - The rule starts from the trigger's own position, so an in-flow trigger inside an absolutely positioned wrapper still counts the clips its wrapper escapes. No trigger is built that way today (the region "i" is itself absolute; App Insights' "?" has no absolute wrapper). The docblock says so, and an `it.fails` case carries the correct CSS answer, so changing the walk is a decision.
+
+- **A refused city list no longer leaves an uncaught error** (`4b6f3908b`)
+  - `CitySelector` loaded the list with a `.then` chain and no `catch` (`apps/design-system/CLAUDE.md:21` asks for `async`/`await` with `try`/`catch`). An admin without `subscription.city_manage` gets a 403 on `/admin-api/cities`, and that surfaced as an unhandled rejection.
+  - Now: a refusal that carries an HTTP status — already reported by the API client — leaves the list as it is. Anything else (a network failure, a fault in a loader or in the mapping) is re-thrown and still reaches the error reporter.
+  - What the user sees is unchanged: the same empty state as before. web-ui's loader never rejects (`fetchCities` falls back to the bundled list), so web-ui is unchanged.
+
+###### Not verified
+
+- SIT / UAT / PROD after deploy.
+- mobile-safari on this head (WebKit build not installed locally; last run 24-Nov on identical content for the first four commits).
+- `/subscription` region chips and App Insights "?" in a browser (unit-covered / unchanged path).
+- The Formats modal and App Insights city filter separately — same loader and component as the brands City filter that was tested.
+
+##### PR #372 — fix(core-services, web-ui): city card counts for the signed-in viewer, equal to Explore (PPDBL-81)
+
+Merged 2026-12-02 into `post-production-bugs` · on UAT, not in PROD on 2026-12-04 · https://github.com/Keydemand-Org/Keydemand-V2/pull/372
+
+###### Summary
+
+PPDBL-81 from the Post Production Dev Bug List: "There is a property count mismatch on the top cities card and the inside count. There is a difference in the number when we are logged in as Keydemand and when not logged in."
+
+On PROD, a Keydemand member saw "40 Properties" on the Mumbai card and "Showing 41 results" in Explore. The card now counts what the viewer will see on Explore, for every kind of user, and stays right when the user signs in or out on the home page. The logged-out count is unchanged. Backend + web. Based on `post-production-bugs` @ `4415cb78`.
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — PPDBL-81
+
+###### What this PR does
+
+- **Cause.** `GET /cities/listing-counts` counted for a logged-out visitor whoever asked, and the web kept that first answer for the session. Explore counts for the signed-in viewer:
+  - a Keydemand member sees every listing, including "Who can see this = Keydemand";
+  - anyone signed in also sees their own;
+  - a brand or tenant sees only the classes their role may explore.
+- **Backend (core-services).** `listing-counts` takes an optional bearer and applies Explore's rules: `resolvePropertyViewer` + `propertyAudienceFilter`, and `resolveSearchAssetScope` + `clampAssetClass` on retail / F&B / office.
+  - A bad or expired token gets 401, as on `POST /search`.
+  - `countByCityAndAssetClass` casts its match (`PropertyModel.find().cast`), so a user's own listings match. An aggregation does not cast a string id; the new test caught a brand's own listing missing.
+- **Web.**
+  - The saved count is per viewer, never keeps a failure, and expires after 5 minutes (same as the home rails).
+  - The Home page re-asks when the signed-in user changes while it is open: Enquire Now OTP, sign-out, or an account removed by Keydemand.
+- **Archived / deleted.** Already never counted (status = active, isDelete ≠ true); now tested.
+- **Docs and harness.**
+  - API guide §8 updated, with "Not the Control Panel count".
+  - core-services CLAUDE.md WS-C line updated.
+  - Harness `phase-w` slice 5c: card (region total) = Explore for visitor / Keydemand / agent, plus the bad bearer → 401.
+
+##### PR #374 — fix(web-ui,design-system): post-production bug PPDBL-59 — the range filters on /search are typed Min / Max boxes with added limits; small fixes on the same screen (Enter keeps the cursor, "1 result")
+
+Merged 2026-12-02 into `post-production-bugs` · on UAT, not in PROD on 2026-12-04 · https://github.com/Keydemand-Org/Keydemand-V2/pull/374
+
+###### Story
+
+**PPDBL-59** — Explore filters: "the slider functionality not working … it should work as min and max" (post-production sheet, To Do's; Web, Android and iOS; the row's Expected column also carries a Min – Max table for nine filters).
+
+###### What this PR does
+
+- **PPDBL-59: every range filter on `/search` is two typed boxes, Min and Max** (`8bb9a8eae`).
+  - Cause: the two-thumb slider. The earlier fix (`b57f2c834`, sheet row 61) stopped the thumbs crossing, but with both thumbs on one value (9,000 – 9,000) one direction stayed stuck — the pointer always took the thumb on top (`RangePair.svelte:55` on the base).
+  - Change: one component, `MinMaxField`, lifted from the typed Unit Size boxes (PPDBL-118), now used by the ten property ranges, the four Explore Demand ranges, project Seats and Unit Size. It lives in the design system (`apps/design-system/src/components/MinMaxField.svelte`) with the rules it reads (`utils/range-bounds.ts`). The slider's debounce went with it: a box commits on blur / Enter and searches once.
+  - Where: the desktop filter rail and the phone filter sheet (web and the app shell, which loads the same page).
+- **The limits are the row's table** — see "Limits as shipped".
+- **An empty box is "not set"; a typed limit is kept and applied** — see "Decisions".
+- **An entry that cannot be used is refused in red, in plain words**, and the applied value is kept; Min above Max is swapped with a note only when both boxes were typed (one box typed past the other end is held, see below; nothing is swapped while a box is refused); on a phone "Show results" waits while a box is refused.
+- **Every range that is set has a chip.** Built-up, Ceiling, Frontage, Lease tenure and Lock-in were counted in the filter badge and had no chip; they have one now, `×` clears the filter, and for the ranges the badge counts what the chip row shows.
+- **A box that is still being typed in no longer rewrites the address when the user goes Back or leaves the page** (`96b64112b`, found in the review round before the push).
+  - Cause: a box applies its entry when it loses focus, and a navigation takes the focus away — the form is removed, or the framework resets the focus. That late entry carried the filters of the address being left; the page wrote them over the address just arrived at (`replaceState`) and ran one more search. The deployed Unit Size boxes (PPDBL-118) do the same on the base; with every range a box, it would have reached all of them.
+  - Change: while a navigation is being applied the page does not listen to the forms (`addressMoving`, `routes/search/+page.svelte`), and a form that has been replaced says nothing (`mountKey`, `FilterForm.svelte`). The page's own address writes are not navigations and are untouched.
+  - Shows as: type a number, keep the cursor in the box, press Back → before, the address bar showed `/search?…` with the typed number on the page gone back to; now Back lands where it should and nothing is searched.
+- **Second review round, after the first push** (`203945cdb`): a Min typed above an applied Max (or a Max below an applied Min) is held in red — "Min is more than Max (₹50,000). Change Max too." — and nothing is applied until the other box changes; only both boxes typed the wrong way round are swapped. A negative entry says "Negative numbers are not allowed.". A typed entry dropped during Back no longer stays in the box.
+- **Review on the pushed head** (`f1dab56c5`, `8a78cb1ff`): a Min of 0 on a range that starts at 0 is "no lower limit" — not set, nothing sent, the box clears with a note; `MinMaxField` and its rules moved to the design system; the unused web-ui slider files are deleted; the refused box's look is a class with the design system's error colour. Details under "Review on the pushed head".
+- **Small things on the same screen, same commit:** Enter applies the entry and, with a keyboard, keeps the cursor in the box (it used to drop the focus to the top of the page; a touch keyboard still closes); a single match reads "Showing 1 result"; three comments that still called Rent "pending" are corrected.
+- **Docs:** `docs/tables/filters/` keep the sheet's tables as pasted; a reading note says "Slider" rows are Min / Max boxes now.
+
+###### Decisions — please confirm
+
+Each was taken while fixing the row, by the developer on the row, on the date given; where the limits are shown (beside the title on a phone, in a line under the boxes on desktop) was chosen by the business team from four working designs (25-Nov-2026).
+
+###### What changed for Unit Size (PPDBL-118)
+
+Unit Size now uses the same component, so these reviewed behaviours changed with it — the repo tests that pinned them were updated to the new rule, not loosened:
+- **A typed 10,00,000 max** was "no upper limit"; it is kept and sent (`tests/search-unit-size.spec.ts` E9). `minUnit=0&maxUnit=1000000` in a link sent nothing; it now sends the max only — the Min 0 is "no lower limit" (`searchUrlSync.unitSize.test.ts` E8).
+- **Above 10,00,000** was read as the limit with a note; it is refused in red (`search-unit-size.spec.ts`, "a size above 10,00,000 is refused…").
+- **A refused entry** was wiped with "kept 5,000"; it stays in the box, in red, and the applied size is still kept ("a typo over an applied size…", the PR #349 review rule).
+- Placeholders "Min (0)" / "Max (10,00,000)" are "Min" / "Max" with the limits beside them; the messages are the plain ones above; the chip says "sq.ft." like the filter's title (was "SF"). "Max 0 means no upper limit" is unchanged in meaning.
+
+###### Visible change on a live screen
+
+Every range on `/search`, on the desktop rail and the phone sheet: sliders become boxes; a limits text appears (11px, beside the title on the sheet, a "Range:" line on the rail); five more chips can show; chip numbers use Indian grouping (10,000 / 1,00,000) on Seats, parking and Carpet like Rent already did. The box, label and note sizes are the lines this PR replaces in the same panel (12.5px value, 10.5px / 11px small print); inside the design-system component they come from tokens (`text-field`, `text-field-meta`), in `FilterForm` they stay the web-ui kit sizes (`apps/web-ui/CLAUDE.md`, "Type scale follows the design kit"). The refused box and its message use the design system's error red `#EF4444` (was Tailwind `red-500`, about `#FB2C36`).
+
+###### Not verified
+
+- SIT, UAT and PROD: the change is not deployed there. Everything above ran on localhost.
+- PROD data for the Frontage decision (measured on DEV only).
+- This round: the iPhone-13 viewport profile and physical phones (desktop + Pixel profiles only).
+
+##### PR #364 — fix(core-services, web-ui): filters on both Image requests panels and a clickable Property ID (PPDBL-105)
+
+Merged 2026-12-02 into `post-production-bugs` · on UAT, not in PROD on 2026-12-04 · https://github.com/Keydemand-Org/Keydemand-V2/pull/364
+
+###### Summary
+
+PPDBL-105 from the Post Production Dev Bug List: "The agent's Image Requests panel has no filters, and the Property ID on outbound requests is not clickable." Both Image requests panels on the agent dashboard now have four filter dropdowns, each starting on "All", and every Property ID opens its listing. To split F&B Brand from Retail Brand, `GET /enquiries/received` now says which kind of brand asked (additive field). Red-then-green tests on localhost, a harness check and a manual check on the local app. Based on `post-production-bugs` @ `6d19fad3`.
+
+###### Story
+
+Post Production Dev Bug List (To Do's) — PPDBL-105
+
+###### What this PR does
+
+- **API (core-services)** — `GET /api/v2/enquiries/received`: a row raised by a brand also carries `raisedByBrandAssetClass: 'retail' | 'f-and-b'`, the class of the requester's primary Brand (the one `/users/me` reports). One user + one brand query per page, never per row; best-effort — a failed lookup leaves the field off and the list still answers. Other roles never carry it.
+- **Inbound — "Who wants to see your photos"** (Leads → Image requests):
+  - **User type**: All Users · F&B Brand · Retail Brand · Agent · Office Tenant · Managed Space Tenant · Keydemand Team
+  - **Sort**: Newest first · Oldest first (pending stays on top, as before)
+  - **Asset class** (of the requested listing): All asset classes · Retail · F&B · Office
+  - **Date**: All dates · Today · Last 7 days · Last 30 days · Custom range (From / To)
+  - The row pill says **Retail Brand / F&B Brand** instead of Brand; the **#ID opens the listing**.
+- **Outbound — "Image access you've requested"** (Enquiries → Images requested): the same bar with **Status** (All statuses · Pending · Accepted · Rejected · Expired) in place of User type; the **#ID opens the listing** (the reported #FP15 case); the page buttons move to the drawer's **fixed footer**, as inbound — at the end of the list they fell below the fold.
+- Both panels: **Clear filters**, a "No requests match these filters" state, "Loading listings…" while listing classes load, a filter change goes back to page 1. Filtering runs in the browser over the rows the dashboard already loads.
+- **No new look:** the dropdowns copy the dashboard toolbar's filter control (`ListingsToolbar.svelte`, Asset Class), the date boxes its search field, the footer pagination the inbound drawer's, the loading block `PhoneViewedList.svelte`'s. One shared `ImageRequestFilterBar` serves both panels.
+
+###### Decisions
+
+1. F&B / Retail Brand need the API (option A) — the enquiry stores only `raisedByRole: 'brand'`.
+2. "Tenant" on the sheet is split into Office Tenant and Managed Space Tenant.
+3. Asset class offers no Managed Space: image requests are on properties, and a property is never managed space.
+4. A request on a listing that can no longer be read (deleted / not live) has no class — it shows under "All asset classes" only.
+5. Filters stay set when a panel is closed and reopened; the page resets.
+
+##### PR #345 — fix(PPDBL-52): the dashboard says which count is which, and the Detailed Breakdown shows active / inactive on every card
+
+Merged 2026-12-02 into `post-production-bugs` · on UAT, not in PROD on 2026-12-04 · https://github.com/Keydemand-Org/Keydemand-V2/pull/345
+
+###### Story
+
+- PPDBL-52 (post-production bug list; Jam 895ac4ed, 28 Oct): the Control Panel dashboard's Secondary block says "Brands 71" while the sidebar badges "Brands 123". Both figures are right — Secondary counts brand login accounts, the sidebar counts Brand records, and on PROD most migrated V1 brands were posted for by the Keydemand team and never had a login — but nothing on screen said which was which. label the two, show the sidebar's figures on the dashboard, and give the Detailed Breakdown active / inactive on every card.
+
+###### What this PR does
+
+- **Secondary says what it counts.** "Users by role" is captioned "login accounts". A new **Accounts** block under it carries the sidebar's six registers in two rows — Individual: Retail & F&B Brands, Office & Managed Tenants, Developers & Operators; Enterprise: Enterprise Brands, Enterprise Tenants — with the sidebar's own figures (the same `userBadges` reducer the badges use, so the two surfaces cannot disagree), each tile a link to its register when the admin may open it. No active / inactive wording there: a badge means what its register opens on (agents, developers and operators active-only; the brand and tenant registers open on All).
+- **Detailed Breakdown, same cards, reworked rows.** Tenants splits into a **Brands** row (Brand records: total, individual / enterprise, active / inactive; Retail / F&B ledgers per kind) and a **Tenants** row (office / managed-space users per kind, active / inactive). "Enterprise Tenants · Brands 71" — the brand logins labelled as enterprise tenants — is gone. Developers and Managed Operators show active / inactive and their project count; Total Projects shows active / inactive and the developer / operator split. Keydemand: KD members active / inactive, then Total Properties and Total Demands with active / inactive (the two "uploaded by Keydemand" cards had no source and rendered empty). Listings: the headline is the total, the cells are Active / Inactive / Pending moderation (the blank Leads cell is gone), and Projects gets its own by-asset-class donut in place of the Engagement prose. Enquiries moves to the end. The crumb bar goes: it only repeated the title.
+- **Three additive fields on the two dashboard aggregates** (admin-services, no schema change — `Brand.isActive` and `Project.propertyType` already exist): `/dashboard/user-level` `brands.<kind>.active` (what `/enterprise/brands?kind=&isActive=true` lists); `/dashboard/listing-level` `projects.byKind` (developer vs managed, the Projects register's `kind=` rule: `propertyType: 'managed-space'` is a centre) and `projects.byAssetClass` (by `propertyType`, with the `mixed_use` code only projects carry). Guide §17.3 documents them; admin phase G checks each against the register it mirrors and that the splits sum to the totals.
+- **One user-level read per dashboard**, shared by Secondary and the Detailed Breakdown whichever opens first; a failed read is retried on the next open instead of leaving blanks.
+
+##### PR #356 — feat(PPDBL-25): Enquiries tab on the Keydemand member's dashboard — GET /users/me/enquiries
+
+Merged 2026-12-02 into `post-production-bugs` · on UAT, not in PROD on 2026-12-04 · https://github.com/Keydemand-Org/Keydemand-V2/pull/356
+
+###### Story
+
+- PPDBL-25 (To Do's row 5, re-opened, P2, Krishna / Arvind). Arvind: the Keydemand member's dashboard has no Enquiries tab; the enquiries sent under the account show on the member's page in the Control Panel but nowhere in web-ui. Contract reviewed first (root CLAUDE.md rule 11, 2026-11-24), built 2026-11-27, UI settled with Krishna 2026-11-28.
+
+###### What this PR does
+
+- **`GET /api/v2/users/me/enquiries`.** The web-ui twin of the Control Panel's `GET /admin-api/users/:id/enquiries?direction=outbound`, self-scoped to the caller: what the member raised on other people's listings plus the numbers they viewed. `keydemand_team` only, `403 AUTH_INSUFFICIENT_ROLE` for every other role, because a numbers-viewed row carries the contact the member unlocked. `kind = contact_request (default) | image_request | numbers_viewed | project_interest`, with the Control Panel's folding of the retired types (`property_enquiry` and `demand_match` into contact requests, `project_enquiry` into project interest); `status` buckets; a literal `q` of up to 100 characters; `sort newest | oldest`; paging clamped. An unknown `kind` or `status`, or a longer `q`, is one `400 VALIDATION_ERROR` naming every failing field. The reply is the standard paginated envelope plus `kindCounts` (independent of chip, filter and page, the chips' totals) and `statusCounts` (independent of `status` and page, spanning the active `q`). `general` and `marketing_lead` rows and soft-deleted rows are left out; numbers viewed are counted once through the shared `@keydemand/analytics` rule; every row carries its listing brief and the owner it went to.
+- **The Enquiries tab on the Keydemand member's dashboard.** A green tab after Leads; its badge is the four kind counts added up, seeded by one request on arrival and refreshed from every reply. Chips with their counts; search, Sort and Status all go to the server, nothing filters the loaded page. Desktop is one table card with a header row and a rule between rows; a phone draws one card per enquiry with the two selects folded into a Filters sheet that takes a history entry, so Back closes it. The active chip scrolls into view by moving the chip row's own scroll position, never the page, on a tap, on a deep link and again when the counts widen the labels. Numbers viewed draws the search disabled with "Not available on numbers viewed", no Status control and no status pill, as the Control Panel does. The chip is the tab's `?scope=`, so a deep link opens on it. The badge is blank until the counts arrive, and a failed seed stays blank until the panel's first reply fills it. An API without the route answers `ROUTE_NOT_FOUND`, which the tab shows as "This list is not available on this server yet".
+- **One pager and one filters sheet for the KD dashboard.** The shared `Pagination` gains `arrows` and `compact` (the prototype's ‹ 1 2 › inside a card footer) instead of the tab drawing its own; the phone's Filters sheet is a new `KdFiltersSheet` that both `KdRegister` and the tab render, so the Sort and Status rows and the "Show N results" footer exist once.
+- **Same values as the Control Panel.** The two repositories were run side by side on the DEV database for the four Keydemand members with the most sent enquiries, every chip, six scenarios each (default, oldest, two status filters, two searches): totals, kind counts, status counts, row order and every row field agreed. 862 checks, 0 differences. The chip names, status pill names and empty-state wording are the same text in both apps.
+
+##### PR #375 — fix(PPDBL-39): managed space is projects only — no managed-space property anywhere
+
+Merged 2026-12-03 into `post-production-bugs` · on UAT, not in PROD on 2026-12-04 · https://github.com/Keydemand-Org/Keydemand-V2/pull/375
+
+###### Story
+
+- PPDBL-39 — Remove Managed Office Space from Post a Property; managed space is projects only (To Do's sheet).
+- The Keydemand team no longer posts a managed-space property; an office tenant explores office properties and managed centres; a managed-space occupier explores managed-space projects and no properties. Demands stay.
+
+Head `5d7beb533`, 13 commits rebased onto `post-production-bugs` @ `be8c6648f` (after #364, #372, #374, #345, #356; 2026-12-03 — SHAs below are the rebased ones). The one conflict was the top changelog bullet of `docs/api-integration-guide.md`; both bullets kept, PPDBL-39 above PPDBL-25. No conflicts along `post-production-bugs` → `v2-devops` → `release`.
+
+###### What this PR does
+
+**The rule (owner, 2026-11-28).** A managed centre is a managed PROJECT, created by the Keydemand team in the Control Panel. Nobody posts one as a property any more, the Keydemand team included. An office tenant explores office properties **and managed centres** (owner, 2026-12-02 — review item 3; the first cut had narrowed the tenant to office); a managed-space occupier explores managed-space projects and no properties. **Managed-space demands stay** — an occupier's requirement, and the Keydemand team may still file one — with their relevancy on projects only.
+
+**Backend (core-services).**
+- `POST /properties` with `assetClass: managed-space` → `422 VALIDATION_ERROR` "Managed-space supply is posted as a centre (a managed project), not a property." — the answer the Control Panel's property create has given since PRP-01. `PATCH /properties/:id` with `managed-space` as the NEW class gets the same 422 (the class swap was a 200 back door around the refusal; found by the adversarial round).
+- **No property read serves the class**: `GET /properties`, `POST /search` (property side), `GET /home`, `GET /properties/:id/similar` and the by-reference lookup go through one helper, `propertyClassesFor` (`application/shared/assetScope.ts`), which drops `managed-space` from every asset-class filter; a request for `managed-space` alone answers zero properties without a query, while the project side still carries managed centres. The postable property classes come from the existing `PROPERTY_POSTABLE_ASSET_CLASSES` constant, so the backend and the two forms read one list.
+- Tenant explore scopes narrowed: `searchAssetScope` is `["office"]` for `office_tenant` and `["managed-space"]` for `managed_space_occupier` (both were `["office","managed-space"]`). An occupier's project search is clamped to managed centres (`propertyType: managed-space`; a mixed-use project whose classes include managed-space still matches, the repository clause is kept).
+- `RelevanceService`: a managed-space demand's `relevant-properties` answers `totalItems: 0`; `relevant-projects` is the rail that carries it.
+- The retained managed-space properties (deactivated on PROD, still active on DEV) stay reachable by id for their owner / Keydemand and open for edit, on purpose.
+
+**Frontend (web-ui, admin-ui, listing-forms).**
+- No Managed Office tile on Post a Property in either app (`postableAssetClasses` in `@keydemand/listing-forms`, admin `listing-post.ts`). An old draft saved with the class restores as Office.
+- Explore: no Managed Space checkbox and no seats / parking / availability filters while Property is ticked, for every persona, the Keydemand team included. A managed-space occupier's search is pinned to Projects at the page's one chokepoint (`coerceAsset`, via `exploresProjectsOnly`), and the rail / phone sheet lock the Property box with "Managed space is listed as projects" — before that, every home city card and any old `listing=property` link opened them a page that could only ever answer "0 results".
+- Occupier home: the Explore Properties rail is hidden, the nav Explore link goes to `listing=project&assets=Managed Space`.
+- A managed-space demand's page and dashboard card show Relevant Projects only (loader, `RelevancyPanel`, `DashboardListingCard`).
+
+**Docs.** `api-integration-guide.md` (entry of 2026-11-28 + the `searchAssetScope` note), `personas-capability-matrix.md`, `properties.yaml` (create + patch descriptions).
+
+#### Business rules extracted
+As-built statements, one per change or group of small fixes. "In the PROD build of 27 Nov" means the code is in the commit deployed to PROD on 2026-11-27; a feature switch can still keep it off.
+- **BR-PD-2475** — Code state on 2026-12-04: PROD runs `release` commit 70faf8a7a, deployed 2026-11-27 (deployment status: success). UAT runs the `release` head 217c01a19 (2026-12-03); SIT and DEV were also deployed on 2026-12-03. Nine changes are on UAT, SIT and DEV but not yet on PROD: PRs #345, #352, #356, #358, #364, #367, #372, #374 and #375. Deploy lanes: `develop` → DEV → SIT; `release` → UAT → PROD behind an approval gate. _(§ Deployment state)_
+- **BR-PD-2476** — Moderation is off everywhere (business decision of 2026-11-18): a customer's new property or requirement goes live as soon as it is posted (active + approved) in every environment, PROD included; there is no longer a moderation queue. In the PROD build of 27 Nov. _(§ PR #329)_
+- **BR-PD-2477** — V1 is being decommissioned: the V1 adapter (service-bridge) and `GET /api/v2/v1-projects` are retired, so that route is a plain 404; the V1 shutdown runbook, backup plan and scripts are documented, with every changing script dry-run by default. In the PROD build of 27 Nov. _(§ PRs #311, #312, #341, #343)_
+- **BR-PD-2478** — Listed by title only: "PROD API open to viewers outside India" (documentation PR, no description) and "register stores only the persona's sign-up fields" (fix from the 2026-10-29 PROD security review). In the PROD build of 27 Nov. _(§ PRs #310, #315)_
+- **BR-PD-2479** — A request that gets no response is retried automatically (from 3 s, doubling, cap 30 s, three retries) and reported once; operator and developer pages say "Connection lost" with Try again instead of a blank screen. In the PROD build of 27 Nov. _(§ PR #258)_
+- **BR-PD-2480** — An agent's leads = image requests received + numbers viewed, each unlock counted once (an approved contact request and its unlock are one event). The retired enquiry types property_enquiry, demand_match and project_enquiry are not leads. One rule is used on every screen. In the PROD build of 27 Nov. _(§ PR #324, PPDBL-25)_
+- **BR-PD-2481** — A logged-out "Enquire Now" on a project is now a project-interest enquiry in the same list as a member's Show Interest (before, it was a marketing lead only the Marketing inbox saw). The phone is unverified, so the row holds only what was typed; nothing links it to an account at registration or login; it becomes the member's only when they press Show Interest on that project themselves. In the PROD build of 27 Nov. _(§ PR #324, PPDBL-55)_
+- **BR-PD-2482** — A brand's number is requested, never viewed directly, so a brand's leads are its contact requests only. Viewing an office tenant's number is an immediate reveal recorded as a contact unlock; tenant, brand, enterprise brand and Keydemand member pages now share one activity view with the agent page. In the PROD build of 27 Nov. _(§ PR #324, PPDBL-80 and PPDBL-89)_
+- **BR-PD-2483** — Control Panel: the Developers and Operators lists have a Leads column (leads = enquiries received + phone views). In the PROD build of 27 Nov. _(§ PR #327, PPDBL-86)_
+- **BR-PD-2484** — Web app: the Keydemand member's dashboard has an Enquiries tab after Leads, listing the enquiries sent under the account, with kind chips and counts; search, Sort and Status are applied by the server. On UAT, not yet in PROD on 4 Dec. _(§ PR #356, PPDBL-25)_
+- **BR-PD-2485** — Enterprise alerts (event KD-32 "Activity on an enterprise account"): the relevancy sweep runs every 2 hours and sends one alert per account per run to the enterprise users and the primary Keydemand POC by in-app, push and WhatsApp, plus email for the POC; a contact request on an enterprise brand demand goes to the primary POC; a contact view on an enterprise tenant or occupier demand goes to the tenant and the primary POC. Email stays off for enterprise users; the 18:00 digest is unchanged. Behind the `notify.enterpriseAlerts` switch, which was off in PROD when merged. In the PROD build of 27 Nov. _(§ PR #320, PPDBL-40)_
+- **BR-PD-2486** — Enterprise alerts also cover project relevance, and go to the primary POC plus every POC assigned to the brand; wording "1 new matching project", "2 new matching properties and 1 project". In the PROD build of 27 Nov. _(§ PR #334, PPDBL-40)_
+- **BR-PD-2487** — Managed space is projects only (owner rule of 2026-11-28): a managed centre is a managed project created by the Keydemand team in the Control Panel. Nobody posts a managed-space property any more, the Keydemand team included; Post a Property has no Managed Office tile in either app and the API refuses it. On UAT, not yet in PROD on 4 Dec. _(§ PR #375, PPDBL-39)_
+- **BR-PD-2488** — Explore after PPDBL-39: an office tenant explores office properties and managed centres (owner, 2026-12-02); a managed-space occupier explores managed-space projects and no properties. On UAT, not yet in PROD on 4 Dec. _(§ PR #375, PPDBL-39)_
+- **BR-PD-2489** — Managed-space demands stay (an occupier's requirement; the Keydemand team may still file one) and their relevancy is on projects only: Relevant Properties is empty and Relevant Projects carries the matches. A mixed-use project whose classes include managed space still matches. Managed-space properties that already exist (deactivated on PROD) stay reachable by ID for their owner and Keydemand. On UAT, not yet in PROD on 4 Dec. _(§ PR #375, PPDBL-39)_
+- **BR-PD-2490** — Control Panel, Add Brand: an Enterprise brand needs About and the account holder's email; a create without either is refused, with city, locality, About and email checked together. Brand Edit cannot clear a stored About. In the PROD build of 27 Nov. _(§ PR #346, PPDBL-83)_
+- **BR-PD-2491** — Control Panel, Add Tenant: a Kind choice, Individual or Enterprise, on create only. It starts on Enterprise under Enterprise → Office & Managed Space Tenants and on Individual under User Management → Office & Managed Tenants. In the PROD build of 27 Nov. _(§ PR #348, PPDBL-87)_
+- **BR-PD-2492** — Control Panel, project and centre: Deactivate / Activate and Archive / Unarchive on the detail page, lists and rails, with a confirm dialog. In the PROD build of 27 Nov. _(§ PR #304, PPDBL-24)_
+- **BR-PD-2493** — Add / Edit Project: for an under-construction project the possession year list starts at the current year and past months are disabled (an edit keeps its stored date). A project with no price reads "Price on request" on every project screen and in the project PDF. In the PROD build of 27 Nov. _(§ PR #304, PPDBL-47 and PPDBL-48)_
+- **BR-PD-2494** — Edit Project / Edit Centre check required fields on Save: no "Project updated" with a required field emptied or invalid; Edit Centre checks Total Number of Seats, Price per Seat, Lock-in and Managed Centres; Unit Size Min greater than Max is flagged on Unit Size Max; removing every image or every amenity of a centre is saved. In the PROD build of 27 Nov. _(§ PR #323, PPDBL-66, 67, 68, 70)_
+- **BR-PD-2495** — Editing a managed centre refuses 0 seats, a 0 price, a negative lock-in and a blank name, city or locality. Brand Edit no longer looks saved while dropping a bad phone or a cleared contact. In the PROD build of 27 Nov. _(§ PR #325, PPDBL-69 and PPDBL-71)_
+- **BR-PD-2496** — Unsaved-changes warning: Edit Project, Edit Property, Edit Demand and the Control Panel Post and Add pages ask before unsaved changes are lost. In the PROD build of 27 Nov. _(§ PR #322, PPDBL-77 and PPDBL-78)_
+- **BR-PD-2497** — Edit Project / Edit Centre show the record's Project ID; one shared ID pill is used on all five edit pages. On UAT, not yet in PROD on 4 Dec. _(§ PR #358, PPDBL-92)_
+- **BR-PD-2498** — Control Panel, Relevant Projects: each project shows its asset class chip (Retail / F&B / Office / Managed / Mixed Use). On UAT, not yet in PROD on 4 Dec. _(§ PR #367, PPDBL-119)_
+- **BR-PD-2499** — Wording and navigation fixes: a project with several asset classes reads "Mixed Use" in the Control Panel; Property Agents says "1 external agent" for one result; Recent Activity no longer highlights Dashboard; "Enterprise Solution" leaves the menu once the account is Enterprise; Explore Demands fits the phone screen for a Keydemand team account. In the PROD build of 27 Nov. _(§ PR #326, PPDBL-65, 72, 73, 76, 79)_
+- **BR-PD-2500** — Control Panel fixes: a pending signup's role is named in words ("Managed space operator"); a reload or pasted link keeps the admin signed in; Account Deletions uses the Control Panel's role names; lead rows name the listing; "Page not found" says what is missing. In the PROD build of 27 Nov. _(§ PR #328, PPDBL-74)_
+- **BR-PD-2501** — Control Panel dashboard: "Users by role" is captioned "login accounts"; the Detailed Breakdown has a Brands row (Brand records: total, individual / enterprise, active / inactive) and a Tenants row (office / managed-space users). On UAT, not yet in PROD on 4 Dec. _(§ PR #345, PPDBL-52)_
+- **BR-PD-2502** — Explore → Projects: the Total Project Size slider is replaced by Unit Size (sq.ft.), two typed Min / Max boxes covering 0–10,00,000. A project matches when its unit-size range overlaps the typed range, edges included; projects with no unit size are left out while the filter is set. In the PROD build of 27 Nov. _(§ PR #349, PPDBL-118)_
+- **BR-PD-2503** — Every range filter on /search is two typed boxes, Min and Max; an empty box means "not set"; an unusable entry is refused in red and the applied value is kept; every range that is set has a chip. On UAT, not yet in PROD on 4 Dec. _(§ PR #374, PPDBL-59)_
+- **BR-PD-2504** — City card counts are counted for the signed-in viewer with Explore's rules, so the card equals the Explore result count; the saved count is per viewer and expires after 5 minutes. On UAT, not yet in PROD on 4 Dec. _(§ PR #372, PPDBL-81)_
+- **BR-PD-2505** — Select city: hovering a region's "i" (Delhi NCR, Mumbai, Pune) opens its list of covered cities and it stays open. On UAT, not yet in PROD on 4 Dec. _(§ PR #352, PPDBL-115)_
+- **BR-PD-2506** — Image requests: filters, Clear filters and a clickable Property ID on both panels — Leads → Image requests ("Who wants to see your photos") and Enquiries → Images requested ("Image access you've requested"). On UAT, not yet in PROD on 4 Dec. _(§ PR #364, PPDBL-105)_
+- **BR-PD-2507** — Bug-list fixes of 9 Nov: a resumed property draft keeps its Location, Google Maps pin and uploaded photos; Convert to Enterprise offers the city's localities for Location / Area; "Don't allow" on the phone's location prompt is final; the notification bell shows the unread number (cap "99+"), not a dot; dashboard tab, scope, status, sort and search survive a refresh; a taken phone on Add Developer / Add Operator reads "This mobile number is already registered to another account…"; a brand's Accept / Reject on a contact request survives closing the drawer. In the PROD build of 27 Nov. _(§ PR #305)_
+- **BR-PD-2508** — Bug-list fixes of 11 Nov: the Google Maps link field looks disabled only before a city is picked; Manage Subscription sits in the Selected Coverage header; Android Back closes the Missing-fields popup instead of leaving the form; deleting a brand returns to its list and a 404 offers "Go back". In the PROD build of 27 Nov. _(§ PR #303, TD-10, TD-12, TD-15, TD-19)_
+- **BR-PD-2509** — QA fixes of 11 Nov: Floor / OC Status no longer overlap on phone in the post forms; the supplied Commercials icon on property detail; the Similar Properties rail pages once per swipe; a smaller cookie card on phones; the footer shows the new app picture with no phone number. In the PROD build of 27 Nov. _(§ PR #304, PPDBL-11, 21, 27, 33, 34)_
+- **BR-PD-2510** — An agent can edit Asset Class on Edit Profile again. An agent's asset classes and transaction types are free preferences (posting and coverage read the subscription); brands and tenants keep theirs read-only. In the PROD build of 27 Nov. _(§ PR #332, PPDBL-22)_
+- **BR-PD-2511** — Edit Profile: a locked field says "This field cannot be changed." unless the account really has a Relationship Manager. The footer's App Store button links to the live iOS app. In the PROD build of 27 Nov. _(§ PR #350, PPDBL-117)_
+- **BR-PD-2512** — Landing page, Exclusive Projects: an "Image Loading" tile shows while a project photo loads. In the PROD build of 27 Nov. _(§ PR #337, PPDBL-31)_
+- **BR-PD-2513** — Listing PDFs (property, project, demand) have a new design that uses the same rows as the web detail pages, with the Keydemand watermark and a footer QR to download the app. No detail page shows "—" for an unfilled value, and no detail page or PDF prints the same value twice. The old design stays behind a switch that is off by default. In the PROD build of 27 Nov. _(§ PR #347, PPDBL-35)_
+- **BR-PD-2514** — PDF follow-ups: the Control Panel's property PDF prints the listing photos (hidden photos are left out everywhere); a managed centre's page and PDF show Meeting Rooms, Minimum Lock-in period and Business Days and Hours; a centre is called "Managed Office Space"; the PDF's Documents & Media prints only YouTube / Vimeo links. In the PROD build of 27 Nov. _(§ PRs #363, #368)_
+- **BR-PD-2515** — Login OTP: the keyboard's SMS code suggestion fills all six OTP boxes. In the PROD build of 27 Nov. _(§ PR #359)_
+- **BR-PD-2516** — Engineering changes listed by title only, with no product behaviour: living docs synced with the code (2026-11-23), a non-PROD DevOps operator role and group, CI limited to pushes on the three shared branches, and a test-harness fix for the Unit Size filter. In the PROD build of 27 Nov. _(§ PRs #344, #351, #353, #354, #355)_
+
+#### Open questions / ambiguities in this doc
+- Not re-tested on the app. The persona journeys and the 270 difference rows of "main Docs findings" (BR-PD-2198 to BR-PD-2467) were checked on SIT on 4–5 November; which of those rows these changes close has not been worked out row by row.
+- Journey rules this block changes: "a mixed-use project is never relevant" to a Managed Space demand (BR-PD-0992, BR-PD-1173) versus PR #375, where a mixed-use project that includes managed space still matches (BR-PD-2489). Others may exist.
+- Switch states on PROD (`notify.enterpriseAlerts`, auto-approve, the old PDF design) are taken from the pull-request text and were not checked on PROD.
+- Nine changes are waiting for promotion to PROD; no date is given.
+- PR #310 ("PROD API open to viewers outside India") has no description; whether viewers outside India can use the whole product or only read the API is not stated.
+- PR #329 cites "a business decision on 2026-11-18" to drop moderation; no business document in groups 02–12 records it.
+
+---
 ### Group-level notes
 #### Version history
 - **Folder.** All documents sit under "Phase 1 - Keydemanand Important documents" (`10w9bCTRPiwayAGPj97lzsORdkm90apk6`), which the Delivery Plan links from its "Phase 2.1 Important Links" tab as "Has all the product documents generated" / "Link containing all product documentation".
@@ -36283,6 +43858,8 @@ One rule per difference row above, in the same order. Each rule states what the 
 - **Persona journeys.** Each persona has two text versions. The earlier one is the "…Complete Journey-Product Documentation.md" file in "Main docs" (pradeepa.pv@futuristglobal.com, 2026-11-01 to 2026-11-03). The later one is the `<Persona>-Journey.md` file (arvind.m@futuristglobal.com, 2026-11-03 and 2026-11-04), which keeps the wording, fixes a few cross-references and was checked against the app on SIT. The later one is AUTHORITATIVE (latest modified date); the earlier one is HISTORY. The "… with Screenshots.pdf" files in "Main docs" (2026-11-05) are renders of the later text with a screenshot under each step; each has the same byte size as the matching `<Persona>-Journey-Doc.pdf` in "Ram Folder".
 - **Developer and Managed Space Operator** journeys share one template and most of their wording; both are transcribed in full because the differences matter (projects versus centres, notifications).
 - **Control Panel.** "Admin Control Panel — Product Documentation.md" and "Admin Control Panel — End-to-End Functional Flows.md" (both 2026-11-05) are companions; "09-control-panel-operator.md" (2026-11-02) is the operator persona flow they both link to.
+- **Explainer script (added 2026-12-04).** "Keydemand: Product Explainer Script" (Google Doc, 2026-12-01) sits in another Drive folder (`1Z1bcUYtPMmEes_M_2vuAns6dCklL8OwK`) and is linked from the Delivery Plan. It is a marketing script written from the live product.
+- **Code changes after the journey documents (added 2026-12-04).** The journeys were checked on SIT on 4–5 November. "Keydemand-V2 code repository — changes merged 4 Nov to 3 Dec 2026" lists the 44 changes merged since then and where each is live (PROD build of 27 November, or UAT only). Read a journey rule together with that block: where they differ, the block is later.
 - **Not transcribed, listed by name only (reference material):**
   - Folder "Admin related- Tbsorted" (`1QspmG7Jqk73twvUaTMraXz_bvlP4pYV3`, files dated 2026-10-24 to 2026-10-30): FRD Keydemand main.docx; FRD Keydemand main.md; FRD Keydemand Portal v2 minimal.docx; FRD Keydemand Portal v2 minimal.md; FRD Keydemand with ui and graphs.docx; FRD Keydemand with ui and graphs.md; FRD Keydemand with ui and graphs.pdf; Keydemand-Admin-Panel-FRD-Styled-v1.0.pdf; Keydemand-Admin-Panel-FRD-v1.0.pdf; Keydemand-Admin-Panel-User-Journey-Styled-v1.0.pdf; Keydemand-Admin-Panel-User-Journey-v1.0.pdf; keydemand-documents.md; keydemand-documents_pdf_format.pdf; KEYDEMAND_V2_BUSINESS_RULES.md. Two of these (`KEYDEMAND_V2_BUSINESS_RULES.md`, `keydemand-documents.md`) are copies of the 2026-10-24 build of this knowledge base.
   - Folder "docs- got it from github-made by Satish. just for reference" (`16ry1jOQ0z8CDqzOpbrgMDyzsGaAKvXKS`, files dated 2026-10-27): developer documents copied from the code repository. Files: admin-api-integration-guide.md; analytics-events.md; api-integration-guide.md; aws-architecture.md; data-cleanup-2026-10.md; delete-lifecycle-backlog.md; env-config.md; infrastructure-design.md; interakt-template-submission.md; listing-lifecycle.md; notification-delivery-hardening.md; notification-routing.md; observability.md; pdf-and-media-optimization-plan.md; pdf-media-rollout-runbook.md; PENDING-WORK.md; persona-gaps-vs-business.md; personas-capability-matrix.md; prod-handover.md; PROJECT-REQUIREMENTS.md; push-notifications.md; relevancy-business-guide.md; relevancy-open-questions.md; relevancy-v1-aligned-proposal.md; static-media.md; v1-business-rules.md; v1-compatibility-layer.md; v1-property-field-map.md; v1-to-v2-data-architecture.md; v1-v2-migration-strategy.md. Sub-folders: admin/; bulkupload/; businessrules/; devops/; latest_business_rules/; product/; relevancy_logic/; samples/; tables/; test-reports/; v1-migration/.
@@ -36318,3 +43895,6 @@ The differences found so far between this group and groups 02–12 are in the cr
 | 2026-11-06 | Change check after the 2026-11-01 build. Drive was searched for docs modified or created since 2026-10-31. **Relevance Logic – Business Approval** (5 Nov revision): Himanshu confirmed on 5 Nov that Store Type is Mandatory for F&B (BR-REL-156 updated); a 3 Nov technical note proposes that the Backend does eligibility filtering, Location comparison and distance calculation before ML (new BR-REL-162); the "distance component remains pending" sentence was removed from three Other-Interested-Location cells; no weights, flags or scores changed. Added **PR-to-V2_Relevance_Implementation_Tracker** (`1H1GduVqzQnP-KT163CpRCPgpfCIH7NYqqos7VpaANHI`, owner sithara.j, modified 5 Nov) to group 07 as AUTHORITATIVE: the per-field working log behind the Business Approval sheet, 17 rows × 20 columns in full (coverage 99.6%), new rules BR-REL-163 to 179. **Delivery Plan.xlsx** (4 Nov, outside the built groups): tab 5 renamed "Phase 2- Important Links to all"; "Phase 2.1 Important Links" is now its own tab with two new rows and three changed links; the register, tracker and UAT tabs are unchanged (raw xlsx compared row by row). **Notifications Breakdown / "Rough 2"** is still empty; last-known content kept. "Epic number and stories-Jsut names" is still unreadable. |
 | 2026-11-06 | Added **Business Rules Template for Keydemand CR's and Enhancements - Post Production** (`1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM`, readable now) to group 02 as AUTHORITATIVE: 15 approved post-production change requests of the November 2026 sprint (3–4 Nov) and the backlog traceability matrix, both tabs in full. New rules BR-CR-376 to 409. These are the latest dated decisions and override earlier rules on the same point (for example, the Keydemand team can no longer post Managed Office Space as a property). |
 | 2026-11-06 | New **group 16, Product Documentation & As-Built User Journeys** (prefix PD), from the Delivery Plan's "Phase 1 - Keydemanand Important documents" folder: the product overview, eight persona journeys (the app-checked 3–4 Nov revisions, published 5 Nov as PDFs with screenshots), three Admin Control Panel documents (2–5 Nov) and "main Docs findings" with the full doc-vs-app difference lists (270 rows, checked on SIT 4–5 Nov). Every Markdown source is copied byte for byte. New rules BR-PD-0001 to 2467. Group 16 states what was built and never overrides a requirement; differences are in the conflict register as C-72 to C-84 and as "As built (G16)" lines under D-01, D-03, D-15, D-16, D-21 and D-24. Listed by name only: the FRD drafts, the developer docs copied from the code repository, videos, Gemini meeting notes, weekly summaries and bug lists. |
+| 2026-11-15 | Change check after the 2026-11-06 build. Drive was searched for docs modified since 2026-11-05. **Relevance Logic – Business Approval** (9 Nov): the "Note" about the pending Location / distance-based component was removed from the column J wrapper notes of the Office, Retail and F&B Other Interested Location rows (Managed Space still has it); no weights, flags or scores changed. **PR-to-V2 Relevance Implementation Tracker** (11 Nov): Carpet Area row adds Sathish's confirmation that carpetArea is the primary Demand Carpet Area input (BR-REL-171 updated); 29 older cell-comment threads (6 Aug – 17 Sep) are now transcribed. **Control Panel V2.1 -0 Keydemand.docx** (13 Nov, HISTORY block): Enterprise Retail & F&B contact Name and Mobile are now Mandatory, Email added; Brand picture and End use in Add Format are no longer Mandatory; Himanshu's 13 Nov comment confirms; all 22 docx comments listed; new BR-ADM-114 to 117. **Delivery Plan.xlsx** (12 Nov, outside the built groups): "Build 1–4" divider rows added to tab 3 (row citations renumbered, no cell text changed); Phase 2.1 links tab now links the triage deck, restores the BR Template link and adds "RAM how to vidoes". Added **KeyDemand Bug Triage Process.pptx** (`1nebRWxt11eJPjPKz9FVQUZfQ-R3V7G_Y`) to group 01 as AUTHORITATIVE, 2 slides in full, BR-DEL-333 to 355. **Notifications Breakdown / "Rough 2"** was re-saved 13 Nov but is still empty; last-known content kept. New cross-doc conflicts C-85 (Store type in Add Format) and C-86 (two bug-priority scales). Bug lists, testing sheets and Gemini meeting notes changed but stay listed by name only. |
+| 2026-12-04 | Change check after the 2026-11-15 build. Drive was searched for docs modified since 2026-11-13 (122 files listed). **Relevance Logic – Business Approval** (25 Nov): 54 cells now carry the 17–20 Nov backend and business clarifications (pre-ML filtering, compulsory inputs, Retail ↔ F&B cross-match at 12.5% per field, Ceiling Height rounding, Store Type "Any", Managed Space Demands match Projects, minimum 20 seats); new BR-REL-180 to 192; a lost ">" in ">5 km → 0" was restored in four places. **PR-to-V2 Relevance Implementation Tracker** (24 Nov): new column R with the same decisions. Three relevancy documents added to group 07: **V2 – Demand-Project Relevance Logic v1.0** (`11PjNDgPoN59LPt2jiGRw31xTzz6NAs7wwEKSzESRqoU`, 3 Dec; two tabs and four comment threads; BR-REL-193 to 208), **KeyDemand V2 ML – Field-wise Backend & Business Clarification Register** (`1YY52EeUbJVdLT-uo_bAbVq5glJwCZcTBBdpZbfOC5TY`, 24 Nov; BR-REL-209 to 215) and **KeyDemand V2 ML – Production Data-Readiness Analysis** (`1QVEXd4Tb0zjFM1HCJJ9tHOSAjIo1FYSAiKiWKNRiMNs`, 18 Nov; BR-REL-216 to 220). **Notification Updated-3 Nov.md** (`1fX9U-Du_DaNJkn1tlg6PfjPyCq9QEull`, 3 Dec) added to group 12 as the latest notification matrix, copied byte for byte: 86 notifications by recipient, BR-NTF-019 to 104; it supersedes the "Notification Final" tab of group 04, which is kept and flagged. **Product Requirments (3).xlsx** (`1Al39CXgHI1XjTK9P0KKFsemcfAuBewTX`, 3 Dec) registered in group 04; four of its five tabs repeat doc 1, the fifth is the notification matrix. **Keydemand_Leads_Filters_Spec (1).pdf** (`1hPJPsePj_uRBrMyd3j8hAgsxm71WZsfj`, 20 Nov) added to group 10: eight lead types and the search, filters and sort on the Leads tabs, BR-KDT-164 to 177. **Keydemand: Product Explainer Script** (`1x5PSIII6I1LIOXoxkXmVBQcJWv8PU768rZFr-UVlEJ8`, 1 Dec) added to group 16, BR-PD-2468 to 2474. **Post-production BR template** (18 Nov): new sheet row BR-017 on project enquiries, BR-CR-410. **Control Panel V2.1 -0 Keydemand.docx** (18 Nov, HISTORY block): Enterprise contact Email is now mandatory, BR-ADM-114 rewritten. **Delivery Plan.xlsx** (1 Dec, outside the built groups): the links tab now links the explainer script. **Notifications Breakdown / "Rough 2"** was re-saved 3 Dec and is still empty. New in-group conflict notes in group 07 and new cross-doc conflicts C-87 to C-92 (notification matrix, daily cap and digest, lead owners, project enquiries, Managed Space in mixed-use projects, Enterprise contact Email); C-85 updated. Listed by name only: "Rough Main" (six bug notes), bug lists, testing sheets, Gemini meeting notes, weekly summaries, the regression and Playwright suite docs, "backend dependency" and the holiday planner. |
+| 2026-12-04 | Product code check, same day. The journey documents in group 16 were checked on SIT on 4–5 Nov; the product repository (`Keydemand-Org/Keydemand-V2`) was read through the GitHub API for everything merged since: 75 pull requests, 44 of them changes and 31 promotion merges. New block in group 16, **Keydemand-V2 code repository — changes merged 4 Nov to 3 Dec 2026**: the deployment state (PROD runs the build of 27 Nov; nine changes are on UAT only), the description of each of the 33 product changes copied by script, 11 engineering, documentation and security changes by title only, and as-built rules BR-PD-2475 to 2516. Main points: moderation is off, new listings go live at once (decision of 18 Nov); managed space is projects only (PPDBL-39, UAT); an Enterprise brand needs About and email (PPDBL-83); agent leads are image requests plus numbers viewed; a logged-out project enquiry joins the project-interest list; Explore Projects filters by Unit Size; new listing PDFs; V1 is being decommissioned. Conflict register: C-72, C-87, C-88, C-90, C-91 and C-92 updated with what the code does; new C-93 (moderation), C-94 (agent leads) and C-95 (project size filter). Not done: no re-test on the app, so the 270 "main Docs findings" rows are not re-checked one by one. |

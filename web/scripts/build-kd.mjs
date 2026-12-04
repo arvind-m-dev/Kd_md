@@ -42,6 +42,8 @@ function slugify(title) {
 
 function driveUrl(id, type = "") {
   const t = type.toLowerCase();
+  // One source is not a Drive file: the product repository's merged pull requests (group 16).
+  if (t.includes("github")) return "https://github.com/Keydemand-Org/Keydemand-V2/pulls?q=is%3Apr+is%3Amerged";
   if (t.includes("google doc")) return `https://docs.google.com/document/d/${id}/edit`;
   if (t.includes("google sheet")) return `https://docs.google.com/spreadsheets/d/${id}/edit`;
   return `https://drive.google.com/file/d/${id}/view`;
@@ -71,9 +73,13 @@ function plain(text) {
 
 // ---------- outline (every heading, with line ranges) ----------
 const outline = [];
+// fenced[i]: line i is inside a ``` code block. A line such as "# comment" in a code sample is not a
+// heading, so every heading test below skips fenced lines.
+const fenced = [];
 let inFence = false;
 lines.forEach((line, i) => {
   if (line.startsWith("```")) inFence = !inFence;
+  fenced[i] = inFence;
   const m = !inFence && line.match(/^(#{1,6}) (.+)$/);
   if (m) outline.push({ level: m[1].length, title: stripMd(m[2]), slug: slugify(stripMd(m[2])), line: i + 1 });
 });
@@ -110,6 +116,7 @@ const docNumByLine = new Map();
   let inGroup = false;
   let pending = null;
   lines.forEach((line, i) => {
+    if (fenced[i]) return;
     if (line.startsWith("## ")) { inGroup = GROUP_RE.test(line); pending = null; return; }
     if (!inGroup) return;
     if (line.startsWith("### ")) {
@@ -145,8 +152,9 @@ let path = [];
 
 lines.forEach((line, i) => {
   const n = i + 1;
-  const g = line.match(GROUP_RE);
-  if (g || line.startsWith("## ")) {
+  const headLine = fenced[i] ? "" : line;
+  const g = headLine.match(GROUP_RE);
+  if (g || headLine.startsWith("## ")) {
     group = g ? { id: g[1], title: g[2].trim(), slug: slugify(line.slice(3).trim()), line: n } : null;
     if (group) groups.push(group);
     doc = null;
@@ -154,7 +162,7 @@ lines.forEach((line, i) => {
     return;
   }
   if (!group) return;
-  const h = line.match(/^(#{3,6}) (.+)$/);
+  const h = headLine.match(/^(#{3,6}) (.+)$/);
   if (h) {
     const level = h[1].length;
     const d = line.match(DOC_HEAD_RE);
@@ -286,7 +294,7 @@ function* blocks() {
   let cur = [], start = 0, kind = null;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
-    const k = !line.trim() ? "blank" : /^#{1,6} /.test(line) ? "head"
+    const k = !line.trim() ? "blank" : fenced[i] ? "text" : /^#{1,6} /.test(line) ? "head"
       : line.trimStart().startsWith("|") ? "table" : line.trim() === "---" ? "rule" : "text";
     if (["blank", "head", "rule"].includes(k) || (cur.length && k !== kind && (k === "table" || kind === "table"))) {
       if (cur.length) { yield [start, i, kind, cur]; cur = []; }
