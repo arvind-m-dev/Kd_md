@@ -9,6 +9,7 @@
 | 4 | STORIES | Google Doc | `1mu6LvvT48_YYalvQ1eEEyUOkou4vxiJx9ZYm6vgWIoo` | pradeepa.pv@futuristglobal.com | 2026-04-08 | AUTHORITATIVE as the only user-story backlog — but written from doc #6 (v2 "Product Requirements", Mar 2026); many ACs are overridden by #1/#2/#3 (flagged) |
 | 5 | Epics | Google Doc | `1AvBwlAm-7olxkqe4AwqYKI5hv__adTE-qtsMG64U3is` | pradeepa.pv@futuristglobal.com | 2026-03-13 | AUTHORITATIVE as the only epic index (same caveat as #4) |
 | 6 | Product Requirements | Google Doc | `1cItzZ2AKsqzt3UnOi9RYMs3eaDO2-UxluhGCVwyLUMc` | pradeepa.pv@futuristglobal.com | 2026-03-19 | HISTORY (superseded by Product Requirments (1)-FINAL OCT 2 and Keydemand_PRD_v1) |
+| 7 | Product Requirments (3).xlsx | Excel .xlsx (5 tabs, 3 hidden) | `1Al39CXgHI1XjTK9P0KKFsemcfAuBewTX` | pradeepa.pv@futuristglobal.com | 2026-12-03 | AUTHORITATIVE for its new tab only: "Notification Updated-3 Nov", transcribed in group 12 as *Notification Updated-3 Nov.md*. Its other tabs (Property Input Fields (2), Property Input Fields (3), Notification, Notification Final) are identical to the same tabs of doc 1 and are not repeated (checked 2026-12-04: 100%, 100%, 98.9% and 98.5% of text pieces present; the rest are link and comment-marker lines) |
 
 Legend used below: **⚠OVERRIDDEN** = rule in a base/older doc that the Oct 2 sheet (or a later authoritative doc) changes. Cell references (e.g. `BB13`) are spreadsheet cells. `<br>` inside table cells = a line break in the source cell.
 
@@ -3801,6 +3802,8 @@ Reference list of brands (with end use), developers, malls, office tenants and m
 
 #### Tab: Notification Final (current)
 
+> **Superseded on 2026-12-03 (noted 2026-12-04).** A newer notification matrix, "Notification Updated-3 Nov", exists as a tab of *Product Requirments (3).xlsx* and as *Notification Updated-3 Nov.md*; it is transcribed in group 12 (BR-NTF-019 to 104) and wins where it differs from this tab. This tab is kept because doc 1 itself was not changed and because it holds items the new matrix does not: the Push channel, the daily-digest and daily-cap columns, "Listing is 90 days old", and the deactivated/deleted events.
+
 
 #### Notification Final — Columns A–U: (untitled block)
 
@@ -7268,6 +7271,7 @@ Decision: it is not the same tabular list as the Oct 2 sheet, but it is the olde
 - **Keydemand_PRD_v1 08-04-2026 (.docx, created 2026-04-15, modified 2026-06-23)** — user-journey PRD; body dated "8 April 2025" (year typo). Supersedes the March gdoc on journeys, roles and limits.
 - **Access Permissions (2026-05-19/20)** — synthesis of "V1 PRD and Phase 1 Master Document"; adds hard limits (60-day demand expiry, 72-hour contact SLA, 24-hour onboarding, 90-day deactivation).
 - **Product Requirments (1)-FINAL OCT 2 (created 2026-10-04, modified 2026-10-10)** — latest; AUTHORITATIVE per user instruction. Inside it, hidden tabs "Property Input Fields (2)/(3)" and "Notification" are older drafts of "Property & Project Input Fields" (dated 17-06-2026) and "Notification Final".
+- **Product Requirments (3).xlsx (created 2026-12-03)** — a 5-tab Excel export of the requirements sheet. Four tabs repeat doc 1; the fifth, "Notification Updated-3 Nov", is new and is the latest notification matrix (group 12). Doc 1 on Drive was not modified and does not have this tab.
 Decision basis: user instruction (Oct 2 authoritative; PRD v1 base) plus modified dates; no "Version N.N" numbering distinguishes these docs.
 
 ### Conflicts across docs in this group

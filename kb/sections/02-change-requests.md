@@ -10,11 +10,11 @@
 | 5 | Recent enhancements | Google Doc | `1ayBF6ywdSTdCRePAJD7dchfFGOMFSbj9l3FcWAHREso` | pradeepa.pv@futuristglobal.com | 2026-06-30 08:48 UTC | AUTHORITATIVE (for 30 Jun 2026; several items later changed — see Conflicts) |
 | 6 | Phase 1 - CR's and New Business Rule additions - July 9th | Google Sheet (1 tab) | `1oim_dW0m5wSOUKhM9W2wgHCCLX810uKdA6VbGgKNAIk` | pradeepa.pv@futuristglobal.com | 2026-07-12 18:14 UTC | HISTORY (superseded by Phase 1 - CRs and New Business - Final) |
 | 7 | Rough 2- My Drafts | Google Doc | `1f1LOJkqKIrq3kgC42h9E6tPlKREqseVBiPj_eicY1ps` | pradeepa.pv@futuristglobal.com | 2026-10-22 09:24 UTC | NON-AUTHORITATIVE (personal draft; document body is empty) |
-| 8 | Business Rules Template for Keydemand CR's and Enhancements - Post Production | Google Sheet (2 tabs) | `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` | pradeepa.pv@futuristglobal.com | 2026-11-04 | AUTHORITATIVE (post-production CR register, November 2026 sprint; latest dated decisions in this group) |
+| 8 | Business Rules Template for Keydemand CR's and Enhancements - Post Production | Google Sheet (2 tabs) | `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` | pradeepa.pv@futuristglobal.com | 2026-11-18 | AUTHORITATIVE (post-production CR register, November 2026 sprint; latest dated decisions in this group; re-checked 2026-12-04) |
 
 **Conventions used in this section**
 - BR numbering: BR-CR-001…205 are the rows of the Final sheet (authoritative register). BR-CR-206 onward are rules found in the other docs that are **not** already stated identically in the Final sheet (new rules, extra detail, or a different value). Where a doc repeats a Final-sheet rule word-for-word or near-verbatim, it is cross-referenced ("also stated: BR-CR-xxx") instead of being re-numbered.
-- BR-CR-376…409 are the post-production change requests of the November 2026 sprint sheet (added 2026-11-06). That sheet has its own local Rule IDs (BR-001…BR-016); they are quoted as "sheet BR-0NN".
+- BR-CR-376…410 are the post-production change requests of the November 2026 sprint sheet (added 2026-11-06; BR-CR-410 added 2026-12-04). That sheet has its own local Rule IDs (BR-001…BR-017); they are quoted as "sheet BR-0NN".
 - Comments in Google Docs are shown inline as `⟦comment <id> start⟧ … ⟦comment <id> end — <author> (<date>, <status>): "<text>"⟧`.
 - Struck-through text in the source is shown as `~~text~~ *(struck through in source)*`.
 - No passwords, OTPs, keys or tokens appear in any of these documents; nothing was redacted.
@@ -1588,14 +1588,14 @@ To support internal sales and BD staff (who may not be tech-savvy), the portal u
 
 ---
 ## Business Rules Template for Keydemand CR's and Enhancements - Post Production  [AUTHORITATIVE]
-**Source:** Google Sheet · ID `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` · owner pradeepa.pv@futuristglobal.com · created 2026-10-30, modified 2026-11-04 · tabs read: Business Rule Changes-November 2026 Sprint (A1:AA999, 16 populated rows), Keydemand Product Backlog & Traceability Matrix (A1:W1000, 78 populated rows) · read coverage: 100% of cell values in both tabs · linked from the Delivery Plan, tab "Phase 2.1 Important Links", as "Final Business Rules Excel Copy" · unreadable on 2026-11-01, readable since 2026-11-06.
+**Source:** Google Sheet · ID `1H1wcmKdc2_rJCkoabISuv02j70ii5y48AEqPKzT59hM` · owner pradeepa.pv@futuristglobal.com · created 2026-10-30, modified 2026-11-18 · tabs read: Business Rule Changes-November 2026 Sprint (A1:AA999, 17 populated rows), Keydemand Product Backlog & Traceability Matrix (A1:W1000, 78 populated rows) · read coverage: 100% of cell values in both tabs · linked from the Delivery Plan, tab "Phase 2.1 Important Links", as "Final Business Rules Excel Copy" · unreadable on 2026-11-01, readable since 2026-11-06. · re-checked 2026-12-04 against the 2026-11-18 revision (xlsx export, both tabs compared cell by cell): one new row, sheet BR-017; the backlog tab is unchanged.
 
 ### Content
 
-#### Tab "Business Rule Changes-November 2026 Sprint" (post-production CR register, rows 1–16)
+#### Tab "Business Rule Changes-November 2026 Sprint" (post-production CR register, rows 1–17)
 Columns: Rule ID · Feature / Area · JIRA -Id · Type of Request · Current Behavior (As-Is) · New Business Rule (To-Be) · Questions to Confirm · Edge Cases · Business Comments · Status · Business Rule confirmed on.
 Notes on the source layout:
-- The sheet's own Rule IDs (BR-001 … BR-016) are local to this sheet. They are not the `BR-CR-…` IDs of this knowledge base. There is no BR-008.
+- The sheet's own Rule IDs (BR-001 … BR-017) are local to this sheet. They are not the `BR-CR-…` IDs of this knowledge base. There is no BR-008.
 - Every row has Type of Request = "Change Request" and Status = "Approved".
 - Seven rows carry a placeholder sentence in the JIRA -Id column instead of an ID.
 
@@ -1616,6 +1616,7 @@ Notes on the source layout:
 | BR-014 | FG-06 / FG-12: Control Panel Navigation & Outcomes | PPBL-21 | Change Request | Outcome counts on the control panel are static and not clickable | Each outcome count must be clickable and open its section with the new entries shown (e.g. New Demands: 4 opens Demands with those 4 new demands). Do add redirection for ease use | Does the dev concern (extra API calls) block this? Should 'new' reset after the count is clicked? Are filters kept when navigating back? | Count is 0; count changes between viewing and clicking; user lacks permission for the target section. | Dev comment: no re-routing from the dashboard to avoid unnecessary API calls - needs decision. Related to BR-007 | Approved | Nov 3 |
 | BR-015 | FG-06 / FG-08 / FG-12: Automated Lead Routing | PPBL-25 | Change Request | New leads are assigned manually to users from the control panel | Auto-assign new leads from the backend: Agent leads go to Karan Kajalkar. Retail, F&B, Office and Managed (incomplete) leads go to Shamli. Since they are incomplete, Shamli will co-ordinate with them and  fix them. | Assign to named people or roles (to handle leave/attrition)? What field decides the lead category? Who handles uncategorised leads? | Assignee on leave; lead fits multiple categories; manual override/reassignment needed. | To be discussed with the Dev team. Priority: P2 - High | Approved | Nov 3 |
 | BR-016 | FG-01: Global Field Rules (Filters) | PPBL-26 | Change Request | Filters slider limits for properties and demands | Filter<br>Max and Min<br>Carpet area<br>50 to 1,00,0000<br>Built-up area<br>70 to 1,50,00,000<br>Rent per month<br>5,000 to 50,00,00,000<br>Ceiling height<br>8 to 60<br>Frontage<br>50 to 2000<br>Car parking<br>0 to 10,000<br>Bike parking<br>0 to 25,000<br>Lease tenure<br>1 to 99<br>Lock-in period<br>0 to 240 |  |  |  | Approved | Nov 4 |
+| BR-017 | FG-06 / FG-12: Project Enquiries & Lead Management |  | Change Request |  | Registered Users and Unregistered Users  - Project Enquiries must come to lisitng leads and Projects also-yes |  |  |  | Approved | Nov 17 |
 
 BR-016 filter limits, restated as a table (same values as the cell above):
 
@@ -1770,8 +1771,10 @@ All rules below are post-production change requests with Status "Approved". They
 - **BR-CR-407** — [Filter limits] Lease tenure filter slider: min 1, max 99. _(§ November 2026 Sprint › sheet BR-016, JIRA PPBL-26)_
 - **BR-CR-408** — [Filter limits] Lock-in period filter slider: min 0, max 240. _(§ November 2026 Sprint › sheet BR-016, JIRA PPBL-26)_
 - **BR-CR-409** — [Traceability] Post-production CRs are tagged to one of 15 Feature Groups, FG-01 … FG-15 (names in the Feature Group lookup table above), and the backlog is organised as 20 epics (EP-001 … EP-019 plus EP-004U). _(§ Keydemand Product Backlog & Traceability Matrix R4–R22)_
+- **BR-CR-410** — [Project enquiries] For Registered Users and Unregistered Users, Project Enquiries must come to listing leads and to Projects as well ("-yes"). Approved; confirmed on 17 Nov 2026. No JIRA ID, As-Is text, questions or edge cases are filled in. _(§ November 2026 Sprint › sheet BR-017)_
 
 ### Open questions / ambiguities in this doc
+- Sheet BR-017 (17 Nov 2026) is one short line: "Project Enquiries must come to lisitng leads and Projects also-yes". It does not say which screens are meant (the Listing Leads list and the project's own enquiries list are assumed), who receives the lead, or whether an unregistered user's enquiry needs OTP first. No JIRA ID is given.
 - **Questions still listed on Approved rules.** The "Questions to Confirm" and "Edge Cases" columns are filled on 10 of the 15 rules although every Status is "Approved". None of the questions has a recorded answer in the sheet, except where the To-Be text answers it (BR-002 limit = 1000; BR-005 fields not mandatory; BR-006 month wise).
 - **BR-005 GSTIN length.** The sheet says "total 16 characters". A standard Indian GSTIN has 15 characters. Needs confirmation before the validation is built. It is also unclear whether "Name, number and alphanumeric" describes one field or the two fields (Business Name, GSTIN Number).
 - **BR-016 carpet area maximum.** "1,00,0000" is not a valid digit grouping; it may mean 10,00,000 or 1,00,00,000. Units are not given for any filter (sq.ft, ₹, ft, months or years).
@@ -1794,7 +1797,7 @@ All rules below are post-production change requests with Status "Approved". They
 - **CR Doc (Phase 1 - CR's and New Business Rule additions):** running log created 30 Jun, last modified 27 Sep; contains dated additions (7 Jul, 13 Jul, 14 Jul, 16 Jul, 29 Jul). Its July 29 section is a verbatim copy of the July 29 doc. The undated base content is the source for the July 9th/Final sheet rows (the sheets restate it per row).
 - **June docs (Changes told…, Recent enhancements, both 30 Jun):** earliest decisions; authoritative for their date, superseded where later docs changed a rule.
 - **Rough 2:** empty personal draft.
-- **Business Rules Template … Post Production (created 30 Oct, last modified 4 Nov 2026):** the post-production CR register. Its "November 2026 Sprint" tab holds 15 approved change requests confirmed on 3–4 Nov 2026. These are the latest dated decisions in the group, so they override any earlier rule on the same point. The chronology below continues: … → Final sheet (3 Aug) → **November 2026 sprint sheet (3–4 Nov)**.
+- **Business Rules Template … Post Production (created 30 Oct, last modified 18 Nov 2026):** the post-production CR register. Its "November 2026 Sprint" tab holds 15 approved change requests confirmed on 3–4 Nov 2026 and, since the 18 Nov revision, a 16th confirmed on 17 Nov (sheet BR-017, project enquiries). These are the latest dated decisions in the group, so they override any earlier rule on the same point. The chronology below continues: … → Final sheet (3 Aug) → **November 2026 sprint sheet (3–4 Nov)**.
 - Chronology applied for "latest dated decision wins": 25 Jun → 30 Jun → 7 Jul → 9 Jul sheet → 13/14/16 Jul → 29 Jul → Final sheet (3 Aug, 11:20 UTC) ≈ July 29 doc last edit (3 Aug, 12:11 UTC). Final sheet rows inherited from the base CR list carry the date of the sheet, but where a rule is clearly older text copied forward and a dated meeting note changed it later (e.g., July 13 Office registration), this is flagged rather than silently resolved.
 
 ### Conflicts across docs in this group
